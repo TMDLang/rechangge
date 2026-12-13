@@ -1,0 +1,9 @@
+# Local-only Chinese Singing Voice Synthesis (DiffSinger ONNX) dependencies.
+# Kept separate from requirements.txt so GitHub Pages CI stays lightweight.
+onnxruntime>=1.19.0
+pypinyin>=0.53.0
+numpy>=1.26.0
+scipy>=1.13.0
+soundfile>=0.12.1
+PyYAML>=6.0.1
+huggingface_hub>=0.25.0

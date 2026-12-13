@@ -17,33 +17,52 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 
 COLLECTION_ORDER: list[tuple[str, str]] = [
     ("sample_xuetang", "學堂樂歌範例集（1910s）"),
+    ("xingong_changgeji", "心工唱歌集（1937）"),
 ]
 
 COLLECTION_TITLES: dict[str, str] = {
     "sample_xuetang": "《學堂樂歌範例集》",
+    "xingong_changgeji": "《心工唱歌集》",
 }
 
 VOLUME_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯（骨架驗證用）",
+    "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
 }
 
 COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
 
 VOLUME_NAV_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯",
+    "xingong_changgeji": "全一冊",
 }
 
 # Single-level (flat) collections whose song folders sit directly under docs/<slug>/
 SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "sample_xuetang",
+    "xingong_changgeji",
 }
 
-BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, str] = {
-    "sample_xuetang": "近代中國／民國時期學堂樂歌與學校唱歌教材書訊與原書掃描頁（共 {img_count} 頁）。",
+BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
+    "xingong_changgeji": {
+        "P001.jpg": "封面：《心工唱歌集》。",
+        "P002.jpg": "吳稚暉先生序（一）。",
+        "P003.jpg": "吳稚暉先生序（二，民國十九年八月吳敬恆）／黃今吾（黃自）先生序（一）。",
+        "P004.jpg": "黃今吾（黃自）先生序（二）。",
+        "P005.jpg": "黃今吾（黃自）先生序（三，民國二十五年冬後學黃自）。",
+        "P006.jpg": "沈心工自序（民國二十五年冬）。",
+        "P007.jpg": "目錄（一）：第 1–36 首（頁 1–36）。",
+        "P008.jpg": "目錄（二）：第 37–82 首（頁 36–68）。",
+        "P009.jpg": "樂理附頁：〈各調長音階與鍵盤〉。",
+        "P078.jpg": "版權頁：中華民國二十六年三月出版，著者／發行者沈心工，文瑞印書館印，生活書店代售。",
+        "P079.jpg": "封底。",
+    },
 }
 
 BOOK_INFO_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
-BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {}
+BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
+    "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
+}
 
 DEFAULT_BOOK_INFO_SEO_TEMPLATE = (
     "收錄近代中國／民國時期{col_title}（{vol_title}）之原書封面、目錄、序言與版權頁掃描檔案（共 {img_count} 頁）。"
@@ -61,6 +80,11 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "本冊為 **Re:Changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。"
         "正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。"
     ),
+    ("xingong_changgeji", "xingong_changgeji"): (
+        "《心工唱歌集》（原名《學校唱歌集》）為沈心工自光緒二十九年（1903）起於南洋公學附屬小學編創之學堂樂歌增訂合集，"
+        "於民國二十六年（1937）三月由沈心工自印發行、文瑞印書館印刷、生活書店代售，前有吳稚暉序、黃今吾（黃自）序與著者自序，"
+        "全書共收錄 82 首單聲部五線譜歌曲（上海圖書館藏本，索書號 `A541 212 0015 2099B`）。"
+    ),
 }
 
 VOLUME_BLOCKQUOTES = VOLUME_NOTES
@@ -69,10 +93,14 @@ VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "sample_xuetang": "曲次",
+    "xingong_changgeji": "曲次",
 }
 
 FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     "sample_xuetang": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "xingong_changgeji": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
 }

@@ -15,7 +15,7 @@ from .catalog import (
 from .tmd_parser import parse_metadata
 from .utils import choose_main_tmd, natural_sort_key
 
-MKDOCS_CONFIG_HEADER = """site_name: Re:Changge — 近代中國／民國時期學堂樂歌與學校唱歌數位典藏
+MKDOCS_CONFIG_HEADER = """site_name: Re:Changge — 民國歌謠重建
 site_description: 近代中國與民國時期學堂樂歌、中小學唱歌教科書之原版樂譜、數位重建五線譜、TMD 簡譜與伴奏音檔數位典藏。
 site_url: https://tmdlang.github.io/rechangge/
 repo_name: TMDLang/rechangge
@@ -76,8 +76,15 @@ def _yaml_quote(text: str) -> str:
     return f'"{escaped}"'
 
 
+def _try_main_tmd(song_dir: Path) -> Path | None:
+    try:
+        return choose_main_tmd(song_dir)
+    except RuntimeError:
+        return None
+
+
 def _song_nav_entry(song_dir: Path, docs_dir: Path) -> tuple[str, str] | None:
-    main_tmd = choose_main_tmd(song_dir)
+    main_tmd = _try_main_tmd(song_dir)
     if not main_tmd:
         return None
     title, _, _, _ = parse_metadata(main_tmd.read_text(encoding="utf-8"))
@@ -108,7 +115,7 @@ def write_song_index_json(docs_dir: Path) -> Path:
             for item in sorted(vol_dir.iterdir(), key=lambda p: natural_sort_key(p.name)):
                 if not item.is_dir() or item.name in ("0_book_info",) or item.name.startswith("."):
                     continue
-                main_tmd = choose_main_tmd(item)
+                main_tmd = _try_main_tmd(item)
                 if not main_tmd:
                     continue
                 title, _, _, score_info = parse_metadata(main_tmd.read_text(encoding="utf-8"))

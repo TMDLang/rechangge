@@ -1,5 +1,5 @@
 {
-  "total": 1,
+  "total": 4,
   "songs": [
     {
       "id": "sample_xuetang/01_songbie",
@@ -11,6 +11,39 @@
       "meter": "4/4",
       "tempo": "84",
       "url": "sample_xuetang/01_songbie/"
+    },
+    {
+      "id": "xingong_changgeji/01_meizai_zhonghua",
+      "title": "美哉中華",
+      "collection": "xingong_changgeji",
+      "collection_title": "《心工唱歌集》",
+      "volume": "xingong_changgeji",
+      "key": "B,",
+      "meter": "4/4",
+      "tempo": "104",
+      "url": "xingong_changgeji/01_meizai_zhonghua/"
+    },
+    {
+      "id": "xingong_changgeji/02_tongbao_tongbao_xu_aiguo",
+      "title": "同胞同胞須愛國",
+      "collection": "xingong_changgeji",
+      "collection_title": "《心工唱歌集》",
+      "volume": "xingong_changgeji",
+      "key": "F",
+      "meter": "2/4",
+      "tempo": "100",
+      "url": "xingong_changgeji/02_tongbao_tongbao_xu_aiguo/"
+    },
+    {
+      "id": "xingong_changgeji/03_geming_bi_xian_ge_renxin",
+      "title": "革命必先格人心",
+      "collection": "xingong_changgeji",
+      "collection_title": "《心工唱歌集》",
+      "volume": "xingong_changgeji",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "xingong_changgeji/03_geming_bi_xian_ge_renxin/"
     }
   ]
 }

@@ -1,4 +1,4 @@
-site_name: Re:Changge — 近代中國／民國時期學堂樂歌與學校唱歌數位典藏
+site_name: Re:Changge — 民國歌謠重建
 site_description: 近代中國與民國時期學堂樂歌、中小學唱歌教科書之原版樂譜、數位重建五線譜、TMD 簡譜與伴奏音檔數位典藏。
 site_url: https://tmdlang.github.io/rechangge/
 repo_name: TMDLang/rechangge
@@ -53,3 +53,9 @@ nav:
       - 總覽: sample_xuetang/index.md
       - 書訊與掃描頁: sample_xuetang/0_book_info/index.md
       - "01 送別": sample_xuetang/01_songbie/index.md
+  - 心工唱歌集（1937）:
+      - 總覽: xingong_changgeji/index.md
+      - 書訊與掃描頁: xingong_changgeji/0_book_info/index.md
+      - "01 美哉中華": xingong_changgeji/01_meizai_zhonghua/index.md
+      - "02 同胞同胞須愛國": xingong_changgeji/02_tongbao_tongbao_xu_aiguo/index.md
+      - "03 革命必先格人心": xingong_changgeji/03_geming_bi_xian_ge_renxin/index.md

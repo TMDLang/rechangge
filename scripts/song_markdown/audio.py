@@ -28,6 +28,8 @@ def discover_audio_assets(
     for path in paths:
         if path.name == f"{stem}.mp3":
             label = "鋼琴伴奏版" if audio_is_piano else "原曲伴奏版"
+        elif path.name.endswith("_diffsinger.mp3"):
+            label = "DiffSinger 中文歌聲合成版"
         elif path.name.endswith("_neutrino.mp3"):
             label = "NEUTRINO 歌聲合成版"
         else:

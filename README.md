@@ -1,4 +1,4 @@
-# Re:Changge — 近代中國／民國時期學堂樂歌與學校唱歌數位典藏
+# Re:Changge — 民國歌謠重建
 
 **Re:Changge** 是以 [TMD (Timebase Mark Down)](https://github.com/TMDLang/TmdSwift) 與 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 建構的歷史樂譜數位典藏計畫，專注於系統化保存、轉錄與重現清末民初至民國時期的學堂樂歌、中小學唱歌教科書、校歌與歷史期刊樂譜。
 
