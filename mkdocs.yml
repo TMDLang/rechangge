@@ -1,0 +1,55 @@
+site_name: Re:Changge — 近代中國／民國時期學堂樂歌與學校唱歌數位典藏
+site_description: 近代中國與民國時期學堂樂歌、中小學唱歌教科書之原版樂譜、數位重建五線譜、TMD 簡譜與伴奏音檔數位典藏。
+site_url: https://tmdlang.github.io/rechangge/
+repo_name: TMDLang/rechangge
+repo_url: https://github.com/TMDLang/rechangge
+theme:
+  name: material
+  language: zh-TW
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: 切換深色模式
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: 切換淺色模式
+  features:
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js
+  - javascripts/abc-render.js
+  - javascripts/audio-analytics.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首頁: index.md
+  - 史料來源: sources.md
+  - 學堂樂歌範例集（1910s）:
+      - 總覽: sample_xuetang/index.md
+      - 書訊與掃描頁: sample_xuetang/0_book_info/index.md
+      - "01 送別": sample_xuetang/01_songbie/index.md

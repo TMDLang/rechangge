@@ -1,0 +1,16 @@
+{
+  "total": 1,
+  "songs": [
+    {
+      "id": "sample_xuetang/01_songbie",
+      "title": "送別",
+      "collection": "sample_xuetang",
+      "collection_title": "《學堂樂歌範例集》",
+      "volume": "sample_xuetang",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "sample_xuetang/01_songbie/"
+    }
+  ]
+}
