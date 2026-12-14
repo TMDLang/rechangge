@@ -1,0 +1,22 @@
+X:1
+T:滿江紅
+M:4/4
+L:1/16
+Q:1/4=84
+K:F
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+A4 c4 C2 D2 F4 | G4 A2 G2 F8 | D4 C2 D2 F3 G A2 c2 | G16 |
+w: 怒 髮 冲 _ 冠 | 憑 欄 _ 處 | 瀟 瀟 _ 雨 _ _ _ | 歇
+A4 F2 A2 c6 z2 | f2 c2 d2 A2 G8 | F2 G A G F D2 C8 | c4 c2 d2 A4 A2 F2 |
+w: 抬 望 _ 眼 | 仰 天 長 _ 嘯 | 壯 懷 _ 激 _ _ 烈 | 三 十 _ 功 名 _
+G6 A2 G4 z4 | A4 c4 f4 d2 c2 | A4 G2 A G F8 | C4 F2 G2 A4 c4 |
+w: 塵 與 土 | 八 千 里 路 _ | 雲 和 _ _ 月 | 莫 等 閒 白 了
+F6 G2 A8 | G4 F2 D2 C8 | c8 C2 D2 F4 | G4 A2 G2 F8 |
+w: 少 年 頭 | 空 悲 _ 切 | 靖 康 _ 恥 | 猶 未 _ 雪
+D4 C2 D2 F3 G A2 c2 | G12 z4 | A4 F2 A2 c8 | f2 c2 d2 A2 G8 |
+w: 吾 讎 恨 何 _ 時 _ | 滅 | 駕 長 _ 車 | 踏 _ _ _ 破
+F2 G A G F D2 C8 | c4 c2 d2 A4 A2 F2 | G4 A4 G8 | A4 c4 f4 d2 c2 |
+w: 賀 蘭 _ 山 _ _ 缺 | 壯 志 _ 飢 餐 _ | 虜 奴 肉 | 笑 談 渴 飲 _
+A4 G2 A G F6 z2 | C4 F2 G2 A4 c4 | F6 G2 A8 | G4 F2 D2 C8 |]
+w: 匈 奴 _ _ 血 | 待 從 頭 收 拾 | 舊 山 河 | 朝 天 _ 闕

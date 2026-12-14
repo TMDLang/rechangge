@@ -18,16 +18,19 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 COLLECTION_ORDER: list[tuple[str, str]] = [
     ("sample_xuetang", "學堂樂歌範例集（1910s）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
+    ("qingnianjun_geji", "青年軍歌集（1945）"),
 ]
 
 COLLECTION_TITLES: dict[str, str] = {
     "sample_xuetang": "《學堂樂歌範例集》",
     "xingong_changgeji": "《心工唱歌集》",
+    "qingnianjun_geji": "《青年軍歌集》",
 }
 
 VOLUME_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯（骨架驗證用）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
+    "qingnianjun_geji": "青年軍人叢書第十五種（1945）",
 }
 
 COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
@@ -35,12 +38,14 @@ COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
 VOLUME_NAV_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯",
     "xingong_changgeji": "全一冊",
+    "qingnianjun_geji": "全一冊",
 }
 
 # Single-level (flat) collections whose song folders sit directly under docs/<slug>/
 SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "sample_xuetang",
     "xingong_changgeji",
+    "qingnianjun_geji",
 }
 
 BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
@@ -57,11 +62,18 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P078.jpg": "版權頁：中華民國二十六年三月出版，著者／發行者沈心工，文瑞印書館印，生活書店代售。",
         "P079.jpg": "封底。",
     },
+    "qingnianjun_geji": {
+        "P001.jpg": "封面：《青年軍人叢書 第十五種 青年軍歌集》，軍事委員會全國知識青年志願從軍編練總監部印行，中華民國三十四年六月。",
+        "P002.jpg": "〈青年軍人叢書編輯大意〉（青年軍人叢書編輯委員會，民國三十四年六月一日）。",
+        "P003.jpg": "目次（一）：第 1–23 首（頁 1–36）。",
+        "P004.jpg": "目次（二）：第 24–40 首（頁 38–65）。",
+    },
 }
 
 BOOK_INFO_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
+    "qingnianjun_geji": "軍事委員會全國知識青年志願從軍編練總監部印行《青年軍歌集》（青年軍人叢書第十五種，民國三十四年六月）封面、編輯大意與目次掃描（共 {img_count} 頁）。",
 }
 
 DEFAULT_BOOK_INFO_SEO_TEMPLATE = "收錄近代中國／民國時期{col_title}（{vol_title}）之原書封面、目錄、序言與版權頁掃描檔案（共 {img_count} 頁）。"
@@ -81,6 +93,10 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "於民國二十六年（1937）三月由沈心工自印發行、文瑞印書館印刷、生活書店代售，前有吳稚暉序、黃今吾（黃自）序與著者自序，"
         "全書共收錄 82 首單聲部五線譜歌曲（上海圖書館藏本，索書號 `A541 212 0015 2099B`）。"
     ),
+    ("qingnianjun_geji", "qingnianjun_geji"): (
+        "《青年軍歌集》（青年軍人叢書第十五種）於中華民國三十四年（1945）六月由軍事委員會全國知識青年志願從軍編練總監部印行，"
+        "全書以簡譜印製，共收錄 40 首曲目，涵蓋中華民國國歌、國旗歌、二戰同盟國國歌、各軍校／軍種及青年遠征軍師團歌、抗戰愛國與激勵歌曲。"
+    ),
 }
 
 VOLUME_BLOCKQUOTES = VOLUME_NOTES
@@ -90,6 +106,7 @@ VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "sample_xuetang": "曲次",
     "xingong_changgeji": "曲次",
+    "qingnianjun_geji": "曲次",
 }
 
 FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
@@ -97,6 +114,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "xingong_changgeji": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "qingnianjun_geji": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
 }

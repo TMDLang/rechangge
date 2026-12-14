@@ -1,0 +1,24 @@
+X:1
+T:大家唱
+M:4/4
+L:1/16
+Q:1/4=120
+K:D
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+D2 A A A2 A2 F2 A2 ^G2 A2 | ^G2 A2 G2 A2 A B A =G F2 E2 | D2 F E D2 D F A2 D F A4- | A2 B ^G A2 B G A4 A B A =G |
+w: 來 來 來 來 來 你 來 我 來 | 他 來 他 來 我 們 大 家 一 齊 | 來 一 齊 來 來 唱 歌 來 唱 歌 | _ 來 唱 歌 來 唱 歌 我 們 一 齊
+F2 E2 D2 F E D8 | !p! d2 c B A2 G2 F2 G2 A2 F G | !f! A8 d2 c B A2 G2 | F2 G2 A2 F G A8 |
+w: 來 唱 歌 來 唱 歌 | 一 個 人 唱 歌 多 寂 寞 多 寂 | 寞 一 羣 人 唱 歌 | 多 快 活 多 快 活
+D3 F A6 D F A2 A2 | B2 A2 D2 E2 F2 G2 A4 | B3 G E2 E E A2 A2 A2 A2 | A B A G F2 E2 D8 |
+w: 你 別 說 我 們 唱 歌 | 儘 是 Do Re Mi Fa Sol | 你 別 笑 我 們 唱 歌 都 是 | 哇 哩 哇 哩 哇 啦 叫
+d3 d c2 B B A2 G2 F2 G2 | A8 d3 d c2 B B | A2 G2 F2 G2 A8 | d d d d A A A A F F F F D D D D |
+w: 唱 歌 使 我 們 勇 敢 向 前 | 進 唱 歌 使 我 們 | 年 青 又 活 潑 | 來 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+D2 D D F2 F2 F2 F2 z4 | E2 E E G2 G2 G2 G2 z4 | F2 F F A2 A2 A2 A2 z4 | G2 G G B2 B2 B2 B2 z4 |
+w: 小 孩 子 來 呀 唱 呀 | 老 人 家 來 呀 唱 呀 | 小 娘 娘 來 呀 唱 呀 | 大 嫂 子 來 呀 唱 呀
+A2 A A c2 c2 c2 c2 z4 | B2 B B d2 d2 d2 d2 z4 | f3 e d2 A2 F2 G2 A2 A2 | B3 G E2 E2 A3 F D2 D2 |
+w: 同 學 們 來 呀 唱 呀 | 同 志 們 來 呀 唱 呀 | 大 家 一 齊 來 呀 唱 呀 | 來 呀 唱 呀 來 呀 唱 呀
+D3 F A12 | F3 A d12 | f3 d A2 A A d2 F G A2 A A | A2 F E D2 E F ^G2 G G A2 A A |
+w: 我 們 唱 | 我 們 唱 | 大 家 唱 我 們 盡 情 的 唱 我 們 | 高 聲 的 唱 我 們 盡 情 的 唱 我 們
+d2 A2 d2 A A d2 A2 d2 A A | d2 A2 f4 e4 d4 |]
+w: 大 家 唱 我 們 大 家 唱 我 們 | 大 家 一 齊 唱

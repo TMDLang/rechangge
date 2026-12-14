@@ -12,6 +12,7 @@ description: "以 TMD 樂譜格式數位重建清末民初至民國時期學堂�
 ## 收錄歌集
 
 - [心工唱歌集（1937）](xingong_changgeji/index.md) — 沈心工著（原名《學校唱歌集》，民國二十六年三月版）
+- [青年軍歌集（1945）](qingnianjun_geji/index.md) — 青年軍人叢書第十五種（民國三十四年六月印行）
 - [學堂樂歌範例集（1910s）](sample_xuetang/index.md) — 骨架驗證範例（收錄李叔同〈送別〉）
 
 ---

@@ -1,0 +1,20 @@
+X:1
+T:從軍樂（徐凱瑞詞、吳伯超曲）
+M:4/4
+L:1/16
+Q:1/4=120
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! D4 G3 D G2 A B A2 G2 | A4 D4 G3 D G2 A B | A2 F2 D4 G2 G G G2 A B | c2 e2 d4 c2 d e d2 B A |
+w: 聽 聽 這 怒 吼 的 洪 _ | 濤 看 看 這 彌 漫 的 | 戰 _ 雲 我 們 是 廿 紀 的 | 健 _ 兒 我 們 是 黃 帝 的
+!mf! B2 A2 G8 D3 D | !f! G2 A B c2 e2 d4 c2 B A | !mf! B2 A G A2 F2 D4 D3 D | !f! G2 A B c2 e2 d4 c2 B A |
+w: 子 _ 孫 要 用 | 我 們 的 鐵 _ 骨 重 建 這 | 大 好 的 河 _ 山 要 用 | 我 們 的 熱 _ 血 洗 滌 這
+!f! B2 A G A2 F2 G6 G2 | c6 e2 d6 G2 | c6 B2 A8 | !mf! !f! D2 D D G2 A B c2 e2 d4 |
+w: 遍 地 的 羶 _ 腥 同 | 胞 同 胞 同 | 胞 同 胞 | 我 們 是 廿 紀 的 健 _ 兒
+c2 B A B2 A G A2 F2 D4 | D3 D G2 A B c2 e2 d4 | c2 d e d2 B A B2 A2 G4- | !ff! G4 z2 G2 e8 |
+w: 我 們 是 黃 帝 的 子 _ 孫 | 我 們 代 表 了 聖 _ 潔 | 我 們 _ 代 表 了 光 _ 榮 | _ 冲 冲
+e3 d ^c3 e d6 G2 | c8 c3 B A3 c | B2 G2 A2 A A F2 D2 B B B B | !fff! A2 D2 c2 c c B2 G2 d d d d |
+w: 冲 過 渤 海 東 去 | 去 去 把 東 京 | 佔 領 無 限 的 風 霜 慰 我 們 的 | 體 魄 萬 里 的 長 波 壯 我 們 的
+!mf! e2 ^c2 d8 D2 D D | !f! G2 A B c2 e2 d4 c2 B A | !mf! B2 A G A2 F2 D3 B A3 D | G3 B A3 D G8 |]
+w: 胸 _ 襟 我 們 是 | 廿 紀 的 健 _ 兒 我 們 是 | 黃 帝 的 子 _ 孫 堅 強 勇 | 毅 同 德 同 心
