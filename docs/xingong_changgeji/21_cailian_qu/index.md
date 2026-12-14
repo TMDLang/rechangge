@@ -59,9 +59,9 @@ tmd_source:
 
 ### 編曲說明（鋼琴伴奏版）：
 
-1. 原刊即附有黃自先生所作 6/8 拍船歌式（Barcarolle）鋼琴伴奏譜。
-2. 前奏 (Intro, 4 小節)：依原刊前奏忠實轉錄，含弱起八分音符與左手搖櫓分解和弦。
-3. 主歌伴奏 (CailianQu)：右手 (PianoRH) 忠實呈現原譜主旋律，左手 (PianoLH) 依黃自原刊低音譜表分解和弦（含第 7–8 小節 C#4 轉調進行與末小節下行收束）轉錄。
+1. 原刊即附有黃自先生所作 6/8 拍船歌式（Barcarolle）雙手鋼琴大譜表伴奏。
+2. 前奏 (Intro, 4 小節)：依原刊 P031 第 1 系統大譜表逐音忠實轉錄，含右手雙聲部和聲（含高八度裝飾樂句 `D5-E5-D5` 及 `ii6 → V7 → I` 收束）與左手搖櫓分解和弦。
+3. 主歌伴奏 (CailianQu, 12 小節含弱起)：右手 (PianoRH) 以 `+` 號完整保留原刊高音譜表主旋律與內聲部和音；左手 (PianoLH) 逐音忠實轉錄黃自原刊低音譜表分解和弦（含第 4 小節屬調半終止、第 5–8 小節 `G2→A2→B2→C3→C#3→D3→E3` 半音階上行低音線與 `C#` 轉調進行、第 9–11 小節 `V6→V→V4/2→I6→ii6→V7` 進行，以及第 12 小節 `G3-D3-B2-G2` 下行收束）。
 
 
 ## 歌詞
@@ -89,8 +89,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](cailian_qu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyMxLz89Lj0_OSMxLT0_NylSCqyrLzynNTcWnoji_tCg51SovJzkepsrQ0tgcXUF8QWJ6qlWAgbGhLpAwQkgXFOWXpeYl5gHNKCjKzCtJTYkvTs4vSkWoSC3LTEmFyucmFlUC5RPzkJyYWlQM8gXUnpKixLzi5KLMApDXEKryizLTM_OskjMy81KLU-Mh3MQchIKSjFSgR_MSS0pBdmtpKTzrW_hi8rpnszcpaGlxKdoqmJlx2dsquHPZmOlb2IG0Pdk758XKee_3zHq2qePp_uan25eCTQMKAzVhCD-d1POiEST8cnfzi_ZVYLHHDV0QFU-nbHy2tufl7LbHDd3v93Q87Zv_dEIvSHbtjmcLFqLKdr7f0_NyQaOCkdGjhslGxkDesw0Tn87pfrKr52lv49PWtU93bgGaAYoEoOInOzqfzel42r7reWeHEheXvpaCLbUAl4KCwuOGCUDPPp-97sWqVc9m9D1umAgWbd4NtPHFzKnIofBi4nSy_IvFexBPPZvW_nzivKe9G57N3vFyyQog48XCnscNjc-nzH-2ZTdQ8Omu6U92L346ZR0k0J6tXQzSsmYNLOgUgMEItD3AxU0BlDCBYqCkCVT8uKEJ5g2gyzq6nu_dBHQf0DOPG3rg_gHF89oeSGw_bgC6vgcSs5CIBoqA4qlh_tNdy14sXPGsufXZipkvVswAKnu6c-_LuXOe7pv3dN1OsEaYZS9W7X_WsPxFR_uz7t4XM-cD7XNXeLpkOVAY6MonOxqe9raDhUGeASZCBaAyUODt2fhi63aQdOvqpx1tL-dvfr5mGUTR09YVoPRraKTwdEP_8_UNINUTVkM0QESetm5UMDSGS4PT1vzNT-fPV3AxAYaHqyl6ULyc2fJixW6g00CioPjveTGj_en2eU_n9z2bu_Fp73RgJL1s73mxYiMoxOd0Ptu0-fmUWS-nd4GcM6EXGERPl6x8MXUl0NynrSufbtrxbPuSZ5uXgmQXrHqye-nzFeueLQEF3bMZ65837QKqfD5lA0jxkuVPe7uAUsA8CZKd2vq0H-iZ3he92190bYQY-KJp5YtNK5_2r36xefGTnd1AwRfTpz7tBTpg0bNpe56tXQI2p__Z9KVALS-ngdLWy2UzXzTOezZ1B9DNIO6iFc8mTAPKPpuzFeSkZU1Pu6c-39L6DBjAO7ufbV4ENOHl6hlPdu16OX_308Wrn-5rACKg4c9nz342a-KzHa3PZq4AmbNn8rPFO4FSLxu7nreA0hMwoqHhCErg3TOAgQhMDfBwNNRTACVMM2hMgPJr_z5gfCs4mwIjzUQdEjXAxPZ04xpgeni6oQ8YTdC4UVAw0lOAxA4wOp43z4ekxqdT5wEZz9d2Pl07_eneRU_2zQWqebF2zpP9c59PnQnSC8vAa3uA5RgorUxrh2ZgoHOerZsBymOzO4FhAowyUJhv6wCF3o5WoKee9u2GlI9wNygAU-CLjp2g4Ns_ER7N4EQIiuanOzeD0JJZ8BiFanu2YcvLuYuez9z7bM9qIAJpAMbzjPXASHja2glhg_0E1gD0KdCGlw2bIMY82bEWqAEUX2sXP-2YC4xTYISC8vn-ZoQNQN1ApwNjHVQmAU1d0_Ni4xRQaO5oeN7Z_mzO3Jdz5j3bvhCIgDGN5LDtG4ElGDA-gL562TALZM_-ic86u0FGLJn1dPuyp_2bXzaAUgRIgzHQYWs2gcJk0-6nU9tetveDbNg3--WSrpfr1oGS6KYtT3a2vpy6HWEDqDwDZthp3S-2bX7esvDlgg6gfmgATNkHzKkvuucBRZ7s6H26bAVCG8gBS_c-2bPn2bQNT0FpqOfFssYXEzufA4vBWSuedq18NnPW02VzoRpMgGlj0n5gYni2ejKwXHqytw-o4fnK_S8b-4ABCETAwAR68tmuVSg2PJs399nEGU92dD_dsORZ24RnzXNADls358W2xmfb9oDyyfSVILR2B5J_2npfrGiC1ptzgAVVz4s-YBZpfbJryfPloHAD-urlXmAiBWugvAKCAgUtfS4u58TMnMzEvMBSqwAgle9Qo2tYUw12l42Flh2YUaNgoKALhgYKpvEKNWBBH0NkYWCih4kboYhPmAYTN0YRX7MJJm6CLA4McaA41FZDoJB5vIJZPJA2BPKBdoNUGSkYAzFEWhfIBonAeCBoiuRCYE4EiwGzI5AEhj5QJTCDQcS2dQDZ_QrAjAkUBeZNsCgwg4Lk-hYCxYDRATcVmOiRfAiMe7AoMDcBSWBiAKoG5imIWNdGBWBWUgDmK5C507rBosD8BTIXKA501f5muLnATIYUQiB7wWZsArkCmB9AJrT3Q1ywb7YCMFcoALMFyG1AWyAqt4DkdoL9MHU73FxgHkEKYWAyhvh59WSQnkZg6CsAUzTEBSv3A33fB_UFiAS7F-xDYAIHuXfXKri5IHvhMQQKfGNggIMkaoCFsK6CiTqYC4wDMBcUUxBJkKgROJZQkhCwjAA5C5hMgIUEVCmwEARZDYwmSPACC0JQtG3aAWLv3AzGEJXA8gQaCRBnA8tEpEgCRTBQbPpSBWABBtUBCTZgUaYALMtg0aoALM5AKufMVQAWaVCVwGINJAYkgaUbmAXyOCyigOUPKJCAkQssg6A6gEURSGxBBzQagcURyJwp-0DsCasVgKUSzGywPLB8UgAWUPBAhUUWsAgB2TdxBlAFJPEA7duwBCTWNkEBWKKAzFs3B-SbbY0g0W17wEkbavZ0UJiBSGAZA1LZ1ouRpUAUItOYgCOqBho9mBnKACm-gFUOWAxY74Bs2bMaZCOQhCQ5UBYCVjvQcAZWQ2iioMSOYSowpoD1BcQEYHIDhgYwTYCyGChugTxwugDWHzBTwXEOrEZAZP9msEqIm1BMBcXRUpAbgeG8Zw_IhGmg5A0s9yGmLgOFHLDwB7lq9g4FYAUAMq8LHHYzZ4FULgPFApqpwNgBltRgMUgcgooIUDED8Rew2AaZsg-UGYGFtwKw9IbGLlA9MB0A3boXUszATK3l4tK1U4AXwtE-hrEKqAJG6ALG6AImYAFlLgA)]
-- [鋼琴伴奏 TMD 檔案](cailian_qu_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyMxLz89Lj0_OSMxLT0_NylSCqyrLzynNTcWnoji_tCg51SovJzkepsrQ0tgcXUF8QWJ6qlWAgbGhLpAwQkgXFOWXpeYl5gHNKCjKzCtJTYkvTs4vSkWoSC3LTEmFyucmFlUC5RPzkJyYWlQM8kVBZmJefnxiURHQiam5qXklCCX5RZnpmXlWyRmZeanFqfEQbmIOQkFJBlCHVV5iSSnIYi0thWd9C19MXvds9qb3ezpedu95PmHLkz1bni7tf97Z8X5Pp4KWFpeirYKZGZe9rYI7l42ZvoUdyKwne-e8WDnv_Z5ZzzZ1PN3f_HT7UrAVQGGwSWjCTyf1vGgECb_c3fyifRVY7HFDF0TF0ykbn63teTm77XFDN9ANT_vmP53QC5Jdu-PZgoWosp3v9_S8XNCoYGT0qGGykTGQ92zDxKdzup_s6nna2_i0de3TnVuAZoCiBaj4yY7OZ3M6nrbvAvpFiYtLX0vBllqAS0FB4XHDBKBnn89e92LVqmcz-h43TASLNu9-vn0FUAIiijVUgSEBUqqgYKinAPJvR9fT3s0vZ7Y8m9MJCaGnrR3Pp8x_1tkADFAFYJgrPOvufdGxExgST_f0A410SixKTiwCpWugacjmv1g753FDE8RwI6Dhnb1AQQUNz7ySonwdBROFpxv6n69v0AQ64Mm-uVCrwWqe7l_wdP2yF3s7X_a0AIP16YTVT_dsfLF1-9PW1U872l7O3_x8zbIXHe1Pty971tn9bMK0Z6snA8VfLF8MjNune5bBLTXWU3iyYzfQoRD3KGg4J2bmANNrYCnI0qf9m4HaFTQCQCk4yENTAWLt04kdz_v3AZ0DdD5I9_Tup_uAsd0DsQ2q3AeoHOhoaACBnf5kbx_QZUBNLxauQHYNKBlNWP18zRoFc2A6sYD6WsFZ2UQB6MMXq_a_bNj0YmEP0D_P5qyGSD7Z0Q0UeTZl27O584FhCgkIqK8oTy5QoKClz8UFjgsraAg41BjUVINDzsZCyw7MqFEwUNAFQwMF03gg1xDINI9XMIsH0oZAPlAQJGukYAzEIGmgpCGQAxKCqIZpr-GqRbHPB799YC0KhvHxQCviFYyBpiKYKOLGUKYRSNwEyDCMB1IwISALpykgB8FTBCIQdA0JhQJY0McQWfjZuhkwcSMU8QnTYOLGKOJrNsHETZDFn07aDxSH2kowsEE8zLA2RXIhsMwBiz2b3QkkXy5aAVT5dMlKiNi2DiC7X-HZjlag6MvGLrDo077dILm-hUAxYGEMN_XJjgYkHwITLVj0xVSQWc-nbACqfrJjLUSsa6PCs7WLFZ52zAWZO60bLPpy2UyQuUBxoKv2N8PNfd48HymEQPaCzdgEcsXTqW0gE9r7IS7YN1vh5ZIuhZfr1oHcBrQFonILSG4n2A9Tt8PNBZbBSCH8dOo8iJ9XTwbpaQSGvgIwx0JcsHI_0Pd9UF-ASLB7wT4EZkiQe3etgpsLshceQ6DANwYGOEiiRsEMSJqog7nAOABzQTEFkQSJGoFjCSUJAUtSkLOAyeTF_olQpcBiBWQ1MJogwfu0dSUo2jbtALF3bgZjiMqnS2ZBIwHi7GcbtiBFEiiCgWLTlyoA6x2oDkiwPV3To_Bi4xRYtCo872wHqZwzV-HlHEhAAXVvB0UFiHy-pRXMAnkcFlHAIg4USMDIfbEN5prnLSAdLxd0QKPxaW8XyJwp-0DsCasVXnTDzQbLP9nRq_B02Qp4oMIi69m8uSD7Js4AqoAkHqB9G5aAxNomKDxrngMyb90ckG-2NYJEt-0BJ22o2dNBYQYin60Fh1hbL0aWAlGITGMCjqgaaPRgL7xg8fVy7iKw2POZe0G27FkNshFIQpIcKAs9m7EeGs5PW0GZDlkUlNgxTAXG1IuZUyEmAJMbMDSAaQKUxUBxC-SB0wWo7oGaCo5zYHUEIvs3g1VC3IRiKiiOloLcCAznPXtAJkwDJe-nK2ZATF0GCrkXEztBrpq9Q-HlLFD4Pe0Ch93MWSCVy0CxgGYqMHZerGgCi0HiEFREgIoZiL9e9IFC4uk-UGZ8smuJwvPloPiDpDlQOgC6dS-kmIGZilkGgyoGfGUwwjVE1Q-IKgFUgMIqBWKqB_xWGAEZZhBTkJjAIgHIMAcrBJYFUFvUkS0HcpBsh9oC0g40FljUQ-XAtS326gy7L4C6IW6DuBMeurp2CuBaVwHIgId0tI9hLJqAEbqAMbqACVhAmQsA)]
+- [主旋律 TMD 檔案](cailian_qu.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyMxLz89Lj0_OSMxLT0_NylSCqyrLzynNTcWnoji_tCg51SovJzkepsrQ0tgcXUF8QWJ6qlWAgbGhLpAwQkgXFOWXpeYl5gHNKCjKzCtJTYkvTs4vSkWoSC3LTEmFyucmFlUC5RPzkJyYWlQM8gXUnpKixLzi5KLMApDXEKryizLTM_OskjMy81KLU-Mh3MQchIKSjFSgR_MSS0pBdmtpKTzrW_hi8rpnszcpaGlxKdoqmJlx2dsquHPZmOlb2IG0Pdk758XKee_3zHq2qePp_uan25eCTQMKAzVhCD-d1POiEST8cnfzi_ZVYLHHDV0QFU-nbHy2tufl7LbHDd3v93Q87Zv_dEIvSHbtjmcLFqLKdr7f0_NyQaOCkdGjhslGxkDesw0Tn87pfrKr52lv49PWtU93bgGaAYoEoOInOzqfzel42r7reWeHEheXvpaCLbUAl4KCwuOGCUDPPp-97sWqVc9m9D1umAgWbd4NtPHFzKnIofBi4nSy_IvFexBPPZvW_nzivKe9G57N3vFyyQog48XCnscNjc-nzH-2ZTdQ8Omu6U92L346ZR0k0J6tXQzSsmYNLOgUgMEItD3AxU0BlDCBYqCkCVT8uKEJ5g2gyzq6nu_dBHQf0DOPG3rg_gHF89oeSGw_bgC6vgcSs5CIBoqA4qlh_tNdy14sXPGsufXZipkvVswAKnu6c-_LuXOe7pv3dN1OsEaYZS9W7X_WsPxFR_uz7t4XM-cD7XNXeLpkOVAY6MonOxqe9raDhUGeASZCBaAyUODt2fhi63aQdOvqpx1tL-dvfr5mGUTR09YVoPRraKTwdEP_8_UNINUTVkM0QESetm5UMDSGS4PT1vzNT-fPV3AxAYaHqyl6ULyc2fJixW6g00CioPjveTGj_en2eU_n9z2bu_Fp73RgJL1s73mxYiMoxOd0Ptu0-fmUWS-nd4GcM6EXGERPl6x8MXUl0NynrSufbtrxbPuSZ5uXgmQXrHqye-nzFeueLQEF3bMZ65837QKqfD5lA0jxkuVPe7uAUsA8CZKd2vq0H-iZ3he92190bYQY-KJp5YtNK5_2r36xefGTnd1AwRfTpz7tBTpg0bNpe56tXQI2p__Z9KVALS-ngdLWy2UzXzTOezZ1B9DNIO6iFc8mTAPKPpuzFeSkZU1Pu6c-39L6DBjAO7ufbV4ENOHl6hlPdu16OX_308Wrn-5rACKg4c9nz342a-KzHa3PZq4AmbNn8rPFO4FSLxu7nreA0hMwoqHhCErg3TOAgQhMDfBwNNRTACVMM2hMgPJr_z5gfCs4mwIjzUQdEjXAxPZ04xpgeni6oQ8YTdC4UVAw0lOAxA4wOp43z4ekxqdT5wEZz9d2Pl07_eneRU_2zQWqebF2zpP9c59PnQnSC8vAa3uA5RgorUxrh2ZgoHOerZsBymOzO4FhAowyUJhv6wCF3o5WoKee9u2GlI9wNygAU-CLjp2g4Ns_ER7N4EQIiuanOzeD0JJZ8BiFanu2YcvLuYuez9z7bM9qIAJpAMbzjPXASHja2glhg_0E1gD0KdCGlw2bIMY82bEWqAEUX2sXP-2YC4xTYISC8vn-ZoQNQN1ApwNjHVQmAU1d0_Ni4xRQaO5oeN7Z_mzO3Jdz5j3bvhCIgDGN5LDtG4ElGDA-gL562TALZM_-ic86u0FGLJn1dPuyp_2bXzaAUgRIgzHQYWs2gcJk0-6nU9tetveDbNg3--WSrpfr1oGS6KYtT3a2vpy6HWEDqDwDZthp3S-2bX7esvDlgg6gfmgATNkHzKkvuucBRZ7s6H26bAVCG8gBS_c-2bPn2bQNT0FpqOfFssYXEzufA4vBWSuedq18NnPW02VzoRpMgGlj0n5gYni2ejKwXHqytw-o4fnK_S8b-4ABCETAwAR68tmuVSg2PJs399nEGU92dD_dsORZ24RnzXNADls358W2xmfb9oDyyfSVILR2B5J_2npfrGiC1ptzgAVVz4s-YBZpfbJryfPloHAD-urlXmAiBWugvAKCAgUtfS4u58TMnMzEvMBSqwAgle9Qo2tYUw12l42Flh2YUaNgoKALhgYKpvEKNWBBH0NkYWCih4kboYhPmAYTN0YRX7MJJm6CLA4McaA41FZDoJB5vIJZPJA2BPKBdoNUGSkYAzFEWlfBBIiNgTwjqBm6CqZILgTmRLAYMDsCSWDoA1UCMxhEbFsHkN2vAMyYQFFg3gSLAjMoSK5vIVAMGB1wU4GJHsmHwLgHiwJzE5AEJgagamCegoh1bVQAZiUFYL4CmTutGywKzF8gc4HiQFftb4abC8xkSCEEshdsxiaQK4D5AWRCez_EBftmKwBzhQIwW4DcBrQFonILSG4n2A9Tt8PNBeYRpBAGJmOIn1dPBulpBIa-AjBFQ1ywcj_Q931QX4BIsHvBPgQmcJB7d62CmwuyFx5DxuDANwVL1AALYWB0qIO5wDgAc0ExBZEEiRqB4wwlCQHLCJCzgMkEWEhAlQILQZDVwGiCBC-wIARF26YdIPbOzWAMUQksT6CRAHE2sExEiiRQBAPFpi9VABZgUB2QYAMWZQrAsgwWrQrA4gykcs5cBWCRBlUJLNZAYkASWLqBWSCPwyIKWP6AAgkYucAyCKoDWBSBxBZ0QKMRWByBzJmyD8SesFoBWCrBzAbLA8snBWABBQ9UWGQBixCQfRNnAFVAEg_Qvg1LQGJtExSAJQrIvHVzQL7Z1ggS3bYHnLShZk8HhRmIBJYxIJVtvRhZCkRhZiFIZIF4CDlItkTEF7DKAYsB6x2QLXtWg2wEkpAkB8pCwGoHGs7AaghNFJTYMUwFxhSwvoCYAExuwNAApglQFgPFLZAHThfA-gNmKjjOgdUIiOzfDFYJcROKqaA4WgpyIzCc9-wBmTANlLyB5T7E1GWgkAMW_iBXzd6hAKwAQOZ1gcNu5iyQymWgWEAzFRg7wJIaLAaJQ1ARASpmIP4CFtsgU_aBMiOw8FYAlt7Q2AWqB6YDoFv3QooZmKm1XFy6dgrwQjjaxzBWAVXACF3AGF3ABCygzAUA)]
+- [鋼琴伴奏 TMD 檔案](cailian_qu_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyMxLz89Lj0_OSMxLT0_NylSCqyrLzynNTcWnoji_tCg51SovJzkepsrQ0tgcXUF8QWJ6qlWAgbGhLpAwQkgXFOWXpeYl5gHNKCjKzCtJTYkvTs4vSkWoSC3LTEmFyucmFlUC5RPzkJyYWlQM8kVBZmJefnxiURHQiam5qXklCCX5RZnpmXlWyRmZeanFqfEQbmIOQkFJBlCHVV5iSSnIYi0thWd9C19MXvds9qb3ezpedu95PmHLkz1bni7tf97Z8X5Pp4KWFpeirYKZGZe9rYI7l42ZvoUdyKwne-e8WDnv_Z5ZzzZ1PN3f_HT7UrAVQGGwSWjCTyf1vGgECb_c3fyifRVY7HFDF0TF0ykbn63teTm77XFDN9ANT_vmP53QC5Jdu-PZgoWosp3v9_S8XNCoYGT0qGGykTGQ92zDxKdzup_s6nna2_i0de3TnVuAZoCiBaj4yY7OZ3M6nrbvAvpFiYtLX0vBllqAS0FB4XHDBKBnn89e92LVqmcz-h43TASLNu9-vn0FUAIiijVUgSEBUqqgYKinAPJvR9fT3s0vZ7Y8m9MJCaGnrR3Pp8x_1tkADFAFYJgrPOvufdGxExgST_f0A410SixKTiwCpWugaS9nz3zW2Q2x5emS5S_WznmxcAXEuscNTRCLjIAWdfYCRRQ0PPNKivJ1FEwUnm7of76-QRPomCf75kKcoQBKtgrP16xRAJKbdz_fuhFu4MuGCS_nb366f8HT9cte7O182dMCDP2nE1Y_7d8Msn32TGAMv2xeAYvqDqDUy9Uznraufrpr2YvFc18u3vdsRdPT_qUKCS6muq6mui6mCQpP-7sUEjIzzRQetU1SCDMHU54JCs-mbHs2dz7QZy862p9uXwY0_tmEac9WT37a0fZi-WKgDU_3LIP7zFhP4cmO3cCQgfhYQcM5MTMHmEECS3UUDI2gngS5c8_GF1u3g3wLcbGCRgAoGwV5aCo82Q10lXaCwouZ85-u63k2dcuT_XOfT50JCRKgJ4D-hgYq0KLp3U_3dYMc1roc7mOggvd7ZkOcCjXXB2guZpBBYxds8JO9fXCDkX0GCTtQHMCi6OnGNS9W7X_a2_V8a9OztYseNzSCZE2BWcACqkIhwd0IGHiOIMIJRDgbgwhlEOkCIlyNgaHd2wW08OWsvic7ul4s7IHY_3z7LKBnFBKclYH-39sJtOdlwyagLNQSS6AlhoZwW8LMgGaFgbCJPsgaTxAfGIEgEfMEoIdBWoHpAhiiwLgFpyNYFACdaKzrYqzrZKTrbpQAjLNuoFJ4TEOjk_KMCQUKWvpcXOCUbgWNZocag5pqcJKxsdCyAzNqFAwUdMHQQME0Hsg1jtc2jdc2BAqYxyuYxGubxQOZhjAJsEpDbVMFMwVToJhZvLaxgpGCMVCrtglEC7IJMINruGpRXOKD3yVgLQqG8fFAY-OBNJhpBmGiiBsjmDVAt0IUGUHEzCFMDHNg6kFOgmcTRADpGhIKIbCgjyGy8LN1M2DiRijiE6bBxI1RxNdsgombIIs_nbQfKA61lYiIMI_XBgW-ESQmQEoNQQxQTBgDxcDSsCAFRhfc5cAaASz2bHYnkHy5aAVQ8dMlKyFi2zqA7H6FZztagaIvG7vAok_7doPk-hYCxYBVJdzUJzsakHwOTPtg0RdTQWY9n7IBqPrJjrUQsa6NCs_WLlZ42jEXZO60brDoy2UzQeYCxYGu2t8MN_d583ykkAPZCzZjE8gVT6e2gUxo74e4YN9shZdLuhRerlsHchvQFojKLSC5nWA_TN0ONxdYQyKF_NOp8yB-Xj0ZpKcRGCsKwCIB4oKV-4G-74P6AkSC3Qv2ITA3g9y7axXcXJC98JgzBGYKUC4xBsUAJFsAqRoFI20zsLiJOjgLQTISSDlIGJyVgAQoxsAUOP5AqsDRCI1flAQIrA1Bjgcmshf7J4KdAfTsblAggiITEglPW1eCInfTDhB752Ywhqh8umQWNKognnu2YQtSVIKSAVBs-lIFYNsBqgMSuE_X9Ci82DgFFvkKzzvbQSrnzFV4OQcSnEDd20ERBiKfb2kFs0DBA4tOYEkPCkpgEnixDeaa5y0gHS8XdEAjG1hQg8yZsg_EnrBa4UU33Gyw_JMdvQpPl62ABz0sSp_Nmwuyb-IMUOkK8-mGJSCxtgkKz5rngMxbNwfkm22NINFte8AZAGr2dFCYgchna8Eh1taLiFZEboSyQHEEZRqCGfCcBy0XQfGlDU0DwBwMjkjs5SMsSl_OXQQWez5zL8ghe1aDHAUkIWkXlBefzVgPjYqnraDciywKyjUYpgIj88XMqRATgOkWGGDAZAPKq6DoB_LASQdUaUNNBScLYD0OIvs3g1VC3IRiKigal4LcCIyKPXtAJkwD5ZOnK2ZATF0GCtwXEztBrpq9Q-HlLFAQP-0CB-_MWSCVy0ARhWYqMAJfrGgCi0GiGVTWgMoriL9e9IFC4uk-UK5-smuJwvPloCiGJEtQUgG6dS-kvIKZilnIg-oefIU8wjVEVUGwqsYEJA5VYAziwisjUBqBV0fINROmJUZQJlgXqHKDGIZgQWo5IBtonYk6RCWQhtoB5SBcAbMCbjlqzQgyCyZAZFUK5kPcA6qCoEGsa6cArt0VgAx4cEf7GMaiCRihCxijC5iABZS5AA)]
 
 ## 分析
 
@@ -110,15 +110,15 @@ tmd_source:
 🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  G, D, A, B, E
-   - 調性數值:    G 大調 [相關度: 0.93, 穩定度: High, 自然音純度: 98.6%]
-   - 候選調性 (K-S): G 大調 (0.93), D 大調 (0.62), G 小調 (0.59)
+   - 核心骨幹音:  G, A, D, B, C
+   - 調性數值:    G 大調 [相關度: 0.90, 穩定度: High, 自然音純度: 98.6%]
+   - 候選調性 (K-S): G 大調 (0.90), D 大調 (0.73), E 小調 (0.54)
    - 五度圈歷程:   +1 -> +1 -> +1 -> +1
    - 各段落調性細節:
-     • [CailianQu[L1] #1]: G 大調 (r: 0.94, 自然音純度: 98.5%, 調外音: C#)
-     • [CailianQu[L2] #1]: G 大調 (r: 0.93, 自然音純度: 98.6%, 調外音: C#)
-     • [CailianQu[L3] #1]: G 大調 (r: 0.93, 自然音純度: 98.6%, 調外音: C#)
-     • [CailianQu[L4] #1]: G 大調 (r: 0.93, 自然音純度: 98.6%, 調外音: C#)
+     • [CailianQu[L1] #1]: G 大調 (r: 0.86, 自然音純度: 98.5%, 調外音: C#)
+     • [CailianQu[L2] #1]: G 大調 (r: 0.90, 自然音純度: 98.6%, 調外音: C#)
+     • [CailianQu[L3] #1]: G 大調 (r: 0.90, 自然音純度: 98.6%, 調外音: C#)
+     • [CailianQu[L4] #1]: G 大調 (r: 0.90, 自然音純度: 98.6%, 調外音: C#)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -131,18 +131,18 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ██                         2.8%
+     C  : ███████                    8.3%
      C# : █                          1.4%
-     D  : ████████████              19.4%
+     D  : █████████████████         19.4%
      D# :                            0.0%
-     E  : █████                      8.3%
+     E  : ███████                    8.3%
      F  :                            0.0%
      F# : ██                         2.8%
-     G  : ████████████████████████  37.5%
+     G  : ████████████████████████  27.8%
      G# :                            0.0%
-     A  : █████████                 13.9%
+     A  : ██████████████████        20.8%
      A# :                            0.0%
-     B  : █████████                 13.9%
+     B  : ██████████                11.1%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 160 個音符)
