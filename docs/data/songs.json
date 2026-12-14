@@ -1,5 +1,5 @@
 {
-  "total": 159,
+  "total": 170,
   "songs": [
     {
       "id": "jiaoyu_changgeji/01_laoya",
@@ -297,6 +297,127 @@
       "meter": "4/4",
       "tempo": "100",
       "url": "jiaoyu_changgeji/27_fengzheng_qu/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/01_laoya",
+      "title": "老鴉",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "F",
+      "meter": "4/4",
+      "tempo": "100",
+      "url": "xinxuan_changge_300_1906/01_laoya/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/02_zhuangbie",
+      "title": "壯別",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "xinxuan_changge_300_1906/02_zhuangbie/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/03_shiye",
+      "title": "實業",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "G",
+      "meter": "2/4",
+      "tempo": "96",
+      "url": "xinxuan_changge_300_1906/03_shiye/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/04_ru_xiaosheng",
+      "title": "汝小生",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "D",
+      "meter": "3/4",
+      "tempo": "96",
+      "url": "xinxuan_changge_300_1906/04_ru_xiaosheng/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/05_yangyang_zai_wo_zhonghua",
+      "title": "泱泱哉我中華",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "104",
+      "url": "xinxuan_changge_300_1906/05_yangyang_zai_wo_zhonghua/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/06_hehe_wo_zu",
+      "title": "赫赫我祖",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "xinxuan_changge_300_1906/06_hehe_wo_zu/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/07_guoqi_piaopiao",
+      "title": "國旗赫赫（國旗飄飄）",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "G",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "xinxuan_changge_300_1906/07_guoqi_piaopiao/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/08_zhujun_ting_wo_ge",
+      "title": "諸君聽我歌（自由鐘）",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "G",
+      "meter": "3/4",
+      "tempo": "80",
+      "url": "xinxuan_changge_300_1906/08_zhujun_ting_wo_ge/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/09_zisun_dang_nian_zuzong_gong",
+      "title": "子孫當念祖宗功（黃帝）",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "xinxuan_changge_300_1906/09_zisun_dang_nian_zuzong_gong/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/10_jianzhang_sanyue_yuanming_huo",
+      "title": "建章三月圓明火（圓明園）",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "xinxuan_changge_300_1906/10_jianzhang_sanyue_yuanming_huo/"
+    },
+    {
+      "id": "xinxuan_changge_300_1906/11_putao_meijiu",
+      "title": "葡萄美酒夜光杯（涼州詞）",
+      "collection": "xinxuan_changge_300_1906",
+      "collection_title": "《新選學校唱歌三百首・調例附錄》",
+      "volume": "xinxuan_changge_300_1906",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "xinxuan_changge_300_1906/11_putao_meijiu/"
     },
     {
       "id": "sample_xuetang/01_songbie",
