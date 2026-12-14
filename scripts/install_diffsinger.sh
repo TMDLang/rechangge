@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install local DiffSinger ONNX Chinese singing voice synthesis environment for Re:Changge.
+# Install local DiffSinger ONNX Chinese singing voice synthesis environment for Re:changge.
 #
 # Usage:
 #   sh scripts/install_diffsinger.sh

@@ -4,7 +4,7 @@ song_title: "拉縴歌"
 song_id: "xingong_changgeji_xingong_changgeji_31_laqian_ge"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈拉縴歌〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：A, 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：唉唷唉唬！哼唷哼唬！拉縴拉縴用力拉。 唉唷唉唬！哼唷呼唬！肩背酸痛脚底麻。…"
+description: "〈拉縴歌〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：A, 4/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：唉唷唉唬！哼唷哼唬！拉縴拉縴用力拉。 唉唷唉唬！哼唷呼唬！肩背酸痛脚底麻。…"
 keywords: "拉縴歌, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "laqian_ge"
     label: "鋼琴伴奏版"
     file: "laqian_ge.mp3"
+  - id: "laqian_ge_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "laqian_ge_diffsinger.mp3"
 tmd_source:
   - "laqian_ge.tmd"
   - "laqian_ge_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 拉縴歌
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="laqian_ge.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="laqian_ge_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 32，民國二十六年（1937）三月出版

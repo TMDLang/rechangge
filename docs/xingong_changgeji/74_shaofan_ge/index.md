@@ -4,7 +4,7 @@ song_title: "燒飯歌"
 song_id: "xingong_changgeji_xingong_changgeji_74_shaofan_ge"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈燒飯歌〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：D 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：萋差萋差，萋萋差！你在這裏做什麼？ 萋差萋差，萋萋差！我正煮飯正泡茶。…"
+description: "〈燒飯歌〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：D 4/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：萋差萋差，萋萋差！你在這裏做什麼？ 萋差萋差，萋萋差！我正煮飯正泡茶。…"
 keywords: "燒飯歌, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "shaofan_ge"
     label: "鋼琴伴奏版"
     file: "shaofan_ge.mp3"
+  - id: "shaofan_ge_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "shaofan_ge_diffsinger.mp3"
 tmd_source:
   - "shaofan_ge.tmd"
   - "shaofan_ge_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 燒飯歌
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shaofan_ge.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="shaofan_ge_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 62，民國二十六年（1937）三月出版

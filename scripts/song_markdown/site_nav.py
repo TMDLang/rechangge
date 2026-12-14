@@ -1,4 +1,4 @@
-"""Site-wide navigation (mkdocs.yml) and song index JSON generator for Re:Changge."""
+"""Site-wide navigation (mkdocs.yml) and song index JSON generator for Re:changge."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ from .catalog import (
 from .tmd_parser import parse_metadata
 from .utils import choose_main_tmd, natural_sort_key
 
-MKDOCS_CONFIG_HEADER = """site_name: Re:Changge — 民國歌謠重建
-site_description: Re:Changge 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
+MKDOCS_CONFIG_HEADER = """site_name: Re:changge — 民國歌謠重建
+site_description: Re:changge 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
 site_author: TMD Contributors
 site_url: https://tmdlang.github.io/rechangge/
 copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
@@ -141,17 +141,27 @@ def write_song_index_json(docs_dir: Path) -> Path:
         else:
             vol_dirs = [
                 (d.name, d)
-                for d in sorted(col_dir.iterdir(), key=lambda p: natural_sort_key(p.name))
+                for d in sorted(
+                    col_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
+                )
                 if d.is_dir() and not d.name.startswith(".") and d.name != "0_book_info"
             ]
         for vol_slug, vol_dir in vol_dirs:
-            for item in sorted(vol_dir.iterdir(), key=lambda p: natural_sort_key(p.name)):
-                if not item.is_dir() or item.name in ("0_book_info",) or item.name.startswith("."):
+            for item in sorted(
+                vol_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
+            ):
+                if (
+                    not item.is_dir()
+                    or item.name in ("0_book_info",)
+                    or item.name.startswith(".")
+                ):
                     continue
                 main_tmd = _try_main_tmd(item)
                 if not main_tmd:
                     continue
-                title, _, _, score_info = parse_metadata(main_tmd.read_text(encoding="utf-8"))
+                title, _, _, score_info = parse_metadata(
+                    main_tmd.read_text(encoding="utf-8")
+                )
                 entries.append(
                     {
                         "id": item.relative_to(docs_dir).as_posix(),
@@ -167,7 +177,13 @@ def write_song_index_json(docs_dir: Path) -> Path:
                 )
     out = docs_dir / "data" / "songs.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"total": len(entries), "songs": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out.write_text(
+        json.dumps(
+            {"total": len(entries), "songs": entries}, ensure_ascii=False, indent=2
+        )
+        + "\n",
+        encoding="utf-8",
+    )
     return out
 
 
@@ -191,8 +207,14 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                 lines.append(f"      - 書訊與掃描頁: {col_slug}/0_book_info/index.md")
             for extra_title, extra_path in COLLECTION_EXTRA_NAV_ITEMS.get(col_slug, []):
                 lines.append(f"      - {_yaml_quote(extra_title)}: {extra_path}")
-            for item in sorted(col_dir.iterdir(), key=lambda p: natural_sort_key(p.name)):
-                if not item.is_dir() or item.name == "0_book_info" or item.name.startswith("."):
+            for item in sorted(
+                col_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
+            ):
+                if (
+                    not item.is_dir()
+                    or item.name == "0_book_info"
+                    or item.name.startswith(".")
+                ):
                     continue
                 entry = _song_nav_entry(item, docs_dir)
                 if entry:
@@ -200,7 +222,9 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
         else:
             vol_dirs = [
                 d
-                for d in sorted(col_dir.iterdir(), key=lambda p: natural_sort_key(p.name))
+                for d in sorted(
+                    col_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
+                )
                 if d.is_dir() and not d.name.startswith(".") and d.name != "0_book_info"
             ]
             if not vol_dirs:
@@ -215,10 +239,20 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                     rel = (vol_dir / "index.md").relative_to(docs_dir).as_posix()
                     lines.append(f"          - 總覽: {rel}")
                 if (vol_dir / "0_book_info" / "index.md").is_file():
-                    rel = (vol_dir / "0_book_info" / "index.md").relative_to(docs_dir).as_posix()
+                    rel = (
+                        (vol_dir / "0_book_info" / "index.md")
+                        .relative_to(docs_dir)
+                        .as_posix()
+                    )
                     lines.append(f"          - 書訊與掃描頁: {rel}")
-                for item in sorted(vol_dir.iterdir(), key=lambda p: natural_sort_key(p.name)):
-                    if not item.is_dir() or item.name == "0_book_info" or item.name.startswith("."):
+                for item in sorted(
+                    vol_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
+                ):
+                    if (
+                        not item.is_dir()
+                        or item.name == "0_book_info"
+                        or item.name.startswith(".")
+                    ):
                         continue
                     entry = _song_nav_entry(item, docs_dir)
                     if entry:

@@ -4,7 +4,7 @@ song_title: "快快布穀"
 song_id: "xingong_changgeji_xingong_changgeji_41_kuaikuai_bugu"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈快快布穀〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 6/8。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 春風暖，收春熟，豆麥滿場堆足。來一鳥，聲斷續，叫徧東西南北。 各各各各，各各各各，聽口氣，如叮囑，叮囑農夫布穀，光…"
+description: "〈快快布穀〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 6/8。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 春風暖，收春熟，豆麥滿場堆足。來一鳥，聲斷續，叫徧東西南北。 各各各各，各各各各，聽口氣，如叮囑，叮囑農夫布穀，光…"
 keywords: "快快布穀, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "kuaikuai_bugu"
     label: "鋼琴伴奏版"
     file: "kuaikuai_bugu.mp3"
+  - id: "kuaikuai_bugu_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "kuaikuai_bugu_diffsinger.mp3"
 tmd_source:
   - "kuaikuai_bugu.tmd"
   - "kuaikuai_bugu_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 快快布穀
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="kuaikuai_bugu.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="kuaikuai_bugu_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 39，民國二十六年（1937）三月出版

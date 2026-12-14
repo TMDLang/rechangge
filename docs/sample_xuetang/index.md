@@ -5,7 +5,7 @@ description: "收錄近代中國／民國時期《學堂樂歌範例集》（範
 
 # 《學堂樂歌範例集》 範例選輯（骨架驗證用）
 
-> 本冊為 **Re:Changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。
+> 本冊為 **Re:changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。
 
 - 📖 **[書訊與卷首／卷末掃描頁（共 0 頁）](0_book_info/index.md)**
 

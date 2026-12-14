@@ -4,7 +4,7 @@ song_title: "青青竹"
 song_id: "xingong_changgeji_xingong_changgeji_42_qingqing_zhu"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈青青竹〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 4/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：青青竹，一一彎之，三竿折為六。 三竿成一束，盡力彎之不易曲。…"
+description: "〈青青竹〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 4/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：青青竹，一一彎之，三竿折為六。 三竿成一束，盡力彎之不易曲。…"
 keywords: "青青竹, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "qingqing_zhu"
     label: "鋼琴伴奏版"
     file: "qingqing_zhu.mp3"
+  - id: "qingqing_zhu_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "qingqing_zhu_diffsinger.mp3"
 tmd_source:
   - "qingqing_zhu.tmd"
   - "qingqing_zhu_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 青青竹
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="qingqing_zhu.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="qingqing_zhu_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 40，民國二十六年（1937）三月出版

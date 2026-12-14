@@ -4,7 +4,7 @@ song_title: "新年"
 song_id: "xingong_changgeji_xingong_changgeji_63_xinnian"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈新年〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 3/2。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：小兒嬉戲，新年早起，新帽新衣，整整齊齊。 見父母，笑嬉嬉，行箇敬禮，恭喜恭喜。…"
+description: "〈新年〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 3/2。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：小兒嬉戲，新年早起，新帽新衣，整整齊齊。 見父母，笑嬉嬉，行箇敬禮，恭喜恭喜。…"
 keywords: "新年, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "xinnian"
     label: "鋼琴伴奏版"
     file: "xinnian.mp3"
+  - id: "xinnian_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "xinnian_diffsinger.mp3"
 tmd_source:
   - "xinnian.tmd"
   - "xinnian_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 新年
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="xinnian.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="xinnian_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 55，民國二十六年（1937）三月出版

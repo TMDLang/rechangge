@@ -4,7 +4,7 @@ song_title: "小兵隊"
 song_id: "xingong_changgeji_xingong_changgeji_62_xiaobingdui"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈小兵隊〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 小小兵隊真英雄，敲起銅鼓冬冬冬。 鼓聲如雷山搖動，萬眾一心向前衝。…"
+description: "〈小兵隊〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 小小兵隊真英雄，敲起銅鼓冬冬冬。 鼓聲如雷山搖動，萬眾一心向前衝。…"
 keywords: "小兵隊, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -22,6 +22,9 @@ audio:
   - id: "xiaobingdui"
     label: "鋼琴伴奏版"
     file: "xiaobingdui.mp3"
+  - id: "xiaobingdui_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "xiaobingdui_diffsinger.mp3"
 tmd_source:
   - "xiaobingdui.tmd"
   - "xiaobingdui_piano.tmd"
@@ -29,9 +32,10 @@ tmd_source:
 
 # 小兵隊
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="xiaobingdui.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="xiaobingdui_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 54–55，民國二十六年（1937）三月出版

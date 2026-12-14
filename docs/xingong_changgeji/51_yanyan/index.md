@@ -4,7 +4,7 @@ song_title: "燕燕"
 song_id: "xingong_changgeji_xingong_changgeji_51_yanyan"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈燕燕〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：燕燕！燕燕！別來又一年。 飛來！飛來！許借兩三椽。…"
+description: "〈燕燕〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：燕燕！燕燕！別來又一年。 飛來！飛來！許借兩三椽。…"
 keywords: "燕燕, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "yanyan"
     label: "鋼琴伴奏版"
     file: "yanyan.mp3"
+  - id: "yanyan_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "yanyan_diffsinger.mp3"
 tmd_source:
   - "yanyan.tmd"
   - "yanyan_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 燕燕
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yanyan.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="yanyan_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 46，民國二十六年（1937）三月出版

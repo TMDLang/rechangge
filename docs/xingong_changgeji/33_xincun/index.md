@@ -4,7 +4,7 @@ song_title: "新村"
 song_id: "xingong_changgeji_xingong_changgeji_33_xincun"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈新村〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工、作曲：朱纖雲），調號拍號：C 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：時代新，思想新，結個團體造新村。 道路寬，屋齊正，樹木綠沈沈。…"
+description: "〈新村〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工、作曲：朱纖雲），調號拍號：C 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：時代新，思想新，結個團體造新村。 道路寬，屋齊正，樹木綠沈沈。…"
 keywords: "新村, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工, 朱纖雲"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -22,6 +22,9 @@ audio:
   - id: "xincun"
     label: "鋼琴伴奏版"
     file: "xincun.mp3"
+  - id: "xincun_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "xincun_diffsinger.mp3"
 tmd_source:
   - "xincun.tmd"
   - "xincun_piano.tmd"
@@ -29,9 +32,10 @@ tmd_source:
 
 # 新村
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="xincun.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="xincun_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 作曲：朱纖雲

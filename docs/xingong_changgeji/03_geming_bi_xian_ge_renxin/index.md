@@ -32,7 +32,7 @@ tmd_source:
 
 # 革命必先格人心
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="geming_bi_xian_ge_renxin.mp3"></audio>
 - **DiffSinger 中文歌聲合成版**：<br><audio controls src="geming_bi_xian_ge_renxin_diffsinger.mp3"></audio>

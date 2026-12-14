@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render Chinese singing voice audio from a Re:Changge TMD song folder using DiffSinger ONNX.
+"""Render Chinese singing voice audio from a Re:changge TMD song folder using DiffSinger ONNX.
 
 Supports modern OpenUtau DiffSinger voicebanks (e.g. Qixuan v2.7.0 with dsdur + dspitch +
 dsvariance + acoustic + PC-NSF-HiFiGAN, as well as single-language voicebanks like Ria).
@@ -64,10 +64,20 @@ def _init_cf_icu() -> bool:
     if sys.platform != "darwin":
         return False
     try:
-        cf = ctypes.CDLL("/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation")
-        cf.CFStringCreateWithCString.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_uint32]
+        cf = ctypes.CDLL(
+            "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+        )
+        cf.CFStringCreateWithCString.argtypes = [
+            ctypes.c_void_p,
+            ctypes.c_char_p,
+            ctypes.c_uint32,
+        ]
         cf.CFStringCreateWithCString.restype = ctypes.c_void_p
-        cf.CFStringCreateMutableCopy.argtypes = [ctypes.c_void_p, ctypes.c_long, ctypes.c_void_p]
+        cf.CFStringCreateMutableCopy.argtypes = [
+            ctypes.c_void_p,
+            ctypes.c_long,
+            ctypes.c_void_p,
+        ]
         cf.CFStringCreateMutableCopy.restype = ctypes.c_void_p
         cf.CFStringTransform.argtypes = [
             ctypes.c_void_p,
@@ -96,7 +106,9 @@ def _cf_transform_to_latin(text: str) -> str | None:
     if not _init_cf_icu() or _CF is None:
         return None
     kCFStringEncodingUTF8 = 0x08000100
-    src = _CF.CFStringCreateWithCString(None, text.encode("utf-8"), kCFStringEncodingUTF8)
+    src = _CF.CFStringCreateWithCString(
+        None, text.encode("utf-8"), kCFStringEncodingUTF8
+    )
     if not src:
         return None
     mut = _CF.CFStringCreateMutableCopy(None, 0, src)
@@ -104,7 +116,9 @@ def _cf_transform_to_latin(text: str) -> str | None:
     if not mut:
         return None
     try:
-        t_latin = _CF.CFStringCreateWithCString(None, b"Any-Latin", kCFStringEncodingUTF8)
+        t_latin = _CF.CFStringCreateWithCString(
+            None, b"Any-Latin", kCFStringEncodingUTF8
+        )
         _CF.CFStringTransform(mut, None, t_latin, False)
         _CF.CFRelease(t_latin)
         buf = ctypes.create_string_buffer(max(256, len(text) * 16))
@@ -148,7 +162,9 @@ def _load_overrides() -> tuple[dict[str, list[str]], dict[str, str]]:
     if not OVERRIDES_PATH.is_file():
         return {}, {}
     data = json.loads(OVERRIDES_PATH.read_text(encoding="utf-8"))
-    words = {k: [str(x).lower() for x in v] for k, v in (data.get("words") or {}).items()}
+    words = {
+        k: [str(x).lower() for x in v] for k, v in (data.get("words") or {}).items()
+    }
     chars = {k: str(v).lower() for k, v in (data.get("chars") or {}).items()}
     return words, chars
 
@@ -209,6 +225,7 @@ def chinese_chars_to_pinyin(chars: list[str]) -> list[str]:
 # ---------------------------------------------------------------------------
 # UST Parsing
 # ---------------------------------------------------------------------------
+
 
 @dataclass
 class UstNote:
@@ -358,21 +375,37 @@ def detect_vocal_offset_seconds(
         with tempfile.TemporaryDirectory() as tmp:
             m_mid = Path(tmp) / "main.mid"
             p_mid = Path(tmp) / "piano.mid"
-            subprocess.run(["tmd", str(main_tmd), "-m", str(m_mid)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-            subprocess.run(["tmd", str(piano_tmd), "-m", str(p_mid)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+            subprocess.run(
+                ["tmd", str(main_tmd), "-m", str(m_mid)],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.PIPE,
+            )
+            subprocess.run(
+                ["tmd", str(piano_tmd), "-m", str(p_mid)],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.PIPE,
+            )
             tpq, m_tracks = _read_midi_note_tracks(m_mid)
             _, p_tracks = _read_midi_note_tracks(p_mid)
 
         if m_tracks and p_tracks:
-            # Build pitch sequence of the first sung phrase from main_notes (skipping rests/'a')
-            sung_pitches = [n.midi for n in main_notes if not n.is_rest][:20]
+            # Build pitch sequence of the first sung phrase from main_notes (skipping rests/'a').
+            # Using up to 40 notes prevents false matches against a shorter 4-bar Intro that quotes the opening.
+            sung_pitches = [n.midi for n in main_notes if not n.is_rest][:40]
             if not sung_pitches:
-                sung_pitches = [n for _, n in m_tracks[0][:20]]
+                sung_pitches = [n for _, n in m_tracks[0][:40]]
             # PianoRH is the track with highest average pitch
             rh = max(p_tracks, key=lambda t: sum(n for _, n in t) / len(t))
             rh_pitches = [n for _, n in rh]
-            # Try progressively shorter prefixes if needed, preferring match with full song remaining
-            for sig_len in (min(20, len(sung_pitches)), min(10, len(sung_pitches)), min(6, len(sung_pitches))):
+            # Try progressively shorter prefixes if needed
+            for sig_len in (
+                min(40, len(sung_pitches)),
+                min(24, len(sung_pitches)),
+                min(12, len(sung_pitches)),
+                min(6, len(sung_pitches)),
+            ):
                 if sig_len <= 0:
                     continue
                 sig = sung_pitches[:sig_len]
@@ -382,7 +415,17 @@ def detect_vocal_offset_seconds(
                     if rh_pitches[idx : idx + sig_len] == sig
                 ]
                 if matches:
-                    piano_first_tick = rh[matches[0]][0]
+                    # If Intro quotes the exact opening (match at idx 0 AND later match), skip idx 0
+                    chosen_idx = (
+                        matches[1]
+                        if (
+                            len(matches) > 1
+                            and matches[0] == 0
+                            and len(rh_pitches) > len(sung_pitches)
+                        )
+                        else matches[0]
+                    )
+                    piano_first_tick = rh[chosen_idx][0]
                     sec_per_tick = 60.0 / (main_tempo * float(tpq))
                     return (piano_first_tick - main_first_ust_tick) * sec_per_tick
     except Exception:
@@ -401,11 +444,16 @@ def detect_vocal_offset_seconds(
 # Fast dsdict-zh.yaml & Phoneme Vocab Loaders
 # ---------------------------------------------------------------------------
 
+
 def _load_phoneme_map(path: Path) -> dict[str, int]:
     if path.suffix.lower() == ".json":
         data = json.loads(path.read_text(encoding="utf-8"))
         return {str(k): int(v) for k, v in data.items()}
-    lines = [line.strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    lines = [
+        line.strip()
+        for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
     return {ph: idx for idx, ph in enumerate(lines)}
 
 
@@ -470,7 +518,10 @@ def _load_zh_dict_fast(dict_path: Path) -> tuple[dict[str, list[str]], set[str]]
 # DiffSinger ONNX Inference Engine
 # ---------------------------------------------------------------------------
 
-def _discover_model_paths(diffsinger_home: Path, voicebank_name: str | None) -> tuple[Path, Path]:
+
+def _discover_model_paths(
+    diffsinger_home: Path, voicebank_name: str | None
+) -> tuple[Path, Path]:
     vb_root = diffsinger_home / "voicebanks"
     voc_root = diffsinger_home / "vocoders"
 
@@ -483,9 +534,15 @@ def _discover_model_paths(diffsinger_home: Path, voicebank_name: str | None) -> 
         raise RuntimeError(f"No DiffSinger voicebank found under {vb_root}")
 
     if voicebank_name:
-        matches = [p for p in all_vbs if voicebank_name.lower() in str(p.relative_to(vb_root)).lower()]
+        matches = [
+            p
+            for p in all_vbs
+            if voicebank_name.lower() in str(p.relative_to(vb_root)).lower()
+        ]
         if not matches:
-            raise RuntimeError(f"Voicebank '{voicebank_name}' not found under {vb_root}")
+            raise RuntimeError(
+                f"Voicebank '{voicebank_name}' not found under {vb_root}"
+            )
         vb_dir = matches[0]
     else:
         # Prefer qixuan if installed
@@ -497,7 +554,9 @@ def _discover_model_paths(diffsinger_home: Path, voicebank_name: str | None) -> 
     voc_matches = sorted(voc_root.rglob("*.onnx"))
     if not voc_matches:
         raise RuntimeError(f"No ONNX vocoder found under {voc_root}")
-    voc_onnx = next((p for p in voc_matches if voc_name and voc_name in p.name), voc_matches[0])
+    voc_onnx = next(
+        (p for p in voc_matches if voc_name and voc_name in p.name), voc_matches[0]
+    )
     return vb_dir, voc_onnx
 
 
@@ -521,7 +580,9 @@ class DiffSingerEngine:
         self.breathiness_offset = breathiness_offset
         self.voicing_offset = voicing_offset
 
-        self.cfg = yaml.safe_load((vb_dir / "dsconfig.yaml").read_text(encoding="utf-8"))
+        self.cfg = yaml.safe_load(
+            (vb_dir / "dsconfig.yaml").read_text(encoding="utf-8")
+        )
         self.sample_rate = int(self.cfg.get("sample_rate", 44100))
         self.hop_size = int(self.cfg.get("hop_size", 512))
         self.frame_sec = self.hop_size / self.sample_rate
@@ -533,7 +594,9 @@ class DiffSingerEngine:
         # Optional language map (e.g. Qixuan multilingual: {"en": 1, "ja": 2, "zh": 3})
         self.zh_lang_id = 0
         if self.cfg.get("languages"):
-            lang_map = json.loads((vb_dir / self.cfg["languages"]).read_text(encoding="utf-8"))
+            lang_map = json.loads(
+                (vb_dir / self.cfg["languages"]).read_text(encoding="utf-8")
+            )
             self.zh_lang_id = int(lang_map.get("zh", 0))
 
         # Load Mandarin pinyin -> phoneme dictionary
@@ -547,29 +610,57 @@ class DiffSingerEngine:
         opts.intra_op_num_threads = max(1, min(6, os.cpu_count() or 4))
 
         # 1. Duration predictor
-        dur_cfg = yaml.safe_load((vb_dir / "dsdur" / "dsconfig.yaml").read_text(encoding="utf-8"))
+        dur_cfg = yaml.safe_load(
+            (vb_dir / "dsdur" / "dsconfig.yaml").read_text(encoding="utf-8")
+        )
         self.dur_ph_to_id = _load_phoneme_map(vb_dir / "dsdur" / dur_cfg["phonemes"])
-        self.sess_dur_ling = ort.InferenceSession(str(vb_dir / "dsdur" / dur_cfg["linguistic"]), opts, providers=providers)
-        self.sess_dur = ort.InferenceSession(str(vb_dir / "dsdur" / dur_cfg["dur"]), opts, providers=providers)
+        self.sess_dur_ling = ort.InferenceSession(
+            str(vb_dir / "dsdur" / dur_cfg["linguistic"]), opts, providers=providers
+        )
+        self.sess_dur = ort.InferenceSession(
+            str(vb_dir / "dsdur" / dur_cfg["dur"]), opts, providers=providers
+        )
 
         # 2. Optional Pitch predictor (e.g. Qixuan dspitch)
         pitch_cfg_path = vb_dir / "dspitch" / "dsconfig.yaml"
         self.has_pitch = pitch_cfg_path.is_file()
         if self.has_pitch:
             pitch_cfg = yaml.safe_load(pitch_cfg_path.read_text(encoding="utf-8"))
-            self.pitch_ph_to_id = _load_phoneme_map(vb_dir / "dspitch" / pitch_cfg["phonemes"])
-            self.sess_pitch_ling = ort.InferenceSession(str(vb_dir / "dspitch" / pitch_cfg["linguistic"]), opts, providers=providers)
-            self.sess_pitch = ort.InferenceSession(str(vb_dir / "dspitch" / pitch_cfg["pitch"]), opts, providers=providers)
+            self.pitch_ph_to_id = _load_phoneme_map(
+                vb_dir / "dspitch" / pitch_cfg["phonemes"]
+            )
+            self.sess_pitch_ling = ort.InferenceSession(
+                str(vb_dir / "dspitch" / pitch_cfg["linguistic"]),
+                opts,
+                providers=providers,
+            )
+            self.sess_pitch = ort.InferenceSession(
+                str(vb_dir / "dspitch" / pitch_cfg["pitch"]), opts, providers=providers
+            )
 
         # 3. Variance predictor
-        var_cfg = yaml.safe_load((vb_dir / "dsvariance" / "dsconfig.yaml").read_text(encoding="utf-8"))
-        self.var_ph_to_id = _load_phoneme_map(vb_dir / "dsvariance" / var_cfg["phonemes"])
-        self.sess_var_ling = ort.InferenceSession(str(vb_dir / "dsvariance" / var_cfg["linguistic"]), opts, providers=providers)
-        self.sess_var = ort.InferenceSession(str(vb_dir / "dsvariance" / var_cfg["variance"]), opts, providers=providers)
+        var_cfg = yaml.safe_load(
+            (vb_dir / "dsvariance" / "dsconfig.yaml").read_text(encoding="utf-8")
+        )
+        self.var_ph_to_id = _load_phoneme_map(
+            vb_dir / "dsvariance" / var_cfg["phonemes"]
+        )
+        self.sess_var_ling = ort.InferenceSession(
+            str(vb_dir / "dsvariance" / var_cfg["linguistic"]),
+            opts,
+            providers=providers,
+        )
+        self.sess_var = ort.InferenceSession(
+            str(vb_dir / "dsvariance" / var_cfg["variance"]), opts, providers=providers
+        )
 
         # 4. Acoustic + Vocoder
-        self.sess_acoustic = ort.InferenceSession(str(vb_dir / self.cfg["acoustic"]), opts, providers=providers)
-        self.sess_vocoder = ort.InferenceSession(str(voc_onnx), opts, providers=providers)
+        self.sess_acoustic = ort.InferenceSession(
+            str(vb_dir / self.cfg["acoustic"]), opts, providers=providers
+        )
+        self.sess_vocoder = ort.InferenceSession(
+            str(voc_onnx), opts, providers=providers
+        )
 
     def _input_names(self, sess: ort.InferenceSession) -> set[str]:
         return {i.name for i in sess.get_inputs()}
@@ -587,9 +678,19 @@ class DiffSingerEngine:
     def synthesize_phrase(self, events: list[dict]) -> np.ndarray:
         pad_frames = 12  # ~140ms SP padding at start/end
         padded = [
-            {"is_rest": True, "phonemes": ["SP"], "subnotes": [(pad_frames, 0)], "total_frames": pad_frames},
+            {
+                "is_rest": True,
+                "phonemes": ["SP"],
+                "subnotes": [(pad_frames, 0)],
+                "total_frames": pad_frames,
+            },
             *events,
-            {"is_rest": True, "phonemes": ["SP"], "subnotes": [(pad_frames, 0)], "total_frames": pad_frames},
+            {
+                "is_rest": True,
+                "phonemes": ["SP"],
+                "subnotes": [(pad_frames, 0)],
+                "total_frames": pad_frames,
+            },
         ]
 
         all_phs: list[str] = []
@@ -614,13 +715,20 @@ class DiffSingerEngine:
                 note_midi.append(float(m) if (not ev["is_rest"] and m > 0) else 0.0)
 
         langs_arr = np.array([self._lang_ids_for(all_phs)], dtype=np.int64)
-        dur_tokens = np.array([[self.dur_ph_to_id.get(p, self.dur_ph_to_id["SP"]) for p in all_phs]], dtype=np.int64)
+        dur_tokens = np.array(
+            [[self.dur_ph_to_id.get(p, self.dur_ph_to_id["SP"]) for p in all_phs]],
+            dtype=np.int64,
+        )
         word_div_arr = np.array([word_div], dtype=np.int64)
         word_dur_arr = np.array([word_dur], dtype=np.int64)
         ph_midi_arr = np.array([ph_midi], dtype=np.int64)
 
         # 1. Predict phoneme durations
-        dur_ling_in = {"tokens": dur_tokens, "word_div": word_div_arr, "word_dur": word_dur_arr}
+        dur_ling_in = {
+            "tokens": dur_tokens,
+            "word_div": word_div_arr,
+            "word_dur": word_dur_arr,
+        }
         if "languages" in self._input_names(self.sess_dur_ling):
             dur_ling_in["languages"] = langs_arr
         dur_enc, dur_mask = self.sess_dur_ling.run(None, dur_ling_in)
@@ -633,9 +741,31 @@ class DiffSingerEngine:
         # clamping consonants to natural speech/singing length so long notes
         # never stretch plosive closures (e.g. zh/g, zh/b, zh/d) into silent pauses.
         plosive_consonants = {
-            "zh/b", "zh/p", "zh/d", "zh/t", "zh/g", "zh/k",
-            "zh/z", "zh/c", "zh/zh", "zh/ch", "zh/j", "zh/q",
-            "b", "p", "d", "t", "g", "k", "z", "c", "zh", "ch", "j", "q", "ts",
+            "zh/b",
+            "zh/p",
+            "zh/d",
+            "zh/t",
+            "zh/g",
+            "zh/k",
+            "zh/z",
+            "zh/c",
+            "zh/zh",
+            "zh/ch",
+            "zh/j",
+            "zh/q",
+            "b",
+            "p",
+            "d",
+            "t",
+            "g",
+            "k",
+            "z",
+            "c",
+            "zh",
+            "ch",
+            "j",
+            "q",
+            "ts",
         }
         ph_dur_int: list[int] = []
         cursor = 0
@@ -646,7 +776,9 @@ class DiffSingerEngine:
                 ph_dur_int.append(target)
             else:
                 raw = np.maximum(ph_dur_pred[cursor : cursor + k], 1.0)
-                vowel_idxs = [j for j, ph in enumerate(ev["phonemes"]) if ph in self.vowels]
+                vowel_idxs = [
+                    j for j, ph in enumerate(ev["phonemes"]) if ph in self.vowels
+                ]
                 if not vowel_idxs:
                     vowel_idxs = [k - 1]
                 cons_idxs = [j for j in range(k) if j not in vowel_idxs]
@@ -656,7 +788,9 @@ class DiffSingerEngine:
                 for j in cons_idxs:
                     ph = ev["phonemes"][j]
                     cap = 10 if ph in plosive_consonants else 13
-                    ints[j] = int(np.clip(round(float(raw[j])), 3, min(cap, max_cons_total)))
+                    ints[j] = int(
+                        np.clip(round(float(raw[j])), 3, min(cap, max_cons_total))
+                    )
 
                 # If multiple consonants exceed budget, scale them down proportionally
                 if cons_idxs and int(ints[cons_idxs].sum()) > max_cons_total:
@@ -665,10 +799,14 @@ class DiffSingerEngine:
                         ints[j] = max(2, int(round(ints[j] * max_cons_total / c_sum)))
 
                 # Give all remaining duration of the note to the vowel(s)
-                rem_for_vowels = max(len(vowel_idxs), target - int(ints[cons_idxs].sum()))
+                rem_for_vowels = max(
+                    len(vowel_idxs), target - int(ints[cons_idxs].sum())
+                )
                 v_raw = np.array([raw[j] for j in vowel_idxs], dtype=np.float64)
                 v_scaled = v_raw * (rem_for_vowels / float(v_raw.sum()))
-                for idx_v, val in zip(vowel_idxs, np.maximum(1, np.round(v_scaled).astype(np.int64))):
+                for idx_v, val in zip(
+                    vowel_idxs, np.maximum(1, np.round(v_scaled).astype(np.int64))
+                ):
                     ints[idx_v] = int(val)
 
                 # Fix any ±1 rounding remainder on the main vowel
@@ -706,11 +844,21 @@ class DiffSingerEngine:
         voiced_indices = np.flatnonzero(voiced_mask)
         if len(voiced_indices) == 0:
             return np.zeros(n_frames * self.hop_size, dtype=np.float32)
-        base_pitch = np.interp(np.arange(n_frames), voiced_indices, pitch_midi[voiced_indices]).astype(np.float32)
+        base_pitch = np.interp(
+            np.arange(n_frames), voiced_indices, pitch_midi[voiced_indices]
+        ).astype(np.float32)
 
         # 2. Predict natural singing pitch contour via dspitch (if voicebank provides it)
         if self.has_pitch:
-            pitch_tokens = np.array([[self.pitch_ph_to_id.get(p, self.pitch_ph_to_id["SP"]) for p in all_phs]], dtype=np.int64)
+            pitch_tokens = np.array(
+                [
+                    [
+                        self.pitch_ph_to_id.get(p, self.pitch_ph_to_id["SP"])
+                        for p in all_phs
+                    ]
+                ],
+                dtype=np.int64,
+            )
             p_ling_in = {"tokens": pitch_tokens, "ph_dur": ph_dur_arr}
             if "languages" in self._input_names(self.sess_pitch_ling):
                 p_ling_in["languages"] = langs_arr
@@ -720,7 +868,9 @@ class DiffSingerEngine:
             nr = np.array(note_rest, dtype=bool)
             valid_nm = np.flatnonzero(~nr)
             if len(valid_nm):
-                nm = np.interp(np.arange(len(nm)), valid_nm, nm[valid_nm]).astype(np.float32)
+                nm = np.interp(np.arange(len(nm)), valid_nm, nm[valid_nm]).astype(
+                    np.float32
+                )
             pitch_pred = self.sess_pitch.run(
                 None,
                 {
@@ -736,17 +886,24 @@ class DiffSingerEngine:
                 },
             )[0][0].astype(np.float32)
             # Clamp extreme outliers while preserving natural human inflection & vibrato
-            pitch_smooth = np.clip(pitch_pred, base_pitch - 3.0, base_pitch + 3.0).astype(np.float32)
+            pitch_smooth = np.clip(
+                pitch_pred, base_pitch - 3.0, base_pitch + 3.0
+            ).astype(np.float32)
         else:
             kernel = np.array([0.2, 0.6, 0.2], dtype=np.float32)
-            pitch_smooth = np.convolve(np.pad(base_pitch, (1, 1), mode="edge"), kernel, mode="valid").astype(np.float32)
+            pitch_smooth = np.convolve(
+                np.pad(base_pitch, (1, 1), mode="edge"), kernel, mode="valid"
+            ).astype(np.float32)
 
         f0_hz = (440.0 * np.power(2.0, (pitch_smooth - 69.0) / 12.0)).astype(np.float32)
         pitch_arr = pitch_smooth[None, :]
         f0_arr = f0_hz[None, :]
 
         # 3. Predict variance curves (breathiness, voicing, optional tension)
-        var_tokens = np.array([[self.var_ph_to_id.get(p, self.var_ph_to_id["SP"]) for p in all_phs]], dtype=np.int64)
+        var_tokens = np.array(
+            [[self.var_ph_to_id.get(p, self.var_ph_to_id["SP"]) for p in all_phs]],
+            dtype=np.int64,
+        )
         v_ling_in = {"tokens": var_tokens, "ph_dur": ph_dur_arr}
         if "languages" in self._input_names(self.sess_var_ling):
             v_ling_in["languages"] = langs_arr
@@ -769,7 +926,9 @@ class DiffSingerEngine:
         var_outputs = dict(zip(var_out_names, self.sess_var.run(None, var_inputs)))
 
         # 4. Acoustic diffusion -> mel spectrogram
-        ac_tokens = np.array([[self.ph_to_id.get(p, self.sp_id) for p in all_phs]], dtype=np.int64)
+        ac_tokens = np.array(
+            [[self.ph_to_id.get(p, self.sp_id) for p in all_phs]], dtype=np.int64
+        )
         ac_in_names = self._input_names(self.sess_acoustic)
         ac_inputs: dict[str, np.ndarray] = {
             "tokens": ac_tokens,
@@ -797,7 +956,9 @@ class DiffSingerEngine:
         mel = self.sess_acoustic.run(None, ac_inputs)[0]
 
         # 5. NSF-HiFiGAN / PC-NSF-HiFiGAN vocoder -> waveform
-        wav = self.sess_vocoder.run(None, {"mel": mel.astype(np.float32), "f0": f0_arr})[0][0]
+        wav = self.sess_vocoder.run(
+            None, {"mel": mel.astype(np.float32), "f0": f0_arr}
+        )[0][0]
 
         trim = pad_frames * self.hop_size
         if len(wav) > 2 * trim:
@@ -832,7 +993,9 @@ def build_word_events(
         cur_frame = int(round((cum_ticks * sec_per_tick) / engine.frame_sec))
         dur_frames = max(1, cur_frame - prev_frame)
         prev_frame = cur_frame
-        shifted_midi = n.midi + semitone_shift if (not n.is_rest and n.midi > 0) else n.midi
+        shifted_midi = (
+            n.midi + semitone_shift if (not n.is_rest and n.midi > 0) else n.midi
+        )
 
         if n.is_melisma and events and not events[-1]["is_rest"]:
             events[-1]["subnotes"].append((dur_frames, shifted_midi))
@@ -866,7 +1029,9 @@ def build_word_events(
     return events
 
 
-def split_into_phrases(events: list[dict], max_phrase_frames: int = 1100) -> list[list[dict]]:
+def split_into_phrases(
+    events: list[dict], max_phrase_frames: int = 1100
+) -> list[list[dict]]:
     phrases: list[list[dict]] = []
     cur: list[dict] = []
     cur_frames = 0
@@ -889,7 +1054,10 @@ def split_into_phrases(events: list[dict], max_phrase_frames: int = 1100) -> lis
 
 
 def _natural_sort_key(text: str) -> list[int | str]:
-    return [int(part) if part.isdigit() else part.lower() for part in re.split(r"(\d+)", text)]
+    return [
+        int(part) if part.isdigit() else part.lower()
+        for part in re.split(r"(\d+)", text)
+    ]
 
 
 def discover_song_folders(target: Path) -> list[Path]:
@@ -904,10 +1072,15 @@ def discover_song_folders(target: Path) -> list[Path]:
         if tmd.stem.endswith("_piano"):
             continue
         parent = tmd.parent
-        if any(part.startswith(".") or part == "0_book_info" for part in parent.relative_to(target).parts):
+        if any(
+            part.startswith(".") or part == "0_book_info"
+            for part in parent.relative_to(target).parts
+        ):
             continue
         found[parent] = None
-    return sorted(found.keys(), key=lambda p: _natural_sort_key(str(p.relative_to(target))))
+    return sorted(
+        found.keys(), key=lambda p: _natural_sort_key(str(p.relative_to(target)))
+    )
 
 
 def _is_diffsinger_up_to_date(song_dir: Path, main_tmd: Path, piano_tmd: Path) -> bool:
@@ -953,7 +1126,9 @@ def render_song_folder(
 
     if engine is None:
         vb_dir, voc_onnx = _discover_model_paths(diffsinger_home, voicebank)
-        print(f"==> Loading DiffSinger voicebank={vb_dir.name}, vocoder={voc_onnx.stem}")
+        print(
+            f"==> Loading DiffSinger voicebank={vb_dir.name}, vocoder={voc_onnx.stem}"
+        )
         engine = DiffSingerEngine(
             vb_dir,
             voc_onnx,
@@ -981,36 +1156,56 @@ def render_song_folder(
             auto_oct = octave_shift
         semitone_shift = auto_oct * 12
         if semitone_shift != 0:
-            print(f"    Applying octave shift: {auto_oct:+d} ({semitone_shift:+d} semitones; max MIDI {max_midi} -> {max_midi + semitone_shift})")
+            print(
+                f"    Applying octave shift: {auto_oct:+d} ({semitone_shift:+d} semitones; max MIDI {max_midi} -> {max_midi + semitone_shift})"
+            )
 
         events = build_word_events(notes, tempo, engine, semitone_shift=semitone_shift)
 
         sample_pairs = [
             f"{e.get('lyric')}({e.get('pinyin')})" for e in events if not e["is_rest"]
         ]
-        print(f"    Lyrics ({len(sample_pairs)} syllables): {' '.join(sample_pairs[:24])}{' ...' if len(sample_pairs) > 24 else ''}")
+        print(
+            f"    Lyrics ({len(sample_pairs)} syllables): {' '.join(sample_pairs[:24])}{' ...' if len(sample_pairs) > 24 else ''}"
+        )
 
         phrases = split_into_phrases(events)
-        print(f"    Synthesizing {len(phrases)} phrase(s) at {tempo:.1f} BPM (steps={steps}, dspitch={engine.has_pitch})...")
+        print(
+            f"    Synthesizing {len(phrases)} phrase(s) at {tempo:.1f} BPM (steps={steps}, dspitch={engine.has_pitch})..."
+        )
         wav_chunks: list[np.ndarray] = []
         for idx, ph_events in enumerate(phrases, 1):
             wav = engine.synthesize_phrase(ph_events)
             wav_chunks.append(wav)
-            print(f"      phrase {idx}/{len(phrases)}: {len(wav) / engine.sample_rate:.2f}s")
+            print(
+                f"      phrase {idx}/{len(phrases)}: {len(wav) / engine.sample_rate:.2f}s"
+            )
 
-        vocal_wav = np.concatenate(wav_chunks) if wav_chunks else np.zeros(1, dtype=np.float32)
+        vocal_wav = (
+            np.concatenate(wav_chunks) if wav_chunks else np.zeros(1, dtype=np.float32)
+        )
 
         offset_sec = 0.0
         if not vocal_only and piano_tmd.is_file() and piano_mp3.is_file():
             offset_sec = detect_vocal_offset_seconds(main_tmd, notes, tempo, piano_tmd)
             if offset_sec > 1e-4:
-                print(f"    Aligning vocal offset: +{offset_sec:.3f}s (synced to first sung lyric in piano)")
-                pad = np.zeros(int(round(offset_sec * engine.sample_rate)), dtype=np.float32)
+                print(
+                    f"    Aligning vocal offset: +{offset_sec:.3f}s (synced to first sung lyric in piano)"
+                )
+                pad = np.zeros(
+                    int(round(offset_sec * engine.sample_rate)), dtype=np.float32
+                )
                 vocal_wav = np.concatenate([pad, vocal_wav])
             elif offset_sec < -1e-4:
                 trim_samples = int(round((-offset_sec) * engine.sample_rate))
-                print(f"    Aligning vocal offset: {offset_sec:.3f}s (trimming leading silence)")
-                vocal_wav = vocal_wav[trim_samples:] if trim_samples < len(vocal_wav) else np.zeros(1, dtype=np.float32)
+                print(
+                    f"    Aligning vocal offset: {offset_sec:.3f}s (trimming leading silence)"
+                )
+                vocal_wav = (
+                    vocal_wav[trim_samples:]
+                    if trim_samples < len(vocal_wav)
+                    else np.zeros(1, dtype=np.float32)
+                )
 
         peak = float(np.max(np.abs(vocal_wav))) if len(vocal_wav) else 0.0
         if peak > 1e-6:
@@ -1102,22 +1297,63 @@ def main() -> int:
         default=DEFAULT_DIFFSINGER_HOME,
         help=f"DiffSinger models root (default: {DEFAULT_DIFFSINGER_HOME})",
     )
-    parser.add_argument("--voicebank", default=None, help="Voicebank folder name (default: prefers qixuan)")
-    parser.add_argument("--steps", type=int, default=20, help="Diffusion steps (default: 20)")
+    parser.add_argument(
+        "--voicebank",
+        default=None,
+        help="Voicebank folder name (default: prefers qixuan)",
+    )
+    parser.add_argument(
+        "--steps", type=int, default=20, help="Diffusion steps (default: 20)"
+    )
     parser.add_argument(
         "--octave-shift",
         type=int,
         default=None,
         help="Octave shift for vocal (default: auto)",
     )
-    parser.add_argument("--gender", type=float, default=0.0, help="Formant/gender shift in semitones (-5..+5, default: 0.0)")
-    parser.add_argument("--expr", type=float, default=0.6, help="Pitch expressiveness / vibrato (0..1, default: 0.6)")
-    parser.add_argument("--breathiness-offset", type=float, default=0.0, help="Breathiness dB offset (default: 0.0)")
-    parser.add_argument("--voicing-offset", type=float, default=0.0, help="Voicing dB offset (default: 0.0)")
-    parser.add_argument("--reverb", type=float, default=0.35, help="Hall reverb wet mix (0=dry, 0.35=warm hall)")
-    parser.add_argument("--vocal-only", action="store_true", help="Output solo vocal without piano mix")
-    parser.add_argument("--force", action="store_true", help="Re-render even if *_diffsinger.mp3 is up-to-date")
-    parser.add_argument("--dry-run", action="store_true", help="List folders that would be rendered/skipped without synthesizing")
+    parser.add_argument(
+        "--gender",
+        type=float,
+        default=0.0,
+        help="Formant/gender shift in semitones (-5..+5, default: 0.0)",
+    )
+    parser.add_argument(
+        "--expr",
+        type=float,
+        default=0.6,
+        help="Pitch expressiveness / vibrato (0..1, default: 0.6)",
+    )
+    parser.add_argument(
+        "--breathiness-offset",
+        type=float,
+        default=0.0,
+        help="Breathiness dB offset (default: 0.0)",
+    )
+    parser.add_argument(
+        "--voicing-offset",
+        type=float,
+        default=0.0,
+        help="Voicing dB offset (default: 0.0)",
+    )
+    parser.add_argument(
+        "--reverb",
+        type=float,
+        default=0.35,
+        help="Hall reverb wet mix (0=dry, 0.35=warm hall)",
+    )
+    parser.add_argument(
+        "--vocal-only", action="store_true", help="Output solo vocal without piano mix"
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Re-render even if *_diffsinger.mp3 is up-to-date",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="List folders that would be rendered/skipped without synthesizing",
+    )
     args = parser.parse_args()
 
     song_dirs = discover_song_folders(args.target)
@@ -1131,22 +1367,32 @@ def main() -> int:
         tmds = sorted(p for p in sdir.glob("*.tmd") if not p.stem.endswith("_piano"))
         main_tmd = tmds[0]
         piano_tmd = sdir / f"{main_tmd.stem}_piano.tmd"
-        if not args.force and len(song_dirs) > 1 and _is_diffsinger_up_to_date(sdir, main_tmd, piano_tmd):
+        if (
+            not args.force
+            and len(song_dirs) > 1
+            and _is_diffsinger_up_to_date(sdir, main_tmd, piano_tmd)
+        ):
             skipped += 1
         else:
             to_render.append(sdir)
 
-    print(f"Found {len(song_dirs)} song(s) under {args.target}: {len(to_render)} to render, {skipped} up-to-date.")
+    print(
+        f"Found {len(song_dirs)} song(s) under {args.target}: {len(to_render)} to render, {skipped} up-to-date."
+    )
     if args.dry_run:
         for idx, sdir in enumerate(to_render, 1):
-            print(f"  [{idx}/{len(to_render)}] {sdir.relative_to(args.target.resolve()) if sdir != args.target.resolve() else sdir.name}")
+            print(
+                f"  [{idx}/{len(to_render)}] {sdir.relative_to(args.target.resolve()) if sdir != args.target.resolve() else sdir.name}"
+            )
         return 0
 
     if not to_render:
         return 0
 
     vb_dir, voc_onnx = _discover_model_paths(args.diffsinger_home, args.voicebank)
-    print(f"==> Loading DiffSinger once: voicebank={vb_dir.name}, vocoder={voc_onnx.stem}")
+    print(
+        f"==> Loading DiffSinger once: voicebank={vb_dir.name}, vocoder={voc_onnx.stem}"
+    )
     engine = DiffSingerEngine(
         vb_dir,
         voc_onnx,
@@ -1180,7 +1426,9 @@ def main() -> int:
             errors.append(err)
             print(f"  [ERROR] {err}", file=sys.stderr)
 
-    print(f"\nBatch complete: {len(to_render) - len(errors)}/{len(to_render)} rendered, {skipped} skipped, {len(errors)} failed.")
+    print(
+        f"\nBatch complete: {len(to_render) - len(errors)}/{len(to_render)} rendered, {skipped} skipped, {len(errors)} failed."
+    )
     if errors:
         for err in errors:
             print(f"  - {err}", file=sys.stderr)

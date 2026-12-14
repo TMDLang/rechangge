@@ -31,7 +31,7 @@ tmd_source:
 
 # 運動會得勝歌
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yundonghui_desheng_ge.mp3"></audio>
 - **DiffSinger 中文歌聲合成版**：<br><audio controls src="yundonghui_desheng_ge_diffsinger.mp3"></audio>

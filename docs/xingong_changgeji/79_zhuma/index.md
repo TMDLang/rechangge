@@ -4,7 +4,7 @@ song_title: "竹馬"
 song_id: "xingong_changgeji_xingong_changgeji_79_zhuma"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈竹馬〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 小小年紀志氣高，要想馬上立功勞。 兩腿夾著一竿竹，揚揚得意跳也跳。…"
+description: "〈竹馬〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：F 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：1. 小小年紀志氣高，要想馬上立功勞。 兩腿夾著一竿竹，揚揚得意跳也跳。…"
 keywords: "竹馬, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -22,6 +22,9 @@ audio:
   - id: "zhuma"
     label: "鋼琴伴奏版"
     file: "zhuma.mp3"
+  - id: "zhuma_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "zhuma_diffsinger.mp3"
 tmd_source:
   - "zhuma.tmd"
   - "zhuma_piano.tmd"
@@ -29,9 +32,10 @@ tmd_source:
 
 # 竹馬
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="zhuma.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="zhuma_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 曲調：馬隊喇叭調

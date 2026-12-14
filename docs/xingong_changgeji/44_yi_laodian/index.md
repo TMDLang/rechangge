@@ -4,7 +4,7 @@ song_title: "一老店"
 song_id: "xingong_changgeji_xingong_changgeji_44_yi_laodian"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈一老店〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一老店翻造新屋好體面。 問各股東可能和好無意見？…"
+description: "〈一老店〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工），調號拍號：G 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：一老店翻造新屋好體面。 問各股東可能和好無意見？…"
 keywords: "一老店, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "yi_laodian"
     label: "鋼琴伴奏版"
     file: "yi_laodian.mp3"
+  - id: "yi_laodian_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "yi_laodian_diffsinger.mp3"
 tmd_source:
   - "yi_laodian.tmd"
   - "yi_laodian_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 一老店
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="yi_laodian.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="yi_laodian_diffsinger.mp3"></audio>
 
 - 作詞：沈心工
 - 《心工唱歌集》（原名《學校唱歌集》），頁 41，民國二十六年（1937）三月出版

@@ -4,7 +4,7 @@ song_title: "白毛鴨"
 song_id: "xingong_changgeji_xingong_changgeji_64_baimao_ya"
 collection: "xingong_changgeji"
 volume: "xingong_changgeji"
-description: "〈白毛鴨〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工、楊白民），調號拍號：F 2/4。提供鋼琴伴奏版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：白毛鴨，黑毛鴨，伸長頭頸軋軋軋。 鴨身扁，鴨毛油，歡喜水中游。…"
+description: "〈白毛鴨〉收錄於近代中國／民國時期《心工唱歌集》（全一冊（原名《學校唱歌集》，1937））（作詞：沈心工、楊白民），調號拍號：F 2/4。提供鋼琴伴奏版、DiffSinger 中文歌聲合成版等音訊版本線上試聽、五線譜、純文字 TMD 樂譜與原書掃描圖檔。歌詞：白毛鴨，黑毛鴨，伸長頭頸軋軋軋。 鴨身扁，鴨毛油，歡喜水中游。…"
 keywords: "白毛鴨, 心工唱歌集, 全一冊, 學堂樂歌, 民國音樂史, 公學校唱歌, 五線譜, TMD, 沈心工、楊白民"
 schema_type: "MusicComposition"
 is_part_of: "《心工唱歌集》 全一冊（原名《學校唱歌集》，1937）"
@@ -21,6 +21,9 @@ audio:
   - id: "baimao_ya"
     label: "鋼琴伴奏版"
     file: "baimao_ya.mp3"
+  - id: "baimao_ya_diffsinger"
+    label: "DiffSinger 中文歌聲合成版"
+    file: "baimao_ya_diffsinger.mp3"
 tmd_source:
   - "baimao_ya.tmd"
   - "baimao_ya_piano.tmd"
@@ -28,9 +31,10 @@ tmd_source:
 
 # 白毛鴨
 
-> Re:Changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="baimao_ya.mp3"></audio>
+- **DiffSinger 中文歌聲合成版**：<br><audio controls src="baimao_ya_diffsinger.mp3"></audio>
 
 - 作詞：沈心工、楊白民
 - 《心工唱歌集》（原名《學校唱歌集》），頁 56，民國二十六年（1937）三月出版

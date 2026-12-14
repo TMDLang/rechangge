@@ -1,4 +1,4 @@
-"""Re:Changge collection, volume, and SEO catalog definitions."""
+"""Re:changge collection, volume, and SEO catalog definitions."""
 
 from __future__ import annotations
 
@@ -64,20 +64,16 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
 }
 
-DEFAULT_BOOK_INFO_SEO_TEMPLATE = (
-    "收錄近代中國／民國時期{col_title}（{vol_title}）之原書封面、目錄、序言與版權頁掃描檔案（共 {img_count} 頁）。"
-)
+DEFAULT_BOOK_INFO_SEO_TEMPLATE = "收錄近代中國／民國時期{col_title}（{vol_title}）之原書封面、目錄、序言與版權頁掃描檔案（共 {img_count} 頁）。"
 
-DEFAULT_VOLUME_SEO_TEMPLATE = (
-    "收錄近代中國／民國時期{col_title}（{vol_title}）全冊 {song_count} 首歌曲之數位樂譜、原書掃描與鋼琴伴奏試聽。"
-)
+DEFAULT_VOLUME_SEO_TEMPLATE = "收錄近代中國／民國時期{col_title}（{vol_title}）全冊 {song_count} 首歌曲之數位樂譜、原書掃描與鋼琴伴奏試聽。"
 
 VOLUME_SEO_TEMPLATES: dict[str, str] = {}
 VOLUME_SEO_OVERRIDES: dict[tuple[str, str], str] = {}
 
 VOLUME_NOTES: dict[tuple[str, str], str] = {
     ("sample_xuetang", "sample_xuetang"): (
-        "本冊為 **Re:Changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。"
+        "本冊為 **Re:changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。"
         "正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。"
     ),
     ("xingong_changgeji", "xingong_changgeji"): (
@@ -130,11 +126,17 @@ def get_volume_nav_title(col_slug: str, vol_slug: str) -> str:
     return VOLUME_NAV_TITLES.get(vol_slug, get_volume_title(col_slug, vol_slug))
 
 
-def classify_song_section(col_slug: str, vol_slug: str, folder_name: str) -> tuple[int, str, str]:
+def classify_song_section(
+    col_slug: str, vol_slug: str, folder_name: str
+) -> tuple[int, str, str]:
     """Return (section_order, section_name, display_number) for a song folder."""
     parts = folder_name.split("_")
     formatter = FLAT_NUMBER_FORMATTERS.get(col_slug)
     if formatter is not None:
         return (0, "", formatter(folder_name, parts))
-    num = f"第 {int(parts[0])} 首" if parts and parts[0].isdigit() else (parts[0] if parts else "")
+    num = (
+        f"第 {int(parts[0])} 首"
+        if parts and parts[0].isdigit()
+        else (parts[0] if parts else "")
+    )
     return (0, "", num)
