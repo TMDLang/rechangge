@@ -1172,6 +1172,9 @@ def render_song_folder(
         tempo, notes = export_ust_from_tmd(main_tmd, ust_path)
 
         sung_midis = [n.midi for n in notes if not n.is_rest and n.midi > 0]
+        if not sung_midis:
+            print(f"    Skipping instrumental score (no sung lyrics): {main_tmd.name}")
+            return out_mp3
         max_midi = max(sung_midis) if sung_midis else 60
         if octave_shift is None:
             auto_oct = -1 if ("ria" in vb_dir.name.lower() and max_midi > 70) else 0

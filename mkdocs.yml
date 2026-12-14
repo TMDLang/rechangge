@@ -82,6 +82,36 @@ extra_javascript:
 nav:
   - 首頁: index.md
   - 史料來源: sources.md
+  - 教育唱歌集（1905）:
+      - 總覽: jiaoyu_changgeji/index.md
+      - 書訊與掃描頁: jiaoyu_changgeji/0_book_info/index.md
+      - "01 老鴉": jiaoyu_changgeji/01_laoya/index.md
+      - "02 勤": jiaoyu_changgeji/02_qin/index.md
+      - "03 春朝": jiaoyu_changgeji/03_chunzhao/index.md
+      - "04 老雄雞": jiaoyu_changgeji/04_laoxiongji/index.md
+      - "05 手戲": jiaoyu_changgeji/05_shouxi/index.md
+      - "06 蜂蝶": jiaoyu_changgeji/06_fengdie/index.md
+      - "07 小麻雀": jiaoyu_changgeji/07_xiaomaque/index.md
+      - "08 體操": jiaoyu_changgeji/08_ticao/index.md
+      - "09 新年": jiaoyu_changgeji/09_xinnian/index.md
+      - "10 馬蟻": jiaoyu_changgeji/10_mayi/index.md
+      - "11 遊春": jiaoyu_changgeji/11_youchun/index.md
+      - "12 練兵": jiaoyu_changgeji/12_lianbing/index.md
+      - "13 運動會": jiaoyu_changgeji/13_yundonghui/index.md
+      - "14 紙鳶": jiaoyu_changgeji/14_zhiyuan/index.md
+      - "15 海戰": jiaoyu_changgeji/15_haizhan/index.md
+      - "16 汝小生": jiaoyu_changgeji/16_ru_xiaosheng/index.md
+      - "17 楊子江": jiaoyu_changgeji/17_yangzijiang/index.md
+      - "18 年假": jiaoyu_changgeji/18_nianjia/index.md
+      - "19 黃菊": jiaoyu_changgeji/19_huangju/index.md
+      - "20 四季": jiaoyu_changgeji/20_siji/index.md
+      - "21 實業": jiaoyu_changgeji/21_shiye/index.md
+      - "22 醒世": jiaoyu_changgeji/22_xingshi/index.md
+      - "23 新": jiaoyu_changgeji/23_xin/index.md
+      - "24 戰": jiaoyu_changgeji/24_zhan/index.md
+      - "25 楊花": jiaoyu_changgeji/25_yanghua/index.md
+      - "26 黃河": jiaoyu_changgeji/26_huanghe/index.md
+      - "27 蜂征曲（The Bee March）": jiaoyu_changgeji/27_fengzheng_qu/index.md
   - 學堂樂歌範例集（1910s）:
       - 總覽: sample_xuetang/index.md
       - 書訊與掃描頁: sample_xuetang/0_book_info/index.md

@@ -1,0 +1,45 @@
+::SCORE::
+~ "tag: collection:jiaoyu_changgeji"
+~ "tag: volume:jiaoyu_changgeji"
+~ "tag: source:nlc_jiaoyu_1905"
+~ "tag: source_page:P078-P080"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:source_transcription"
+~ "tag: origin:western_adapted"
+~ "tag: theme:instrumental"
+** 蜂征曲（The Bee March） **
+!= 100
+?= G
+<4/4>
+~ "作曲：R. C. Miller"
+~ "編者：曾志忞"
+~ "《教育唱歌集》（訂正四版），附錄風琴進行曲，頁 P078–P080，光緒三十一年（1905）出版"
+
+/* =========================================================================
+   【曲目說明】
+   ・出處：曾志忞編《教育唱歌集》（訂正四版，1905 年東京並木活版所印、上海開明書店總經售），卷末附錄風琴曲（掃描檔 P078–P080）。
+   ・原刊署名：樂譜頁（P079）題「THE BEE MARCH.」「Moderato.」「R. C. MILLER.」，前後附曾志忞中文彈法及記號說明（P078、P080）。
+   ・調性與拍號：G 大調（一升記號 F♯，?= G），4/4 拍（Moderato），純器樂無歌詞，全曲分三大段落（PartA、PartB、PartC），每段 8 小節，其中 PartA、PartB 末小節附反覆記號（依原刊 P079、P080「須奏二次也。下仿此」），PartC 末小節為終止雙縱線（無反覆點）。
+   ・本檔收錄原刊大譜表右手主旋律，完整雙手風琴大譜表請參見 fengzheng_qu_piano.tmd。
+   ========================================================================= */
+
+PartA:Piano@|0|{
+    <4*>
+    | {mf} 3 1 3 1 | 3 5 5 - | 4 2 2 - | 3 1 1 - |
+    | 3 1 3 1 | 3 5 5 - | 4 2 2 - | 1 3 1 - |
+}
+
+PartB:Piano@|0|{
+    <4*>
+    | {f} 4 - 6 - | 5 - 3 - | 4 2 2 - | 1 3 5 - |
+    | {p} 4 - 6 - | 5 - 3 - | 4 2 2 - | 1 3 1 - |
+}
+
+PartC:Piano@|0|{
+    <8*>
+    | {mf} 3 - 1 2 3 - 1 2 | 3 - 5 - 5 - - - | 4 - 2 - 2 - - - | 3 4 3 2 1 - - - |
+    | 3 - 1 2 3 - 1 2 | 3 - 5 - 5 - - - | 4 - 2 - 2 - - - | 1 - 3 2 1 - - - |
+}
+
+-> PartA -> PartA -> PartB -> PartB -> PartC -> #
