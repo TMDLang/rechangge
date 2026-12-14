@@ -33,7 +33,7 @@ Intro:PianoLH@|0|{
     | 1_ 1_ | 1_ 4_ | 5_ 5_ | 1_ 0 |
 }
 
-GemingGeRenxin:PianoRH@|0|{
+GemingGeRenxin:PianoRH@|-1|{
     <16*>
     | 0 - - - 0 - - - 0 - - - 5 - - - |
     L| 0 - - - 0 - - - 0 - - - 革 - - - |
@@ -51,7 +51,7 @@ GemingGeRenxin:PianoRH@|0|{
     L| 大 - - - 學 - - - 從 - - - 頭 - - - | 讀 - - - - - - - 誠 - 正 - 修 - - - | 齊 - - - - - - - 即 - - - - - 治 - | 平 - - - - - - - 0 - - - 0 - - - |
 }
 
-GemingGeRenxin:PianoLH@|0|{
+GemingGeRenxin:PianoLH@|-1|{
     <2*>
     | 0 0 |
     | 1_ 1_ | 1_ 1_ | 1_ 4_ | 1_ 0 |

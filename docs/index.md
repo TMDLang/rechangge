@@ -11,12 +11,14 @@ description: "以 TMD 樂譜格式數位重建清末民初至民國時期學堂�
 
 ## 收錄歌集
 
+- [心工唱歌集（1937）](xingong_changgeji/index.md) — 沈心工著（原名《學校唱歌集》，民國二十六年三月版）
 - [學堂樂歌範例集（1910s）](sample_xuetang/index.md) — 骨架驗證範例（收錄李叔同〈送別〉）
 
 ---
 
-## 版權與音檔說明
+## 版權與音檔說明 {#copyright}
 
 - 本站收錄之歷史歌曲、歌詞與原書樂譜均屬清末至民國時期歷史文獻，原則上已進入公共領域，可供學術研究、公開播放、演奏與改作利用。
 - 網頁上提供之試聽音檔皆由電腦依據數位樂譜純機械／AI 合成產生，僅供旋律與和聲參考，非歷史實況錄音。
 - 若對樂譜轉錄、歌詞校勘或史料出處有任何指正，歡迎至 [GitHub Issues](https://github.com/TMDLang/rechangge/issues) 回報。
+- Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019).

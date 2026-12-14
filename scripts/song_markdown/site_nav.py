@@ -16,32 +16,77 @@ from .tmd_parser import parse_metadata
 from .utils import choose_main_tmd, natural_sort_key
 
 MKDOCS_CONFIG_HEADER = """site_name: Re:Changge — 民國歌謠重建
-site_description: 近代中國與民國時期學堂樂歌、中小學唱歌教科書之原版樂譜、數位重建五線譜、TMD 簡譜與伴奏音檔數位典藏。
+site_description: Re:Changge 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
+site_author: TMD Contributors
 site_url: https://tmdlang.github.io/rechangge/
+copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
 repo_name: TMDLang/rechangge
 repo_url: https://github.com/TMDLang/rechangge
+
 theme:
   name: material
-  language: zh-TW
+  custom_dir: overrides
+  language: zh-Hant
   palette:
-    - scheme: default
-      primary: teal
-      accent: amber
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: indigo
       toggle:
         icon: material/brightness-7
-        name: 切換深色模式
-    - scheme: slate
-      primary: teal
-      accent: amber
+        name: 切換為深色模式
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
       toggle:
         icon: material/brightness-4
-        name: 切換淺色模式
+        name: 切換為淺色模式
   features:
+    - navigation.instant
+    - navigation.tracking
     - navigation.top
-    - navigation.indexes
+    - navigation.prune
     - search.suggest
     - search.highlight
     - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\\s\\-\\.、，。／（）「」『』【】・]+'
+
+markdown_extensions:
+  - meta
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: abc
+          class: abc
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
 
 extra_css:
   - stylesheets/extra.css
@@ -50,18 +95,6 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js
   - javascripts/abc-render.js
   - javascripts/audio-analytics.js
-
-markdown_extensions:
-  - admonition
-  - attr_list
-  - md_in_html
-  - tables
-  - toc:
-      permalink: true
-  - pymdownx.details
-  - pymdownx.superfences
-  - pymdownx.tabbed:
-      alternate_style: true
 
 nav:
   - 首頁: index.md

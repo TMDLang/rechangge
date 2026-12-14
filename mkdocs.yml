@@ -1,30 +1,75 @@
 site_name: Re:Changge — 民國歌謠重建
-site_description: 近代中國與民國時期學堂樂歌、中小學唱歌教科書之原版樂譜、數位重建五線譜、TMD 簡譜與伴奏音檔數位典藏。
+site_description: Re:Changge 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
+site_author: TMD Contributors
 site_url: https://tmdlang.github.io/rechangge/
+copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
 repo_name: TMDLang/rechangge
 repo_url: https://github.com/TMDLang/rechangge
+
 theme:
   name: material
-  language: zh-TW
+  custom_dir: overrides
+  language: zh-Hant
   palette:
-    - scheme: default
-      primary: teal
-      accent: amber
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: indigo
       toggle:
         icon: material/brightness-7
-        name: 切換深色模式
-    - scheme: slate
-      primary: teal
-      accent: amber
+        name: 切換為深色模式
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
       toggle:
         icon: material/brightness-4
-        name: 切換淺色模式
+        name: 切換為淺色模式
   features:
+    - navigation.instant
+    - navigation.tracking
     - navigation.top
-    - navigation.indexes
+    - navigation.prune
     - search.suggest
     - search.highlight
     - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.、，。／（）「」『』【】・]+'
+
+markdown_extensions:
+  - meta
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: abc
+          class: abc
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
 
 extra_css:
   - stylesheets/extra.css
@@ -33,18 +78,6 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js
   - javascripts/abc-render.js
   - javascripts/audio-analytics.js
-
-markdown_extensions:
-  - admonition
-  - attr_list
-  - md_in_html
-  - tables
-  - toc:
-      permalink: true
-  - pymdownx.details
-  - pymdownx.superfences
-  - pymdownx.tabbed:
-      alternate_style: true
 
 nav:
   - 首頁: index.md
@@ -59,3 +92,82 @@ nav:
       - "01 美哉中華": xingong_changgeji/01_meizai_zhonghua/index.md
       - "02 同胞同胞須愛國": xingong_changgeji/02_tongbao_tongbao_xu_aiguo/index.md
       - "03 革命必先格人心": xingong_changgeji/03_geming_bi_xian_ge_renxin/index.md
+      - "04 黃鶴樓": xingong_changgeji/04_huanghelou/index.md
+      - "05 從軍歌": xingong_changgeji/05_congjun_ge/index.md
+      - "06 軍人的槍彈": xingong_changgeji/06_junren_de_qiangdan/index.md
+      - "07 黃河": xingong_changgeji/07_huanghe/index.md
+      - "08 良馬嘆": xingong_changgeji/08_liangma_tan/index.md
+      - "09 空谷蘭": xingong_changgeji/09_konggu_lan/index.md
+      - "10 運動會得勝歌": xingong_changgeji/10_yundonghui_desheng_ge/index.md
+      - "11 楊柳花": xingong_changgeji/11_yangliuhua/index.md
+      - "12 請君對鏡": xingong_changgeji/12_qingjun_duijing/index.md
+      - "13 旅行歌": xingong_changgeji/13_lvxing_ge/index.md
+      - "14 時計": xingong_changgeji/14_shiji/index.md
+      - "15 地球歌": xingong_changgeji/15_diqiu_ge/index.md
+      - "16 友誼": xingong_changgeji/16_youyi/index.md
+      - "17 家書": xingong_changgeji/17_jiashu/index.md
+      - "18 昨夜夢": xingong_changgeji/18_zuoye_meng/index.md
+      - "19 楊柳綠依依": xingong_changgeji/19_yangliu_lv_yiyi/index.md
+      - "20 巢中鳥兒啼": xingong_changgeji/20_chaozhong_niaoer_ti/index.md
+      - "21 採蓮曲": xingong_changgeji/21_cailian_qu/index.md
+      - "22 光福之柏": xingong_changgeji/22_guangfu_zhi_bai/index.md
+      - "23 鵓鴣鳩": xingong_changgeji/23_bogujiu/index.md
+      - "24 開學禮": xingong_changgeji/24_kaixue_li/index.md
+      - "25 合羣之樂": xingong_changgeji/25_hequn_zhi_le/index.md
+      - "26 連環歌": xingong_changgeji/26_lianhuan_ge/index.md
+      - "27 童子軍歌": xingong_changgeji/27_tongzijun_ge/index.md
+      - "28 歡迎 感謝": xingong_changgeji/28_huanying_ganxie/index.md
+      - "29 孤兒院": xingong_changgeji/29_gueryuan/index.md
+      - "30 航海船": xingong_changgeji/30_hanghai_chuan/index.md
+      - "31 拉縴歌": xingong_changgeji/31_laqian_ge/index.md
+      - "32 運動會歌": xingong_changgeji/32_yundonghui_ge/index.md
+      - "33 新村": xingong_changgeji/33_xincun/index.md
+      - "34 秋之夜": xingong_changgeji/34_qiu_zhi_ye/index.md
+      - "35 春遊歌": xingong_changgeji/35_chunyou_ge/index.md
+      - "36 月下蛙聲": xingong_changgeji/36_yuexia_washeng/index.md
+      - "37 青蛙": xingong_changgeji/37_qingwa/index.md
+      - "38 春風": xingong_changgeji/38_chunfeng/index.md
+      - "39 陽歷便": xingong_changgeji/39_yangli_bian/index.md
+      - "40 菊": xingong_changgeji/40_ju/index.md
+      - "41 快快布穀": xingong_changgeji/41_kuaikuai_bugu/index.md
+      - "42 青青竹": xingong_changgeji/42_qingqing_zhu/index.md
+      - "43 春雨": xingong_changgeji/43_chunyu/index.md
+      - "44 一老店": xingong_changgeji/44_yi_laodian/index.md
+      - "45 木人戲": xingong_changgeji/45_muren_xi/index.md
+      - "46 龜兔": xingong_changgeji/46_guitu/index.md
+      - "47 狼來": xingong_changgeji/47_lang_lai/index.md
+      - "48 平民夜校": xingong_changgeji/48_pingmin_yexiao/index.md
+      - "49 小小船": xingong_changgeji/49_xiaoxiao_chuan/index.md
+      - "50 雁字": xingong_changgeji/50_yanzi/index.md
+      - "51 燕燕": xingong_changgeji/51_yanyan/index.md
+      - "52 紙鳶": xingong_changgeji/52_zhiyuan/index.md
+      - "53 鐵匠歌": xingong_changgeji/53_tiejiang_ge/index.md
+      - "54 遊火蟲": xingong_changgeji/54_youhuochong/index.md
+      - "55 賣花": xingong_changgeji/55_maihua/index.md
+      - "56 胡蝶來": xingong_changgeji/56_hudie_lai/index.md
+      - "57 喜雪": xingong_changgeji/57_xixue/index.md
+      - "58 輕氣球": xingong_changgeji/58_qingqiqiu/index.md
+      - "59 賣布": xingong_changgeji/59_maibu/index.md
+      - "60 花園": xingong_changgeji/60_huayuan/index.md
+      - "61 男兒第一志氣高": xingong_changgeji/61_naner_diyi_zhiqi_gao/index.md
+      - "62 小兵隊": xingong_changgeji/62_xiaobingdui/index.md
+      - "63 新年": xingong_changgeji/63_xinnian/index.md
+      - "64 白毛鴨": xingong_changgeji/64_baimao_ya/index.md
+      - "65 小小羊": xingong_changgeji/65_xiaoxiao_yang/index.md
+      - "66 一隻種田牛": xingong_changgeji/66_yizhi_zhongtian_niu/index.md
+      - "67 園裏一隻老雄雞": xingong_changgeji/67_yuanli_yizhi_lao_xiongji/index.md
+      - "68 磨豆腐": xingong_changgeji/68_mo_doufu/index.md
+      - "69 促織聲唧唧": xingong_changgeji/69_cuzhisheng_jiji/index.md
+      - "70 黃河橋": xingong_changgeji/70_huanghe_qiao/index.md
+      - "71 寶寶要睡了": xingong_changgeji/71_baobao_yao_shuile/index.md
+      - "72 盲啞": xingong_changgeji/72_mangya/index.md
+      - "73 孫唐": xingong_changgeji/73_suntang/index.md
+      - "74 燒飯歌": xingong_changgeji/74_shaofan_ge/index.md
+      - "75 喜晴": xingong_changgeji/75_xiqing/index.md
+      - "76 月": xingong_changgeji/76_yue/index.md
+      - "77 一隻雁": xingong_changgeji/77_yizhi_yan/index.md
+      - "78 客來": xingong_changgeji/78_ke_lai/index.md
+      - "79 竹馬": xingong_changgeji/79_zhuma/index.md
+      - "80 蒼蠅歌": xingong_changgeji/80_cangying_ge/index.md
+      - "81 纏腳的苦": xingong_changgeji/81_chanjiao_de_ku/index.md
+      - "82 歡迎歌": xingong_changgeji/82_huanying_ge/index.md

@@ -1,0 +1,30 @@
+X:1
+T:鵓鴣鳩
+M:3/4
+L:1/16
+Q:1/4=104
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+z4 z4 E3 F | G4 ^F4 G4 | c8 B3 A | G4 F4 D4 |
+w: 鵓 鴣 | 鳩 鵓 鴣 | 鳩 一 個 | 公 一 個
+E8 E3 F | G4 ^F4 G4 | c8 A3 G | F4 A4 G4 |
+w: 母 鵓 鴣 | 鳩 鵓 鴣 | 鳩 撲 撲 | 飛 慢 慢
+G8 G3 G | c6 z2 G3 G | c6 z2 G3 G | d6 z2 G3 G |
+w: 步 鵓 鴣 | 鳩 鵓 鴣 | 鳩 兩 相 | 愛 兩 相
+d6 z2 g3 g | e6 z2 c3 c | d6 z2 G3 G | c12- |
+w: 呼 鵓 鴣 | 鳩 兩 相 | 愛 兩 相 | 呼
+c4 z4 g3 g | e6 z2 c3 c | d6 z2 G3 G | c12- |
+w: _ 鵓 鴣 | 鳩 兩 相 | 愛 兩 相 | 呼
+c4 z4 E3 F | G4 ^F4 G4 | c8 B3 A | G4 F4 D4 |
+w: _ 鵓 鴣 | 鳩 鵓 鴣 | 鳩 怕 寒 | 冷 喜 暖
+E8 E3 F | G4 ^F4 G4 | c8 A3 G | F4 A4 G4 |
+w: 和 鵓 鴣 | 鳩 鵓 鴣 | 鳩 連 朝 | 雨 雨 太
+G8 G3 G | c6 z2 G3 G | c6 z2 G3 G | d6 z2 G3 G |
+w: 多 鵓 鴣 | 鳩 鵓 鴣 | 鳩 等 天 | 晴 要 晒
+d6 z2 g3 g | e6 z2 c3 c | d6 z2 G3 G | c12- |
+w: 窠 鵓 鴣 | 鳩 等 天 | 晴 要 晒 | 窠
+c4 z4 g3 g | e6 z2 c3 c | d6 z2 G3 G | c12- ||
+w: _ 鵓 鴣 | 鳩 等 天 | 晴 要 晒 | 窠
+c4 z4 z4 |]
+w: _

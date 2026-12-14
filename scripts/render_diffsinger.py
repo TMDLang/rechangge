@@ -13,7 +13,12 @@ Pipeline:
   5. Mix vocal with piano accompaniment (or output solo vocal) via ffmpeg -> <slug>_diffsinger.mp3.
 
 Usage:
+    # Single song folder:
     venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji/01_meizai_zhonghua
+
+    # Recursive batch render of an entire collection or docs/ (skips up-to-date MP3s):
+    venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji --octave-shift -1 --reverb 0.4
+    venv/bin/python scripts/render_diffsinger.py docs/ --force
 """
 
 from __future__ import annotations
@@ -25,6 +30,7 @@ import json
 import os
 from pathlib import Path
 import re
+import struct
 import subprocess
 import sys
 import tempfile
@@ -212,7 +218,7 @@ class UstNote:
 
     @property
     def is_rest(self) -> bool:
-        return self.lyric in ("R", "r", "", "SP")
+        return self.lyric in ("R", "r", "", "SP", "a")
 
     @property
     def is_melisma(self) -> bool:
@@ -264,18 +270,131 @@ def export_ust_from_tmd(tmd_path: Path, out_ust: Path) -> tuple[float, list[UstN
     return parse_ust(out_ust)
 
 
-def detect_intro_seconds(piano_tmd: Path) -> float:
-    with tempfile.TemporaryDirectory() as tmp:
-        ust = Path(tmp) / "piano.ust"
-        tempo, notes = export_ust_from_tmd(piano_tmd, ust)
-    intro_ticks = 0
+def _first_sung_tick(notes: list[UstNote]) -> int:
+    """Return cumulative ticks before the first actual sung lyric note."""
+    ticks = 0
     for n in notes:
-        if n.lyric in ("a", "R", "r", ""):
-            intro_ticks += n.length_ticks
+        if n.is_rest or n.is_melisma:
+            ticks += n.length_ticks
         else:
             break
-    sec_per_tick = 60.0 / (tempo * 480.0)
-    return intro_ticks * sec_per_tick
+    return ticks
+
+
+def _read_midi_note_tracks(mid_path: Path) -> tuple[int, list[list[tuple[int, int]]]]:
+    """Parse Standard MIDI File into (ticks_per_quarter, list of [(tick, midi_note)] per track)."""
+    data = mid_path.read_bytes()
+    tpq = struct.unpack(">H", data[12:14])[0]
+    pos = 14
+    tracks: list[list[tuple[int, int]]] = []
+    while pos + 8 <= len(data):
+        _, clen = struct.unpack(">4sI", data[pos : pos + 8])
+        pos += 8
+        tr = data[pos : pos + clen]
+        pos += clen
+        i = 0
+        tick = 0
+        status = 0
+        notes: list[tuple[int, int]] = []
+        while i < len(tr):
+            delta = 0
+            while i < len(tr):
+                b = tr[i]
+                i += 1
+                delta = (delta << 7) | (b & 0x7F)
+                if not (b & 0x80):
+                    break
+            tick += delta
+            if i >= len(tr):
+                break
+            if tr[i] & 0x80:
+                status = tr[i]
+                i += 1
+            cmd = status & 0xF0
+            if cmd == 0x90:
+                n, v = tr[i], tr[i + 1]
+                i += 2
+                if v > 0:
+                    notes.append((tick, n))
+            elif cmd in (0x80, 0xA0, 0xB0, 0xE0):
+                i += 2
+            elif cmd in (0xC0, 0xD0):
+                i += 1
+            elif status == 0xFF:
+                i += 1  # meta type
+                ml = 0
+                while i < len(tr):
+                    b = tr[i]
+                    i += 1
+                    ml = (ml << 7) | (b & 0x7F)
+                    if not (b & 0x80):
+                        break
+                i += ml
+            elif status in (0xF0, 0xF7):
+                ml = 0
+                while i < len(tr):
+                    b = tr[i]
+                    i += 1
+                    ml = (ml << 7) | (b & 0x7F)
+                    if not (b & 0x80):
+                        break
+                i += ml
+        if notes:
+            tracks.append(notes)
+    return tpq, tracks
+
+
+def detect_vocal_offset_seconds(
+    main_tmd: Path, main_notes: list[UstNote], main_tempo: float, piano_tmd: Path
+) -> float:
+    """Align vocal_wav (synthesized from main_tmd UST) to the exact piano.mp3 timeline.
+
+    Uses `tmd -m` (same timeline engine as `tmd -w`) to locate the exact tick where the
+    sung melody begins in piano_tmd's PianoRH track, avoiding anacrusis/pickup drift
+    caused by rest-bar collapsing differences between `tmd -u` and `tmd -w`.
+    """
+    main_first_ust_tick = _first_sung_tick(main_notes)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            m_mid = Path(tmp) / "main.mid"
+            p_mid = Path(tmp) / "piano.mid"
+            subprocess.run(["tmd", str(main_tmd), "-m", str(m_mid)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+            subprocess.run(["tmd", str(piano_tmd), "-m", str(p_mid)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+            tpq, m_tracks = _read_midi_note_tracks(m_mid)
+            _, p_tracks = _read_midi_note_tracks(p_mid)
+
+        if m_tracks and p_tracks:
+            # Build pitch sequence of the first sung phrase from main_notes (skipping rests/'a')
+            sung_pitches = [n.midi for n in main_notes if not n.is_rest][:20]
+            if not sung_pitches:
+                sung_pitches = [n for _, n in m_tracks[0][:20]]
+            # PianoRH is the track with highest average pitch
+            rh = max(p_tracks, key=lambda t: sum(n for _, n in t) / len(t))
+            rh_pitches = [n for _, n in rh]
+            # Try progressively shorter prefixes if needed, preferring match with full song remaining
+            for sig_len in (min(20, len(sung_pitches)), min(10, len(sung_pitches)), min(6, len(sung_pitches))):
+                if sig_len <= 0:
+                    continue
+                sig = sung_pitches[:sig_len]
+                matches = [
+                    idx
+                    for idx in range(len(rh_pitches) - sig_len + 1)
+                    if rh_pitches[idx : idx + sig_len] == sig
+                ]
+                if matches:
+                    piano_first_tick = rh[matches[0]][0]
+                    sec_per_tick = 60.0 / (main_tempo * float(tpq))
+                    return (piano_first_tick - main_first_ust_tick) * sec_per_tick
+    except Exception:
+        pass
+
+    # Fallback: UST-based alignment
+    with tempfile.TemporaryDirectory() as tmp:
+        ust = Path(tmp) / "piano.ust"
+        piano_tempo, piano_notes = export_ust_from_tmd(piano_tmd, ust)
+    piano_first_sec = _first_sung_tick(piano_notes) * (60.0 / (piano_tempo * 480.0))
+    main_first_sec = main_first_ust_tick * (60.0 / (main_tempo * 480.0))
+    return piano_first_sec - main_first_sec
 
 
 # ---------------------------------------------------------------------------
@@ -769,6 +888,42 @@ def split_into_phrases(events: list[dict], max_phrase_frames: int = 1100) -> lis
     return phrases
 
 
+def _natural_sort_key(text: str) -> list[int | str]:
+    return [int(part) if part.isdigit() else part.lower() for part in re.split(r"(\d+)", text)]
+
+
+def discover_song_folders(target: Path) -> list[Path]:
+    """Return a single song folder if target has a main .tmd, else recursively discover all song folders."""
+    target = target.resolve()
+    direct_tmds = [p for p in target.glob("*.tmd") if not p.stem.endswith("_piano")]
+    if direct_tmds:
+        return [target]
+
+    found: dict[Path, None] = {}
+    for tmd in target.rglob("*.tmd"):
+        if tmd.stem.endswith("_piano"):
+            continue
+        parent = tmd.parent
+        if any(part.startswith(".") or part == "0_book_info" for part in parent.relative_to(target).parts):
+            continue
+        found[parent] = None
+    return sorted(found.keys(), key=lambda p: _natural_sort_key(str(p.relative_to(target))))
+
+
+def _is_diffsinger_up_to_date(song_dir: Path, main_tmd: Path, piano_tmd: Path) -> bool:
+    out_mp3 = song_dir / f"{main_tmd.stem}_diffsinger.mp3"
+    if not out_mp3.is_file() or out_mp3.stat().st_size == 0:
+        return False
+    out_mtime = out_mp3.stat().st_mtime
+    sources = [main_tmd]
+    if piano_tmd.is_file():
+        sources.append(piano_tmd)
+    piano_mp3 = song_dir / f"{main_tmd.stem}.mp3"
+    if piano_mp3.is_file():
+        sources.append(piano_mp3)
+    return all(out_mtime >= src.stat().st_mtime for src in sources)
+
+
 def render_song_folder(
     song_dir: Path,
     *,
@@ -784,6 +939,7 @@ def render_song_folder(
     vocal_only: bool = False,
     vocal_gain_db: float = 1.5,
     piano_gain_db: float = -6.0,
+    engine: DiffSingerEngine | None = None,
 ) -> Path:
     song_dir = song_dir.resolve()
     tmds = sorted(p for p in song_dir.glob("*.tmd") if not p.stem.endswith("_piano"))
@@ -795,17 +951,22 @@ def render_song_folder(
     piano_mp3 = song_dir / f"{stem}.mp3"
     out_mp3 = song_dir / f"{stem}_diffsinger.mp3"
 
-    vb_dir, voc_onnx = _discover_model_paths(diffsinger_home, voicebank)
-    print(f"==> Rendering {main_tmd.name} with voicebank={vb_dir.name}, vocoder={voc_onnx.stem}")
-    engine = DiffSingerEngine(
-        vb_dir,
-        voc_onnx,
-        steps=steps,
-        gender=gender,
-        expr=expr,
-        breathiness_offset=breathiness_offset,
-        voicing_offset=voicing_offset,
-    )
+    if engine is None:
+        vb_dir, voc_onnx = _discover_model_paths(diffsinger_home, voicebank)
+        print(f"==> Loading DiffSinger voicebank={vb_dir.name}, vocoder={voc_onnx.stem}")
+        engine = DiffSingerEngine(
+            vb_dir,
+            voc_onnx,
+            steps=steps,
+            gender=gender,
+            expr=expr,
+            breathiness_offset=breathiness_offset,
+            voicing_offset=voicing_offset,
+        )
+    else:
+        vb_dir = engine.vb_dir
+
+    print(f"==> Rendering {main_tmd.name} ({song_dir.name})")
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
@@ -839,13 +1000,17 @@ def render_song_folder(
 
         vocal_wav = np.concatenate(wav_chunks) if wav_chunks else np.zeros(1, dtype=np.float32)
 
-        intro_sec = 0.0
+        offset_sec = 0.0
         if not vocal_only and piano_tmd.is_file() and piano_mp3.is_file():
-            intro_sec = detect_intro_seconds(piano_tmd)
-            if intro_sec > 0:
-                print(f"    Aligning vocal after {intro_sec:.2f}s piano Intro")
-                pad = np.zeros(int(round(intro_sec * engine.sample_rate)), dtype=np.float32)
+            offset_sec = detect_vocal_offset_seconds(main_tmd, notes, tempo, piano_tmd)
+            if offset_sec > 1e-4:
+                print(f"    Aligning vocal offset: +{offset_sec:.3f}s (synced to first sung lyric in piano)")
+                pad = np.zeros(int(round(offset_sec * engine.sample_rate)), dtype=np.float32)
                 vocal_wav = np.concatenate([pad, vocal_wav])
+            elif offset_sec < -1e-4:
+                trim_samples = int(round((-offset_sec) * engine.sample_rate))
+                print(f"    Aligning vocal offset: {offset_sec:.3f}s (trimming leading silence)")
+                vocal_wav = vocal_wav[trim_samples:] if trim_samples < len(vocal_wav) else np.zeros(1, dtype=np.float32)
 
         peak = float(np.max(np.abs(vocal_wav))) if len(vocal_wav) else 0.0
         if peak > 1e-6:
@@ -926,7 +1091,11 @@ def render_song_folder(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("song_dir", type=Path, help="Song folder containing <slug>.tmd")
+    parser.add_argument(
+        "target",
+        type=Path,
+        help="Single song folder OR collection/docs directory to render recursively",
+    )
     parser.add_argument(
         "--diffsinger-home",
         type=Path,
@@ -947,21 +1116,75 @@ def main() -> int:
     parser.add_argument("--voicing-offset", type=float, default=0.0, help="Voicing dB offset (default: 0.0)")
     parser.add_argument("--reverb", type=float, default=0.35, help="Hall reverb wet mix (0=dry, 0.35=warm hall)")
     parser.add_argument("--vocal-only", action="store_true", help="Output solo vocal without piano mix")
+    parser.add_argument("--force", action="store_true", help="Re-render even if *_diffsinger.mp3 is up-to-date")
+    parser.add_argument("--dry-run", action="store_true", help="List folders that would be rendered/skipped without synthesizing")
     args = parser.parse_args()
 
-    render_song_folder(
-        args.song_dir,
-        diffsinger_home=args.diffsinger_home,
-        voicebank=args.voicebank,
+    song_dirs = discover_song_folders(args.target)
+    if not song_dirs:
+        print(f"No song folders with .tmd found under {args.target}", file=sys.stderr)
+        return 1
+
+    to_render: list[Path] = []
+    skipped = 0
+    for sdir in song_dirs:
+        tmds = sorted(p for p in sdir.glob("*.tmd") if not p.stem.endswith("_piano"))
+        main_tmd = tmds[0]
+        piano_tmd = sdir / f"{main_tmd.stem}_piano.tmd"
+        if not args.force and len(song_dirs) > 1 and _is_diffsinger_up_to_date(sdir, main_tmd, piano_tmd):
+            skipped += 1
+        else:
+            to_render.append(sdir)
+
+    print(f"Found {len(song_dirs)} song(s) under {args.target}: {len(to_render)} to render, {skipped} up-to-date.")
+    if args.dry_run:
+        for idx, sdir in enumerate(to_render, 1):
+            print(f"  [{idx}/{len(to_render)}] {sdir.relative_to(args.target.resolve()) if sdir != args.target.resolve() else sdir.name}")
+        return 0
+
+    if not to_render:
+        return 0
+
+    vb_dir, voc_onnx = _discover_model_paths(args.diffsinger_home, args.voicebank)
+    print(f"==> Loading DiffSinger once: voicebank={vb_dir.name}, vocoder={voc_onnx.stem}")
+    engine = DiffSingerEngine(
+        vb_dir,
+        voc_onnx,
         steps=args.steps,
-        octave_shift=args.octave_shift,
         gender=args.gender,
         expr=args.expr,
         breathiness_offset=args.breathiness_offset,
         voicing_offset=args.voicing_offset,
-        reverb=args.reverb,
-        vocal_only=args.vocal_only,
     )
+
+    errors: list[str] = []
+    for idx, sdir in enumerate(to_render, 1):
+        print(f"\n[{idx}/{len(to_render)}] {sdir.name}")
+        try:
+            render_song_folder(
+                sdir,
+                diffsinger_home=args.diffsinger_home,
+                voicebank=args.voicebank,
+                steps=args.steps,
+                octave_shift=args.octave_shift,
+                gender=args.gender,
+                expr=args.expr,
+                breathiness_offset=args.breathiness_offset,
+                voicing_offset=args.voicing_offset,
+                reverb=args.reverb,
+                vocal_only=args.vocal_only,
+                engine=engine,
+            )
+        except Exception as exc:
+            err = f"{sdir.name}: {exc}"
+            errors.append(err)
+            print(f"  [ERROR] {err}", file=sys.stderr)
+
+    print(f"\nBatch complete: {len(to_render) - len(errors)}/{len(to_render)} rendered, {skipped} skipped, {len(errors)} failed.")
+    if errors:
+        for err in errors:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
     return 0
 
 
