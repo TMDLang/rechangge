@@ -33,7 +33,7 @@ tmd_source:
 
 # 勝利的呼聲
 
-> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:chànggē 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="shengli_de_husheng.mp3"></audio>
 - **DiffSinger 中文歌聲合成版**：<br><audio controls src="shengli_de_husheng_diffsinger.mp3"></audio>

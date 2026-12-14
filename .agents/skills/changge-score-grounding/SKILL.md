@@ -1,7 +1,7 @@
 ---
 name: changge-score-grounding
 description: >-
-  Re:changge 專案歷史樂譜轉錄、校對與防幻覺審查指南。
+  Re:chànggē 專案歷史樂譜轉錄、校對與防幻覺審查指南。
   適用於清末民初至民國時期學堂樂歌、中小學唱歌教科書、簡譜與五線譜掃描檔之高解析轉錄與驗證。
 ---
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render Chinese singing voice audio from a Re:changge TMD song folder using DiffSinger ONNX.
+"""Render Chinese singing voice audio from a Re:chànggē TMD song folder using DiffSinger ONNX.
 
 Supports modern OpenUtau DiffSinger voicebanks (e.g. Qixuan v2.7.0 with dsdur + dspitch +
 dsvariance + acoustic + PC-NSF-HiFiGAN, as well as single-language voicebanks like Ria).

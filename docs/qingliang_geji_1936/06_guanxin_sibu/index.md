@@ -36,7 +36,7 @@ tmd_source:
 
 # 觀心（四部合唱）
 
-> Re:changge 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
+> Re:chànggē 使用 AI 協助辨識與重建樂譜，可能會有錯誤。歡迎[回報](https://github.com/TMDLang/rechangge/issues)。
 
 - **鋼琴伴奏版**：<br><audio controls src="guanxin_sibu.mp3"></audio>
 - **DiffSinger 中文歌聲合成版**：<br><audio controls src="guanxin_sibu_diffsinger.mp3"></audio>

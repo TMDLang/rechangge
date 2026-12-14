@@ -1,9 +1,9 @@
 ---
-title: "Re:changge — 民國歌謠重建"
+title: "Re:chànggē — 民國歌謠重建"
 description: "以 TMD 樂譜格式數位重建清末民初至民國時期學堂樂歌與中小學唱歌教科書之原版樂譜、五線譜、伴奏音檔與史料考證。"
 ---
 
-# Re:changge - 民國歌謠重建
+# Re:chànggē - 民國歌謠重建
 
 本計畫旨在系統化蒐集、校勘並數位重建清末民初至民國時期的學堂樂歌、中小學音樂教科書、校歌與期刊附錄樂譜。所有曲目皆以純文字樂譜格式 [TMD (Timebase Mark Down)](https://github.com/TMDLang/TmdSwift) 忠實記錄原譜，並自動生成五線譜（ABCjs）、MIDI 與鋼琴伴奏試聽音檔。
 

@@ -1,5 +1,5 @@
 {
-  "_comment": "Re:changge 民國學堂樂歌破音字／文言讀音覆寫表（優先於 ICU / pypinyin）。words 依詞組最長比對，chars 為單字預設。",
+  "_comment": "Re:chànggē 民國學堂樂歌破音字／文言讀音覆寫表（優先於 ICU / pypinyin）。words 依詞組最長比對，chars 為單字預設。",
   "words": {
     "音樂": ["yin", "yue"],
     "樂歌": ["yue", "ge"],

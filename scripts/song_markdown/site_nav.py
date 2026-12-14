@@ -1,4 +1,4 @@
-"""Site-wide navigation (mkdocs.yml) and song index JSON generator for Re:changge."""
+"""Site-wide navigation (mkdocs.yml) and song index JSON generator for Re:chànggē."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ from .catalog import (
 from .tmd_parser import parse_metadata
 from .utils import choose_main_tmd, natural_sort_key
 
-MKDOCS_CONFIG_HEADER = """site_name: Re:changge — 民國歌謠重建
-site_description: Re:changge 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
+MKDOCS_CONFIG_HEADER = """site_name: Re:chànggē — 民國歌謠重建
+site_description: Re:chànggē 是 TMD 電腦音樂語言的非官方子計畫，運用 AI 協助重建清末民初至民國時期學堂樂歌與中小學唱歌教科書的音樂史，提供原版掃描、五線譜、純文字 TMD 樂譜與合成伴奏／歌聲試聽。
 site_author: TMD Contributors
 site_url: https://tmdlang.github.io/rechangge/
 copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
