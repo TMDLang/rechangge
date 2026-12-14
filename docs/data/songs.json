@@ -1,5 +1,5 @@
 {
-  "total": 169,
+  "total": 175,
   "songs": [
     {
       "id": "jiaoyu_changgeji/01_laoya",
@@ -517,6 +517,72 @@
       "meter": "3/4",
       "tempo": "56",
       "url": "changge_bisai_1933/09_weiguo_zhengguang/"
+    },
+    {
+      "id": "qingliang_geji_1936/01_qingliang",
+      "title": "清涼",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "E,",
+      "meter": "4/4",
+      "tempo": "56",
+      "url": "qingliang_geji_1936/01_qingliang/"
+    },
+    {
+      "id": "qingliang_geji_1936/02_shanse",
+      "title": "山色",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "E,",
+      "meter": "6/8",
+      "tempo": "80",
+      "url": "qingliang_geji_1936/02_shanse/"
+    },
+    {
+      "id": "qingliang_geji_1936/03_huaxiang",
+      "title": "花香",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "E,",
+      "meter": "4/4",
+      "tempo": "88",
+      "url": "qingliang_geji_1936/03_huaxiang/"
+    },
+    {
+      "id": "qingliang_geji_1936/04_shimeng",
+      "title": "世夢",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "F",
+      "meter": "4/4",
+      "tempo": "72",
+      "url": "qingliang_geji_1936/04_shimeng/"
+    },
+    {
+      "id": "qingliang_geji_1936/05_guanxin",
+      "title": "觀心",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "A,",
+      "meter": "3/4",
+      "tempo": "76",
+      "url": "qingliang_geji_1936/05_guanxin/"
+    },
+    {
+      "id": "qingliang_geji_1936/06_guanxin_sibu",
+      "title": "觀心（四部合唱）",
+      "collection": "qingliang_geji_1936",
+      "collection_title": "《清涼歌集》",
+      "volume": "qingliang_geji_1936",
+      "key": "A,",
+      "meter": "3/4",
+      "tempo": "76",
+      "url": "qingliang_geji_1936/06_guanxin_sibu/"
     },
     {
       "id": "xingong_changgeji/01_meizai_zhonghua",

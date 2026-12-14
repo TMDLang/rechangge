@@ -19,6 +19,7 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
     ("jiaoyu_changgeji", "教育唱歌集（1905）"),
     ("xinxuan_changge_300_1906", "新選學校唱歌三百首・調例附錄（1906）"),
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
+    ("qingliang_geji_1936", "清涼歌集（1936）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
     ("qingnianjun_geji", "青年軍歌集（1945）"),
 ]
@@ -27,6 +28,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "《教育唱歌集》",
     "xinxuan_changge_300_1906": "《新選學校唱歌三百首》",
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
+    "qingliang_geji_1936": "《清涼歌集》",
     "xingong_changgeji": "《心工唱歌集》",
     "qingnianjun_geji": "《青年軍歌集》",
 }
@@ -35,6 +37,7 @@ VOLUME_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "訂正四版（曾志忞編，光緒三十一年／1905）",
     "xinxuan_changge_300_1906": "調例附錄（陌南小學堂編輯部，光緒三十二年／1906）",
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
+    "qingliang_geji_1936": "全一冊（弘一法師作歌，劉質平等作曲，1936）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
     "qingnianjun_geji": "青年軍人叢書第十五種（1945）",
 }
@@ -45,6 +48,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "全一冊",
     "xinxuan_changge_300_1906": "調例附錄",
     "changge_bisai_1933": "全一冊",
+    "qingliang_geji_1936": "全一冊",
     "xingong_changgeji": "全一冊",
     "qingnianjun_geji": "全一冊",
 }
@@ -54,6 +58,7 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "jiaoyu_changgeji",
     "xinxuan_changge_300_1906",
     "changge_bisai_1933",
+    "qingliang_geji_1936",
     "xingong_changgeji",
     "qingnianjun_geji",
 }
@@ -81,6 +86,16 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P019.jpg": "出版書目與版權頁：中華樂社出版音樂書譜目錄；中華民國二十二年五月出版，北平市中小學唱歌比賽會編，中華樂社發行，和濟印書局印刷。",
         "P020.jpg": "封底（中華樂社社徽）。",
     },
+    "qingliang_geji_1936": {
+        "P001.jpg": "篆書封面：《清涼歌集》，釋弘一撰。",
+        "P002.jpg": "內封：《清涼歌集》，作歌者：弘一法師；作曲者：劉質平、俞紋棠、潘伯英、徐希一、唐學詠；開明書店印行。",
+        "P003.jpg": "弘一上人肖像。",
+        "P004.jpg": "夏丏尊〈清涼歌集序〉（民國二十五年八月）。",
+        "P005.jpg": "目次：清涼歌、山色歌、花香歌、世夢歌、觀心歌、觀心四部合唱、釋弘一書清涼歌集歌詞、清涼歌述恉。",
+        "P051.jpg": "開明書店音樂書目廣告（劉質平、豐子愷、吳夢非等編著）。",
+        "P052.jpg": "版權頁：民國廿五年（1936）十月初版，作歌者弘一法師、作曲者劉質平等，上海開明書店發行，美成印刷公司印刷。",
+        "P053.jpg": "封底（開明書店社徽）。",
+    },
     "xingong_changgeji": {
         "P001.jpg": "封面：《心工唱歌集》。",
         "P002.jpg": "吳稚暉先生序（一）。",
@@ -107,6 +122,7 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "jiaoyu_changgeji": "曾志忞編《教育唱歌集》（訂正四版，光緒三十一年／1905 年東京印刷、上海開明書店發行）原書封面、內封、目次、樂典摘要與版權頁掃描（共 {img_count} 頁）。",
     "xinxuan_changge_300_1906": "陌南小學堂編輯部編《新選學校唱歌三百首》（古今圖書局，光緒三十二年／1906 年出版）原書封面、內封、序言與版權頁掃描（共 {img_count} 頁）。",
     "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
+    "qingliang_geji_1936": "弘一法師作歌、劉質平等作曲《清涼歌集》（開明書店，民國二十五年十月初版）原書篆書封面、弘一上人肖像、夏丏尊序、目次、書目廣告與版權頁掃描（共 {img_count} 頁）。",
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingnianjun_geji": "軍事委員會全國知識青年志願從軍編練總監部印行《青年軍歌集》（青年軍人叢書第十五種，民國三十四年六月）封面、編輯大意與目次掃描（共 {img_count} 頁）。",
 }
@@ -134,6 +150,12 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "全書以五線譜附完整鋼琴伴奏與多聲部合唱譜印製，由萍因作詞、配歐美名曲（Kreisler、愛爾蘭民謠、Walter Kittredge、Beethoven、Pietro Mascagni），"
         "依小學獨唱／團唱與中學甲乙組男聲、女聲、混聲團唱及獨唱編列，共收錄 9 個曲目版本。"
     ),
+    ("qingliang_geji_1936", "qingliang_geji_1936"): (
+        "《清涼歌集》由弘一法師（李叔同）作歌，其弟子劉質平與學友、再傳弟子俞紋棠、潘伯英、徐希一、唐學詠歷時七年反覆推敲譜曲並經弘一法師印可，"
+        "於民國二十五年（1936）十月由上海開明書店初版印行，前有弘一上人肖像與夏丏尊序。"
+        "全書收錄五首獨唱藝術歌曲（〈清涼〉、〈山色〉、〈花香〉、〈世夢〉、〈觀心〉，均附完整雙手鋼琴原譜伴奏）與〈觀心四部合唱〉（古典 C 譜號 SATB 無伴奏四部合唱），"
+        "各曲目頁並附收原書所印弘一大師親筆手書歌詞墨寶。"
+    ),
     ("xingong_changgeji", "xingong_changgeji"): (
         "《心工唱歌集》（原名《學校唱歌集》）為沈心工自光緒二十九年（1903）起於南洋公學附屬小學編創之學堂樂歌增訂合集，"
         "於民國二十六年（1937）三月由沈心工自印發行、文瑞印書館印刷、生活書店代售，前有吳稚暉序、黃今吾（黃自）序與著者自序，"
@@ -160,6 +182,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "jiaoyu_changgeji": "曲次",
     "xinxuan_changge_300_1906": "調例",
     "changge_bisai_1933": "曲次",
+    "qingliang_geji_1936": "曲次",
     "xingong_changgeji": "曲次",
     "qingnianjun_geji": "曲次",
 }
@@ -172,6 +195,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"調例 {int(parts[0])}" if parts[0].isdigit() else parts[0]
     ),
     "changge_bisai_1933": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "qingliang_geji_1936": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "xingong_changgeji": lambda _, parts: (
