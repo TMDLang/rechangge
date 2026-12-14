@@ -6,8 +6,12 @@ dsvariance + acoustic + PC-NSF-HiFiGAN, as well as single-language voicebanks li
 
 Pipeline:
   1. Export UST from <slug>.tmd (and detect Intro offset if <slug>_piano.tmd exists).
-  2. Convert Traditional Chinese lyrics to Mandarin Pinyin using macOS CoreFoundation ICU
-     (with scripts/pinyin_overrides.json for classical/school-song polyphones; pypinyin fallback).
+  2. Convert Traditional Chinese lyrics to Mandarin Pinyin:
+     - Optional: McBopomofoWeb CLI (`mcbopomofo` on PATH or `MCBOPOMOFO_CLI` env var) for
+       Taiwan Traditional Chinese phrase/heteronym disambiguation.
+     - Default (cross-platform): phrase-aware `pypinyin` (with Traditional->Simplified
+       pre-conversion when available), falling back to macOS CoreFoundation ICU.
+     - Always applies `scripts/pinyin_overrides.json` for classical/school-song polyphones.
   3. Map Pinyin -> DiffSinger phonemes via voicebank's dsdict-zh.yaml.
   4. Run ONNX models: dsdur -> dspitch (if present) -> dsvariance -> acoustic -> vocoder.
   5. Mix vocal with piano accompaniment (or output solo vocal) via ffmpeg -> <slug>_diffsinger.mp3.
@@ -30,6 +34,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import struct
 import subprocess
 import sys
@@ -49,7 +54,7 @@ DEFAULT_DIFFSINGER_HOME = Path(
 )
 
 # ---------------------------------------------------------------------------
-# macOS CoreFoundation ICU Chinese -> Pinyin converter (with pypinyin fallback)
+# Chinese -> Pinyin converter (optional McBopomofoWeb CLI -> pypinyin -> ICU)
 # ---------------------------------------------------------------------------
 
 _CF_READY = False
@@ -102,7 +107,7 @@ def _init_cf_icu() -> bool:
         return False
 
 
-def _cf_transform_to_latin(text: str) -> str | None:
+def _cf_transform(text: str, transform_name: bytes) -> str | None:
     if not _init_cf_icu() or _CF is None:
         return None
     kCFStringEncodingUTF8 = 0x08000100
@@ -116,17 +121,97 @@ def _cf_transform_to_latin(text: str) -> str | None:
     if not mut:
         return None
     try:
-        t_latin = _CF.CFStringCreateWithCString(
-            None, b"Any-Latin", kCFStringEncodingUTF8
+        t_ref = _CF.CFStringCreateWithCString(
+            None, transform_name, kCFStringEncodingUTF8
         )
-        _CF.CFStringTransform(mut, None, t_latin, False)
-        _CF.CFRelease(t_latin)
+        _CF.CFStringTransform(mut, None, t_ref, False)
+        _CF.CFRelease(t_ref)
         buf = ctypes.create_string_buffer(max(256, len(text) * 16))
         if _CF.CFStringGetCString(mut, buf, len(buf), kCFStringEncodingUTF8):
             return buf.value.decode("utf-8")
         return None
     finally:
         _CF.CFRelease(mut)
+
+
+def _cf_transform_to_latin(text: str) -> str | None:
+    return _cf_transform(text, b"Any-Latin")
+
+
+def _trad_to_simp(text: str) -> str:
+    """Best-effort 1:1 Traditional->Simplified conversion so pypinyin phrase dict matches."""
+    try:
+        import opencc  # type: ignore[import-not-found]
+
+        conv = opencc.OpenCC("t2s")
+        out = conv.convert(text)
+        if len(out) == len(text):
+            return out
+    except Exception:
+        pass
+    out = _cf_transform(text, b"Traditional-Simplified")
+    if out and len(out) == len(text):
+        return out
+    return text
+
+
+def _resolve_mcbopomofo_cmd() -> list[str] | None:
+    """Resolve optional McBopomofoWeb CLI from MCBOPOMOFO_CLI env var or PATH."""
+    env_cli = os.environ.get("MCBOPOMOFO_CLI", "").strip()
+    if env_cli:
+        cli_path = Path(env_cli).expanduser()
+        if cli_path.is_file():
+            if cli_path.suffix.lower() in {".js", ".mjs", ".cjs"}:
+                node_bin = shutil.which("node")
+                if node_bin:
+                    return [node_bin, str(cli_path), "text-to-pinyin"]
+            else:
+                return [str(cli_path), "text-to-pinyin"]
+    bin_path = shutil.which("mcbopomofo")
+    if bin_path:
+        return [bin_path, "text-to-pinyin"]
+    return None
+
+
+def _mcbopomofo_to_pinyin(chars: list[str]) -> list[str | None] | None:
+    cmd = _resolve_mcbopomofo_cmd()
+    if not cmd:
+        return None
+    try:
+        proc = subprocess.run(
+            cmd,
+            input="".join(chars),
+            text=True,
+            capture_output=True,
+            timeout=15,
+            check=True,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    tokens = [t for t in re.split(r"\s+", proc.stdout.strip()) if t]
+    if len(tokens) != len(chars):
+        return None
+    out: list[str | None] = []
+    for tok in tokens:
+        norm = _normalize_pinyin_syllable(tok)
+        out.append(norm if norm else None)
+    return out
+
+
+def _pypinyin_phrase_to_pinyin(chars: list[str]) -> list[str | None] | None:
+    try:
+        from pypinyin import Style, lazy_pinyin
+    except ImportError:
+        return None
+    text = _trad_to_simp("".join(chars))
+    pys = lazy_pinyin(text, style=Style.NORMAL, v_to_u=False)
+    if len(pys) != len(chars):
+        return None
+    out: list[str | None] = []
+    for py in pys:
+        norm = _normalize_pinyin_syllable(py)
+        out.append(norm if norm else None)
+    return out
 
 
 def _normalize_pinyin_syllable(raw: str) -> str:
@@ -169,19 +254,41 @@ def _load_overrides() -> tuple[dict[str, list[str]], dict[str, str]]:
     return words, chars
 
 
-def chinese_chars_to_pinyin(chars: list[str]) -> list[str]:
+def chinese_chars_to_pinyin(
+    chars: list[str], *, pinyin_engine: str = "auto"
+) -> list[str]:
     """Convert a list of single Chinese characters to Mandarin pinyin syllables."""
     words_ov, chars_ov = _load_overrides()
     n = len(chars)
     result: list[str | None] = [None] * n
-
     full_text = "".join(chars)
-    icu_out = _cf_transform_to_latin(full_text)
-    if icu_out:
-        tokens = [t for t in re.split(r"\s+", icu_out.strip()) if t]
-        if len(tokens) == n:
-            for i, tok in enumerate(tokens):
-                result[i] = _normalize_pinyin_syllable(tok)
+
+    if pinyin_engine in ("auto", "mcbopomofo"):
+        mc_out = _mcbopomofo_to_pinyin(chars)
+        if mc_out:
+            result = mc_out
+        elif pinyin_engine == "mcbopomofo":
+            raise RuntimeError(
+                "McBopomofoWeb CLI not found. Install `mcbopomofo` on PATH or set MCBOPOMOFO_CLI."
+            )
+
+    if any(r is None for r in result) and pinyin_engine in ("auto", "pypinyin"):
+        py_out = _pypinyin_phrase_to_pinyin(chars)
+        if py_out:
+            for i in range(n):
+                if result[i] is None and py_out[i]:
+                    result[i] = py_out[i]
+        elif pinyin_engine == "pypinyin":
+            raise RuntimeError("pypinyin is not installed in the current Python environment.")
+
+    if any(r is None for r in result) and pinyin_engine in ("auto", "icu"):
+        icu_out = _cf_transform_to_latin(full_text)
+        if icu_out:
+            tokens = [t for t in re.split(r"\s+", icu_out.strip()) if t]
+            if len(tokens) == n:
+                for i, tok in enumerate(tokens):
+                    if result[i] is None:
+                        result[i] = _normalize_pinyin_syllable(tok)
 
     for i, ch in enumerate(chars):
         if result[i]:
@@ -195,7 +302,7 @@ def chinese_chars_to_pinyin(chars: list[str]) -> list[str]:
         try:
             from pypinyin import Style, lazy_pinyin
 
-            py = lazy_pinyin(ch, style=Style.NORMAL, v_to_u=False)
+            py = lazy_pinyin(_trad_to_simp(ch), style=Style.NORMAL, v_to_u=False)
             if py:
                 result[i] = _normalize_pinyin_syllable(py[0])
         except ImportError:
@@ -1062,6 +1169,7 @@ def build_word_events(
     engine: DiffSingerEngine,
     *,
     semitone_shift: int = 0,
+    pinyin_engine: str = "auto",
 ) -> list[dict]:
     sec_per_tick = 60.0 / (tempo * 480.0)
 
@@ -1072,7 +1180,7 @@ def build_word_events(
             sung_indices.append(idx)
             sung_chars.append(n.lyric)
 
-    pinyins = chinese_chars_to_pinyin(sung_chars)
+    pinyins = chinese_chars_to_pinyin(sung_chars, pinyin_engine=pinyin_engine)
     idx_to_pinyin = dict(zip(sung_indices, pinyins))
 
     events: list[dict] = []
@@ -1202,6 +1310,7 @@ def render_song_folder(
     vocal_only: bool = False,
     vocal_gain_db: float = 1.5,
     piano_gain_db: float = -6.0,
+    pinyin_engine: str = "auto",
     engine: DiffSingerEngine | None = None,
 ) -> Path:
     song_dir = song_dir.resolve()
@@ -1253,7 +1362,13 @@ def render_song_folder(
                 f"    Applying octave shift: {auto_oct:+d} ({semitone_shift:+d} semitones; max MIDI {max_midi} -> {max_midi + semitone_shift})"
             )
 
-        events = build_word_events(notes, tempo, engine, semitone_shift=semitone_shift)
+        events = build_word_events(
+            notes,
+            tempo,
+            engine,
+            semitone_shift=semitone_shift,
+            pinyin_engine=pinyin_engine,
+        )
 
         sample_pairs = [
             f"{e.get('lyric')}({e.get('pinyin')})" for e in events if not e["is_rest"]
@@ -1438,6 +1553,12 @@ def main() -> int:
         "--vocal-only", action="store_true", help="Output solo vocal without piano mix"
     )
     parser.add_argument(
+        "--pinyin-engine",
+        choices=("auto", "mcbopomofo", "pypinyin", "icu"),
+        default="auto",
+        help="Chinese->Pinyin engine (default: auto = mcbopomofo if available, else pypinyin, else macOS ICU)",
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="Re-render even if *_diffsinger.mp3 is up-to-date",
@@ -1512,6 +1633,7 @@ def main() -> int:
                 voicing_offset=args.voicing_offset,
                 reverb=args.reverb,
                 vocal_only=args.vocal_only,
+                pinyin_engine=args.pinyin_engine,
                 engine=engine,
             )
         except Exception as exc:

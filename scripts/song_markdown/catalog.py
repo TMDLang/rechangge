@@ -19,6 +19,9 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
     ("jiaoyu_changgeji", "教育唱歌集（1905）"),
     ("xinxuan_changge_300_1906", "新選學校唱歌三百首・調例附錄（1906）"),
     ("minguo_changgeji_1", "民國唱歌集 第一集（1913）"),
+    ("minguo_changgeji_2", "民國唱歌集 第二集（1913）"),
+    ("minguo_changgeji_3", "民國唱歌集 第三集（1913）"),
+    ("minguo_changgeji_4", "民國唱歌集 第四集（1913）"),
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("qingliang_geji_1936", "清涼歌集（1936）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
@@ -29,6 +32,9 @@ COLLECTION_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "《教育唱歌集》",
     "xinxuan_changge_300_1906": "《新選學校唱歌三百首》",
     "minguo_changgeji_1": "《民國唱歌集》",
+    "minguo_changgeji_2": "《民國唱歌集》",
+    "minguo_changgeji_3": "《民國唱歌集》",
+    "minguo_changgeji_4": "《民國唱歌集》",
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "qingliang_geji_1936": "《清涼歌集》",
     "xingong_changgeji": "《心工唱歌集》",
@@ -39,6 +45,9 @@ VOLUME_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "訂正四版（曾志忞編，光緒三十一年／1905）",
     "xinxuan_changge_300_1906": "調例附錄（陌南小學堂編輯部，光緒三十二年／1906）",
     "minguo_changgeji_1": "第一集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
+    "minguo_changgeji_2": "第二集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
+    "minguo_changgeji_3": "第三集・女學校適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
+    "minguo_changgeji_4": "第四集・遊戲軍隊社會適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "qingliang_geji_1936": "全一冊（弘一法師作歌，劉質平等作曲，1936）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
@@ -51,6 +60,9 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "全一冊",
     "xinxuan_changge_300_1906": "調例附錄",
     "minguo_changgeji_1": "第一集",
+    "minguo_changgeji_2": "第二集",
+    "minguo_changgeji_3": "第三集",
+    "minguo_changgeji_4": "第四集",
     "changge_bisai_1933": "全一冊",
     "qingliang_geji_1936": "全一冊",
     "xingong_changgeji": "全一冊",
@@ -62,6 +74,9 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "jiaoyu_changgeji",
     "xinxuan_changge_300_1906",
     "minguo_changgeji_1",
+    "minguo_changgeji_2",
+    "minguo_changgeji_3",
+    "minguo_changgeji_4",
     "changge_bisai_1933",
     "qingliang_geji_1936",
     "xingong_changgeji",
@@ -89,6 +104,24 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P002.jpg": "封底（商務印書館社徽）。",
         "P003.jpg": "目次：《民國唱歌集 第一集》（小學校、中學校、師範學校適用），全冊 30 首。",
         "P076.jpg": "版權頁與廣告：《民國唱歌集四集》（Republican Song Book），編纂者沈慶鴻（沈心工）、校訂者胡君復，上海商務印書館發行。",
+    },
+    "minguo_changgeji_2": {
+        "P001.jpg": "封面：《民國唱歌集 第二編》，上海商務印書館發行（國家圖書館藏本彩掃）。",
+        "P002.jpg": "國家圖書館藏書登錄卡（登錄號 `001756888`）。",
+        "P003.jpg": "目次：《民國唱歌集 第二集》（小學校、中學校、師範學校適用），全冊 20 首。",
+        "P066.jpg": "版權頁與兒童用書廣告：中華民國二年一月初版、三年五月五版，《民國唱歌集四集》第二集，編纂者沈慶鴻、校訂者胡君復，上海商務印書館發行。",
+        "P067.jpg": "封底（商務印書館社徽）。",
+    },
+    "minguo_changgeji_3": {
+        "P001.jpg": "封面：《民國唱歌集 第三編》，上海商務印書館發行。",
+        "P002.jpg": "目次：《民國唱歌集 第三集》（女學校適用，北平特別市中山圖書館藏書章），全冊 21 首。",
+        "P065.jpg": "版權頁與少年讀本廣告：中華民國二年五月再版，《民國唱歌集四集》第三集，編纂者沈慶鴻、校訂者胡君復，上海商務印書館發行。",
+        "P066.jpg": "封底（商務印書館社徽）。",
+    },
+    "minguo_changgeji_4": {
+        "P001.jpg": "封面：《民國唱歌集 第四編》，上海商務印書館發行。",
+        "P002.jpg": "目次：《民國唱歌集 第四集》（遊戲適用 9 首、軍隊適用 4 首、社會適用 8 首，北平特別市中山圖書館藏書章），全冊 21 首。",
+        "P064.jpg": "封底與館藏編號（`341103`）。",
     },
     "changge_bisai_1933": {
         "P001.jpg": "封面：《北平市中小學二十二年春季唱歌比賽會用歌曲》，中華樂社出版。",
@@ -133,6 +166,9 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "jiaoyu_changgeji": "曾志忞編《教育唱歌集》（訂正四版，光緒三十一年／1905 年東京印刷、上海開明書店發行）原書封面、內封、目次、樂典摘要與版權頁掃描（共 {img_count} 頁）。",
     "xinxuan_changge_300_1906": "陌南小學堂編輯部編《新選學校唱歌三百首》（古今圖書局，光緒三十二年／1906 年出版）原書封面、內封、序言與版權頁掃描（共 {img_count} 頁）。",
     "minguo_changgeji_1": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第一集》（上海商務印書館，1913 年初版）原書彩色封面、目次、廣告與版權頁掃描（共 {img_count} 頁）。",
+    "minguo_changgeji_2": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第二集》（上海商務印書館，民國二年一月初版、三年五月五版，國家圖書館藏本）原書彩色封面、藏書卡、目次、版權頁與封底掃描（共 {img_count} 頁）。",
+    "minguo_changgeji_3": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第三集（女學校適用）》（上海商務印書館，民國二年五月再版）原書封面、目次、版權頁與封底掃描（共 {img_count} 頁）。",
+    "minguo_changgeji_4": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第四集（遊戲・軍隊・社會適用）》（上海商務印書館，1913 年初版）原書封面、目次與封底掃描（共 {img_count} 頁）。",
     "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingliang_geji_1936": "弘一法師作歌、劉質平等作曲《清涼歌集》（開明書店，民國二十五年十月初版）原書篆書封面、弘一上人肖像、夏丏尊序、目次、書目廣告與版權頁掃描（共 {img_count} 頁）。",
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
@@ -160,6 +196,17 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
     ("minguo_changgeji_1", "minguo_changgeji_1"): (
         "《民國唱歌集 第一集》（Republican Song Book）由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於民國初年（1913 年初版）發行，供小學校、中學校與師範學校適用。"
         "全冊採橫開本單聲部簡譜印製，共收錄 30 首歌曲（含書末兩首不同曲調之〈鬪蟋蟀〉），各曲並附詳盡多段歌詞、曲源與教學解說。"
+    ),
+    ("minguo_changgeji_2", "minguo_changgeji_2"): (
+        "《民國唱歌集 第二集》（Republican Song Books）由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於中華民國二年（1913）一月初版（本冊為國家圖書館藏民國三年五月五版），供小學校、中學校與師範學校適用。"
+        "全冊共收錄 20 首簡譜歌曲，涵蓋傳統詩歌（〈四時讀書樂〉）、共和公民教育（〈自立〉、〈自由〉、〈公德〉、〈共和國民〉、〈慶祝共和〉）、地理懷古長篇組歌（〈十八省〉18 段、〈西湖十景〉10 段、〈金陵懷古〉12 段）與天文物理科學歌（〈地球〉、〈八大行星〉、〈月界旅行〉、〈日月食〉、〈磁石〉）。"
+    ),
+    ("minguo_changgeji_3", "minguo_changgeji_3"): (
+        "《民國唱歌集 第三集》（女學校適用）由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於中華民國二年（1913）五月再版，專供女子學校唱歌教學使用。"
+        "全冊共收錄 21 首簡譜歌曲，涵蓋女子求學與日常生活（〈好姊姊〉、〈勸學〉、〈新搖籃〉、〈數學遊戲〉、〈地圖手巾〉、〈采茶歌〉）、跳舞用曲與三部和聲原譜（〈四時樂遊〉、〈雛鳳〉），以及近代中國女權與歷史女傑歌詠（〈女學生訓〉、〈中國女傑〉18 段、〈女界鐘〉、〈女著作〉、〈婦人從軍〉、〈赤十字會〉）。"
+    ),
+    ("minguo_changgeji_4", "minguo_changgeji_4"): (
+        "《民國唱歌集 第四集》由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於民國初年（1913）發行，分為「遊戲適用」（9 首，附隊形圖解與演習規則）、「軍隊適用」（4 首，含三部和聲原譜〈鳩迦進軍〉即 *Marching Through Georgia*）與「社會適用」（8 首，涵蓋〈親恩〉、〈尊俠〉、〈戒賭博〉、〈戒鴉片〉、〈戒紙煙〉、〈剪辮〉、〈勸用國貨〉、〈改良私塾〉），全冊共 21 首。"
     ),
     ("changge_bisai_1933", "changge_bisai_1933"): (
         "《北平市中小學二十二年春季唱歌比賽會用歌曲》由北平市中小學唱歌比賽會編、中華樂社於中華民國二十二年（1933）五月出版、和濟印書局印刷。"
@@ -198,6 +245,9 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "jiaoyu_changgeji": "曲次",
     "xinxuan_changge_300_1906": "調例",
     "minguo_changgeji_1": "曲次",
+    "minguo_changgeji_2": "曲次",
+    "minguo_changgeji_3": "曲次",
+    "minguo_changgeji_4": "曲次",
     "changge_bisai_1933": "曲次",
     "qingliang_geji_1936": "曲次",
     "xingong_changgeji": "曲次",
@@ -212,6 +262,15 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"調例 {int(parts[0])}" if parts[0].isdigit() else parts[0]
     ),
     "minguo_changgeji_1": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "minguo_changgeji_2": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "minguo_changgeji_3": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "minguo_changgeji_4": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "changge_bisai_1933": lambda _, parts: (
