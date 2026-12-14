@@ -277,6 +277,71 @@ def parse_ust(ust_path: Path) -> tuple[float, list[UstNote]]:
     return tempo, notes
 
 
+def _realign_ust_notes_to_midi(
+    tmd_path: Path, notes: list[UstNote]
+) -> list[UstNote]:
+    """Re-anchor UST note start ticks to `tmd -m` MIDI note-on ticks.
+
+    `tmd -u` does not overlap `@|-1|` anacrusis bars on repeated stanzas the way
+    `tmd -m` / `tmd -w` do, causing multi-stanza pickup songs to drift late by
+    one pickup-rest per repeat. Rebuilding the rest gaps from `tmd -m` keeps
+    every single note across every stanza locked to the exact `tmd -w` timeline.
+    """
+    non_rest = [n for n in notes if not n.is_rest]
+    if not non_rest:
+        return notes
+
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            mid_path = Path(tmp) / "align.mid"
+            subprocess.run(
+                ["tmd", str(tmd_path), "-m", str(mid_path)],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.PIPE,
+            )
+            tpq, tracks = _read_midi_note_tracks(mid_path)
+    except Exception:
+        return notes
+
+    if not tracks or tpq <= 0:
+        return notes
+
+    # Pick the track matching the UST non-rest note count & pitches
+    m_track = tracks[0]
+    if len(m_track) != len(non_rest):
+        return notes
+    if any(m_track[i][1] != non_rest[i].midi for i in range(len(non_rest))):
+        return notes
+
+    scale = 480.0 / float(tpq)
+    midi_ticks = [int(round(t * scale)) for t, _ in m_track]
+
+    rebuilt: list[UstNote] = []
+    cur_tick = 0
+    for i, n in enumerate(non_rest):
+        target_tick = midi_ticks[i]
+        if target_tick > cur_tick:
+            rebuilt.append(
+                UstNote(length_ticks=target_tick - cur_tick, lyric="R", midi=60)
+            )
+            cur_tick = target_tick
+        dur = n.length_ticks
+        if i + 1 < len(non_rest):
+            next_tick = midi_ticks[i + 1]
+            if cur_tick + dur > next_tick and next_tick > cur_tick:
+                dur = next_tick - cur_tick
+        if dur > 0:
+            rebuilt.append(UstNote(length_ticks=dur, lyric=n.lyric, midi=n.midi))
+            cur_tick += dur
+
+    # Preserve trailing rest if present in original UST
+    if notes and notes[-1].is_rest and notes[-1].length_ticks > 0:
+        rebuilt.append(notes[-1])
+
+    return rebuilt
+
+
 def export_ust_from_tmd(tmd_path: Path, out_ust: Path) -> tuple[float, list[UstNote]]:
     subprocess.run(
         ["tmd", str(tmd_path), "-u", str(out_ust)],
@@ -284,7 +349,9 @@ def export_ust_from_tmd(tmd_path: Path, out_ust: Path) -> tuple[float, list[UstN
         stdout=subprocess.DEVNULL,
         stderr=subprocess.PIPE,
     )
-    return parse_ust(out_ust)
+    tempo, notes = parse_ust(out_ust)
+    notes = _realign_ust_notes_to_midi(tmd_path, notes)
+    return tempo, notes
 
 
 def _first_sung_tick(notes: list[UstNote]) -> int:
