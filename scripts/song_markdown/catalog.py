@@ -18,7 +18,6 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 COLLECTION_ORDER: list[tuple[str, str]] = [
     ("jiaoyu_changgeji", "教育唱歌集（1905）"),
     ("xinxuan_changge_300_1906", "新選學校唱歌三百首・調例附錄（1906）"),
-    ("sample_xuetang", "學堂樂歌範例集（1910s）"),
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
     ("qingnianjun_geji", "青年軍歌集（1945）"),
@@ -26,8 +25,7 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
 
 COLLECTION_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "《教育唱歌集》",
-    "xinxuan_changge_300_1906": "《新選學校唱歌三百首・調例附錄》",
-    "sample_xuetang": "《學堂樂歌範例集》",
+    "xinxuan_changge_300_1906": "《新選學校唱歌三百首》",
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "xingong_changgeji": "《心工唱歌集》",
     "qingnianjun_geji": "《青年軍歌集》",
@@ -35,8 +33,7 @@ COLLECTION_TITLES: dict[str, str] = {
 
 VOLUME_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "訂正四版（曾志忞編，光緒三十一年／1905）",
-    "xinxuan_changge_300_1906": "調例附錄 11 首（陌南小學堂編輯部，光緒三十二年／1906）",
-    "sample_xuetang": "範例選輯（骨架驗證用）",
+    "xinxuan_changge_300_1906": "調例附錄（陌南小學堂編輯部，光緒三十二年／1906）",
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
     "qingnianjun_geji": "青年軍人叢書第十五種（1945）",
@@ -47,7 +44,6 @@ COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
 VOLUME_NAV_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "全一冊",
     "xinxuan_changge_300_1906": "調例附錄",
-    "sample_xuetang": "範例選輯",
     "changge_bisai_1933": "全一冊",
     "xingong_changgeji": "全一冊",
     "qingnianjun_geji": "全一冊",
@@ -57,7 +53,6 @@ VOLUME_NAV_TITLES: dict[str, str] = {
 SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "jiaoyu_changgeji",
     "xinxuan_changge_300_1906",
-    "sample_xuetang",
     "changge_bisai_1933",
     "xingong_changgeji",
     "qingnianjun_geji",
@@ -134,10 +129,6 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "全書前百頁為無譜純歌詞總集，書末《唱歌三百首調例附錄》（頁 95–104，PDF P105–P114）收錄 **11 首完整簡譜調例**（原書 90° 橫印，本站掃描圖已轉正以便閱讀），"
         "涵蓋清末黃龍旗國歌、黃帝軒轅頌、火燒圓明園國恥歌、自由鐘與唐詩〈涼州詞〉等珍貴早期學堂樂歌；本站僅收錄書末附有完整樂譜之 11 首曲目。"
     ),
-    ("sample_xuetang", "sample_xuetang"): (
-        "本冊為 **Re:changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。"
-        "正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。"
-    ),
     ("changge_bisai_1933", "changge_bisai_1933"): (
         "《北平市中小學二十二年春季唱歌比賽會用歌曲》由北平市中小學唱歌比賽會編、中華樂社於中華民國二十二年（1933）五月出版、和濟印書局印刷。"
         "全書以五線譜附完整鋼琴伴奏與多聲部合唱譜印製，由萍因作詞、配歐美名曲（Kreisler、愛爾蘭民謠、Walter Kittredge、Beethoven、Pietro Mascagni），"
@@ -156,12 +147,18 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
 
 VOLUME_BLOCKQUOTES = VOLUME_NOTES
 VOLUME_EXTRA_LINKS: dict[tuple[str, str], list[tuple[str, str]]] = {}
-VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
+VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {
+    ("xinxuan_changge_300_1906", "xinxuan_changge_300_1906"): (
+        "\n## 收錄說明與歷史背景\n\n"
+        "- **為何僅收錄 11 首（而非全書 300 首）**：清末學堂樂歌初期仍延續傳統詩詞「詞調分離」與私塾吟誦（讀書音）習慣，且簡譜／五線譜鉛字排印成本高昂（本書亦須遠赴日本東京秀光社印製）。因此原書前 94 頁（PDF P011–P104）實為**無譜純歌詞總集**，並未替三百首歌詞逐一標註曲牌索引；僅於書末附錄《唱歌三百首調例附錄》（頁 95–104，PDF P105–P114），收錄 11 首自帶詞譜的完整簡譜作為曲調示範。基於 **Re:changge**「忠實依原譜重建、不憑空杜撰曲調」之原則，本站僅數位化書末附有完整樂譜的 11 首調例。\n"
+        "- **與《教育唱歌集（1905）》之關係**：調例 1〈老鴉〉、調例 3〈實業〉、調例 4〈汝小生〉均源自曾志忞前一年刊行之《教育唱歌集》（1905），本冊依 1906 年附錄單段原貌忠實留存；其餘 8 首則收錄清末黃龍旗時期〈國旗赫赫〉、〈泱泱哉我中華〉、〈赫赫我祖〉、〈諸君聽我歌（自由鐘）〉、〈子孫當念祖宗功〉、〈建章三月圓明火（圓明園）〉與唐詩〈葡萄美酒夜光杯（涼州詞）〉等珍貴早期學堂樂歌簡譜。\n"
+        "- **版面轉正與校勘原則**：原書《調例附錄》因簡譜橫寫而採順時針 90° 側印於直排版心內，本站已將 200 DPI 掃描圖檔逆時針轉正 90° 以便閱讀；針對 1906 年鉛字活版偶見之漏印小節線、減時底線與八度點，均已於各曲 `.tmd` 檔頭校勘記逐條註明。\n"
+    ),
+}
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "jiaoyu_changgeji": "曲次",
     "xinxuan_changge_300_1906": "調例",
-    "sample_xuetang": "曲次",
     "changge_bisai_1933": "曲次",
     "xingong_changgeji": "曲次",
     "qingnianjun_geji": "曲次",
@@ -173,9 +170,6 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "xinxuan_changge_300_1906": lambda _, parts: (
         f"調例 {int(parts[0])}" if parts[0].isdigit() else parts[0]
-    ),
-    "sample_xuetang": lambda _, parts: (
-        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "changge_bisai_1933": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]

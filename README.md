@@ -11,10 +11,13 @@ rechangge/
 │   ├── sources.md                       # 史料來源總表
 │   ├── stylesheets/extra.css            # 網站自訂樣式
 │   ├── javascripts/                     # ABCjs 五線譜渲染與音訊事件追蹤
-│   ├── sample_xuetang/                  # 範例歌集（骨架驗證用）
-│   └── xingong_changgeji/               # 《心工唱歌集》（1937）
+│   ├── jiaoyu_changgeji/                # 《教育唱歌集》（曾志忞，1905）
+│   ├── xinxuan_changge_300_1906/        # 《新選學校唱歌三百首・調例附錄》（1906）
+│   ├── changge_bisai_1933/              # 《唱歌比賽會用歌曲》（北平，1933）
+│   ├── xingong_changgeji/               # 《心工唱歌集》（沈心工，1937）
+│   └── qingnianjun_geji/                # 《青年軍歌集》（1945）
 │       ├── 0_book_info/                 # 原書封面、序言、目錄與版權頁掃描
-│       └── 01_meizai_zhonghua/          # 單曲資料夾（.tmd / _piano.tmd / .abc / .mp3 / 掃描頁）
+│       └── 01_.../                      # 單曲資料夾（.tmd / _piano.tmd / .abc / .mp3 / 掃描頁）
 ├── scripts/
 │   ├── generate_song_markdown.py        # 核心建置腳本：TMD -> ABC/MP3/Markdown/mkdocs.yml
 │   ├── song_markdown/                   # 歌集註冊（catalog.py）、導覽（site_nav.py）與頁面生成模組
