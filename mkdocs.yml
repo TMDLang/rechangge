@@ -86,6 +86,18 @@ nav:
       - 總覽: sample_xuetang/index.md
       - 書訊與掃描頁: sample_xuetang/0_book_info/index.md
       - "01 送別": sample_xuetang/01_songbie/index.md
+  - 唱歌比賽會用歌曲（1933）:
+      - 總覽: changge_bisai_1933/index.md
+      - 書訊與掃描頁: changge_bisai_1933/0_book_info/index.md
+      - "01 母與子": changge_bisai_1933/01_mu_yu_zi/index.md
+      - "02 奮起圖強": changge_bisai_1933/02_fenqi_tuqiang/index.md
+      - "03 赴敵（中學乙組男聲團唱）": changge_bisai_1933/03_fudi_nansheng/index.md
+      - "04 赴敵（中學乙組女聲團唱）": changge_bisai_1933/04_fudi_nvsheng/index.md
+      - "05 赴敵（中學乙組混聲團唱）": changge_bisai_1933/05_fudi_hunsheng/index.md
+      - "06 向前奮戰（中學甲組男聲團唱）": changge_bisai_1933/06_xiangqian_fenzhan_nansheng/index.md
+      - "07 向前奮戰（中學甲組女聲團唱）": changge_bisai_1933/07_xiangqian_fenzhan_nvsheng/index.md
+      - "08 向前奮戰（中學甲組混聲團唱）": changge_bisai_1933/08_xiangqian_fenzhan_hunsheng/index.md
+      - "09 為國爭光（中學獨唱）": changge_bisai_1933/09_weiguo_zhengguang/index.md
   - 心工唱歌集（1937）:
       - 總覽: xingong_changgeji/index.md
       - 書訊與掃描頁: xingong_changgeji/0_book_info/index.md

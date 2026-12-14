@@ -361,16 +361,35 @@ def _read_midi_note_tracks(mid_path: Path) -> tuple[int, list[list[tuple[int, in
     return tpq, tracks
 
 
+def _extract_tmd_flow(tmd_path: Path) -> list[str]:
+    """Return the playback section sequence from a TMD file's `-> ... -> #` line."""
+    for raw in tmd_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        s = raw.strip()
+        if s.startswith("->"):
+            parts = [p.strip() for p in s.split("->") if p.strip() and p.strip() != "#"]
+            return parts
+    return []
+
+
 def detect_vocal_offset_seconds(
     main_tmd: Path, main_notes: list[UstNote], main_tempo: float, piano_tmd: Path
 ) -> float:
     """Align vocal_wav (synthesized from main_tmd UST) to the exact piano.mp3 timeline.
 
     Uses `tmd -m` (same timeline engine as `tmd -w`) to locate the exact tick where the
-    sung melody begins in piano_tmd's PianoRH track, avoiding anacrusis/pickup drift
-    caused by rest-bar collapsing differences between `tmd -u` and `tmd -w`.
+    sung melody begins in piano_tmd, avoiding anacrusis/pickup drift caused by rest-bar
+    collapsing differences between `tmd -u` and `tmd -w`.
     """
     main_first_ust_tick = _first_sung_tick(main_notes)
+    main_flow = _extract_tmd_flow(main_tmd)
+    piano_flow = _extract_tmd_flow(piano_tmd)
+    same_flow = bool(main_flow and main_flow == piano_flow)
+    has_extra_intro = (
+        bool(main_flow and piano_flow)
+        and len(piano_flow) > len(main_flow)
+        and piano_flow[-len(main_flow) :] == main_flow
+    )
+
     try:
         with tempfile.TemporaryDirectory() as tmp:
             m_mid = Path(tmp) / "main.mid"
@@ -391,6 +410,14 @@ def detect_vocal_offset_seconds(
             _, p_tracks = _read_midi_note_tracks(p_mid)
 
         if m_tracks and p_tracks:
+            sec_per_tick = 60.0 / (main_tempo * float(tpq))
+            # When main_tmd and piano_tmd share the exact same playback flow (no extra Intro
+            # section in piano_tmd), main.mid and piano.mid are already locked to the exact
+            # same timeline; only reconcile any tmd -u vs tmd -m pickup-tick difference.
+            if same_flow:
+                main_first_midi_tick = m_tracks[0][0][0]
+                return (main_first_midi_tick - main_first_ust_tick) * sec_per_tick
+
             # Build pitch sequence of the first sung phrase from main_notes (skipping rests/'a').
             # Using up to 40 notes prevents false matches against a shorter 4-bar Intro that quotes the opening.
             sung_pitches = [n.midi for n in main_notes if not n.is_rest][:40]
@@ -415,18 +442,14 @@ def detect_vocal_offset_seconds(
                     if rh_pitches[idx : idx + sig_len] == sig
                 ]
                 if matches:
-                    # If Intro quotes the exact opening (match at idx 0 AND later match), skip idx 0
+                    # Only skip idx 0 if piano_tmd genuinely has an extra leading Intro section
+                    # that quotes the opening melody.
                     chosen_idx = (
                         matches[1]
-                        if (
-                            len(matches) > 1
-                            and matches[0] == 0
-                            and len(rh_pitches) > len(sung_pitches)
-                        )
+                        if (has_extra_intro and len(matches) > 1 and matches[0] == 0)
                         else matches[0]
                     )
                     piano_first_tick = rh[chosen_idx][0]
-                    sec_per_tick = 60.0 / (main_tempo * float(tpq))
                     return (piano_first_tick - main_first_ust_tick) * sec_per_tick
     except Exception:
         pass

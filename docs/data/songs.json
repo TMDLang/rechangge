@@ -1,5 +1,5 @@
 {
-  "total": 123,
+  "total": 132,
   "songs": [
     {
       "id": "sample_xuetang/01_songbie",
@@ -11,6 +11,105 @@
       "meter": "4/4",
       "tempo": "84",
       "url": "sample_xuetang/01_songbie/"
+    },
+    {
+      "id": "changge_bisai_1933/01_mu_yu_zi",
+      "title": "母與子",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "E,",
+      "meter": "6/8",
+      "tempo": "68",
+      "url": "changge_bisai_1933/01_mu_yu_zi/"
+    },
+    {
+      "id": "changge_bisai_1933/02_fenqi_tuqiang",
+      "title": "奮起圖強",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "D",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "changge_bisai_1933/02_fenqi_tuqiang/"
+    },
+    {
+      "id": "changge_bisai_1933/03_fudi_nansheng",
+      "title": "赴敵（中學乙組男聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "B,",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "changge_bisai_1933/03_fudi_nansheng/"
+    },
+    {
+      "id": "changge_bisai_1933/04_fudi_nvsheng",
+      "title": "赴敵（中學乙組女聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "B,",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "changge_bisai_1933/04_fudi_nvsheng/"
+    },
+    {
+      "id": "changge_bisai_1933/05_fudi_hunsheng",
+      "title": "赴敵（中學乙組混聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "B,",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "changge_bisai_1933/05_fudi_hunsheng/"
+    },
+    {
+      "id": "changge_bisai_1933/06_xiangqian_fenzhan_nansheng",
+      "title": "向前奮戰（中學甲組男聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "changge_bisai_1933/06_xiangqian_fenzhan_nansheng/"
+    },
+    {
+      "id": "changge_bisai_1933/07_xiangqian_fenzhan_nvsheng",
+      "title": "向前奮戰（中學甲組女聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "changge_bisai_1933/07_xiangqian_fenzhan_nvsheng/"
+    },
+    {
+      "id": "changge_bisai_1933/08_xiangqian_fenzhan_hunsheng",
+      "title": "向前奮戰（中學甲組混聲團唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "84",
+      "url": "changge_bisai_1933/08_xiangqian_fenzhan_hunsheng/"
+    },
+    {
+      "id": "changge_bisai_1933/09_weiguo_zhengguang",
+      "title": "為國爭光（中學獨唱）",
+      "collection": "changge_bisai_1933",
+      "collection_title": "《唱歌比賽會用歌曲》",
+      "volume": "changge_bisai_1933",
+      "key": "E,",
+      "meter": "3/4",
+      "tempo": "56",
+      "url": "changge_bisai_1933/09_weiguo_zhengguang/"
     },
     {
       "id": "xingong_changgeji/01_meizai_zhonghua",

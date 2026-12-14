@@ -17,18 +17,21 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 
 COLLECTION_ORDER: list[tuple[str, str]] = [
     ("sample_xuetang", "學堂樂歌範例集（1910s）"),
+    ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
     ("qingnianjun_geji", "青年軍歌集（1945）"),
 ]
 
 COLLECTION_TITLES: dict[str, str] = {
     "sample_xuetang": "《學堂樂歌範例集》",
+    "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "xingong_changgeji": "《心工唱歌集》",
     "qingnianjun_geji": "《青年軍歌集》",
 }
 
 VOLUME_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯（骨架驗證用）",
+    "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
     "qingnianjun_geji": "青年軍人叢書第十五種（1945）",
 }
@@ -37,6 +40,7 @@ COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
 
 VOLUME_NAV_TITLES: dict[str, str] = {
     "sample_xuetang": "範例選輯",
+    "changge_bisai_1933": "全一冊",
     "xingong_changgeji": "全一冊",
     "qingnianjun_geji": "全一冊",
 }
@@ -44,11 +48,19 @@ VOLUME_NAV_TITLES: dict[str, str] = {
 # Single-level (flat) collections whose song folders sit directly under docs/<slug>/
 SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "sample_xuetang",
+    "changge_bisai_1933",
     "xingong_changgeji",
     "qingnianjun_geji",
 }
 
 BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
+    "changge_bisai_1933": {
+        "P001.jpg": "封面：《北平市中小學二十二年春季唱歌比賽會用歌曲》，中華樂社出版。",
+        "P002.jpg": "目錄：全書 5 題共 9 個聲部編制版本（頁 1–15）。",
+        "P018.jpg": "廣告頁：中華樂社（王府井大街三五號）中華鋼琴、樂器、唱片、唱機、樂譜與零件。",
+        "P019.jpg": "出版書目與版權頁：中華樂社出版音樂書譜目錄；中華民國二十二年五月出版，北平市中小學唱歌比賽會編，中華樂社發行，和濟印書局印刷。",
+        "P020.jpg": "封底（中華樂社社徽）。",
+    },
     "xingong_changgeji": {
         "P001.jpg": "封面：《心工唱歌集》。",
         "P002.jpg": "吳稚暉先生序（一）。",
@@ -72,6 +84,7 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
 
 BOOK_INFO_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
+    "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingnianjun_geji": "軍事委員會全國知識青年志願從軍編練總監部印行《青年軍歌集》（青年軍人叢書第十五種，民國三十四年六月）封面、編輯大意與目次掃描（共 {img_count} 頁）。",
 }
@@ -87,6 +100,11 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
     ("sample_xuetang", "sample_xuetang"): (
         "本冊為 **Re:changge** 專案骨架內建之範例歌集，用以驗證 TMD 樂譜轉錄、ABC 五線譜渲染、MP3 音檔生成與 MkDocs 建置流程。"
         "正式開始收錄近代中國／民國時期學堂樂歌與學校唱歌教科書後，可依此格式於 `scripts/song_markdown/catalog.py` 註冊新歌集並移除本範例。"
+    ),
+    ("changge_bisai_1933", "changge_bisai_1933"): (
+        "《北平市中小學二十二年春季唱歌比賽會用歌曲》由北平市中小學唱歌比賽會編、中華樂社於中華民國二十二年（1933）五月出版、和濟印書局印刷。"
+        "全書以五線譜附完整鋼琴伴奏與多聲部合唱譜印製，由萍因作詞、配歐美名曲（Kreisler、愛爾蘭民謠、Walter Kittredge、Beethoven、Pietro Mascagni），"
+        "依小學獨唱／團唱與中學甲乙組男聲、女聲、混聲團唱及獨唱編列，共收錄 9 個曲目版本。"
     ),
     ("xingong_changgeji", "xingong_changgeji"): (
         "《心工唱歌集》（原名《學校唱歌集》）為沈心工自光緒二十九年（1903）起於南洋公學附屬小學編創之學堂樂歌增訂合集，"
@@ -105,12 +123,16 @@ VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "sample_xuetang": "曲次",
+    "changge_bisai_1933": "曲次",
     "xingong_changgeji": "曲次",
     "qingnianjun_geji": "曲次",
 }
 
 FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     "sample_xuetang": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "changge_bisai_1933": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "xingong_changgeji": lambda _, parts: (
