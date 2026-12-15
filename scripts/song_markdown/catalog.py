@@ -83,6 +83,15 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "qingnianjun_geji",
 }
 
+# Optional nav grouping: map a flat collection slug to a shared parent folder
+# title in mkdocs.yml nav: (without changing on-disk paths or URLs).
+NAV_COLLECTION_GROUPS: dict[str, str] = {
+    "minguo_changgeji_1": "民國唱歌集（1913）",
+    "minguo_changgeji_2": "民國唱歌集（1913）",
+    "minguo_changgeji_3": "民國唱歌集（1913）",
+    "minguo_changgeji_4": "民國唱歌集（1913）",
+}
+
 BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
     "jiaoyu_changgeji": {
         "P001.jpg": "封面：《訂正四版 教育唱歌集 全》。",

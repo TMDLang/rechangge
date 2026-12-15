@@ -42,11 +42,12 @@ tmd_source:
 
 
 - 出處：沈慶鴻編纂、胡君復校訂《民國唱歌集 第二集》（上海商務印書館，1913），頁五十九–六十（掃描檔 01.jpg–02.jpg）。
-- 原刊標記：「座右銘」「C調 4/4」，未署詞曲作者，三章歌詞，弱起一拍。
+- 原刊標記：「座右銘」「C調 4/4」，未署詞曲作者，三章歌詞，弱起一拍（`@|-1|`）。
 - 轉錄說明：
 1. 全曲 8 完整小節另加弱起 1 拍（首拍 `5`）；第一行末小節為附點二分音符 3 拍（`1^ - .`），與第二行弱起 1 拍（`5`）合為完整 4 拍小節；末小節原刊為附點二分音符 3 拍（`1 - . ||`），依 TMD 滿小節規定於尾拍補 1 拍休止符 `0`。
 2. 全曲音域自 `1` (C4) 至 `3^` (E5)，高八度點與附點節奏悉依原刊轉錄。
 3. 全曲忠實保留原刊正字（如「跬」「塗」「輟」「礪」「砭」「侈」「彀」「愼」）。
+- 同曲考據：曲調採自歐洲曲；與日本唱歌〈誠の道〉（收錄於《新定兒童唱歌》高等科男子用）完全同曲。
 
 ### 編曲說明（鋼琴／風琴伴奏版）：
 
@@ -78,8 +79,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](zuoyouming.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzcxLL82PT85IzEtPT83KjDdSgisry88pzU3Fq6Q4v7QomRgl8QWJ6alWBoa6BkhSBUX5Zal5iXlAEwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQXphYVg3wBtaOkKDGvOLkoswDkNYSqkoxUoDdSSzIyk4uVuLS0FJ7uWv60f_PLrhkKWlpcirYKlmZc9rYKzlw2JvomdiBtzzZ1PGvd9nLL7ufbVzzf1fS4ofFF88KnE2Y_3bfy2YKFL1YARbqebZj4dE730ykbn63teTm7TeH5mjVPdoFYjxu63-_peLKj69nW7U-ntj3tnvm0d8Oz2TteLlnxfk-PoaWh8fs9nUDWywWNT3ZNedrb-GTn3EcNk5-2rgWylbi49LUUbKkFuBQUFB43THg2e9Pz2eterFr1bEbf44aJYNHm3U_bd72YOfX9nlkD512gzmd9zc_6-5-tmqJgYKiXVZAOlDMwAjGA2h43NMHc2jf_aUfXsxUzX6yYAXTx44YeeCQ-bugFcp1frNqvAIw_IA9o2bM5q57v3fRi5Tygz5_snfOioRUo-GRH5_PVC4DuB4oDuU_3bHyxdfuTHQ3PuoEGwCx6sbfzZU8LJKiAFoFEFRQM9RSetq4AmqVgofB0Xc-zqVuebuh_vr7haf-yp10LIAYpGCoADQJ66OWyaUCGQoJpAtjjs0EhtaPhxUKgo1ZDtD1v2vVyZsvL3fOAIfi0o-3l_M3P1yxTMIbqTzCMU9BV0IPo7nnR0Q4JaqABaBZBbHg6oQNoHsRVCiYgKYglQJvhFkJCj5C1IFsVamqgFj_ZN1chxNdF4dnu_RBDXizrf7pu1rNpe55u2AfU8mLxHIhLnuyZ-GztIpBRCQYJ0IBUUDCCBRnQmqfz579oX6WQYJigoOFsoqnwon2zQoJxHJDnaqoJShqrZzxtXf101zKg24D-hTgS5Oyl_c-aOoEOgbgfEjVwG4xhNjzdv-Dp-mVP9s99PnUmNJ2sXfx07XSgp54uA6bdnhfb10ASydOF0yGMF3vmQxjPl6yCMhashTCe7OuAKt7bAGE8a9kDTlXg5AjLUeBUBLJ_Wjs0R4FzATDYO0Gcp91Lnq7d8XTp3qdT-5-2Ln26b_vT-bsUgA55tnbpkx29T7dvetG-5Wlv88v2HpDyJ7t2PZ8yH6jwyY5pz3u2AeP6xfb1Ck97u4AufgF27rP13U92Nr-cOw_sApBdu3qgdgHD9sn-hU-XrHrZ2Pd036SXU7e_XDlV4emSWc-nTXzesvBZx4Qnu5Y92TsVGGMg5c8XrwD6-vn8pS_WzgA6EOjxZy2zFF70rX6ytw3o-af9i4E55mXjgqdzpsHt2gFMEWC7nq_uBiaCp_unP50wERi4Tze0AINJ4cUKUPp-Dsz0jVNBHt7fDDQFHAwdK5-t2fRy-pyXC9YCCxSgpU8nLFMABujTPdOfti14sXjzkz17nm2a8LxnC0g55QUeFCho6XNxBUPqOEergMzEvHyHGoOaanDKsbHQsgMzahQMgGkehk2BuAYs7mOIKgOMTIScEaocKGHD5YxR5YCBBZaDWgbO17ogygjEAhM1CsYgCkyA5cFEjYIZkARhcyiG64ZAVLcCUxpYFBibCsDgB7Fal4I1AdMdiAdMekCXbl8DJIHpDywDTIQgme2bwH7YAmL3NoNlgEkSySZgykTxOzClQexaskoBmN5ArH2TIPqmguwCJT2Q7CyQ_6dNBMsAEyHI5o4JYPOWgci9IFU1CqBCBGEXMGWihCUwpUHs2j9dAZjeQKxlTRB_bWgB8YBJD-j6FWByIcjVQLtmg8ICmA5B8pCw2A_xFzBJItkFTJlgu6BxYwwWNAYWoLpgXAMOYhAGxQJItgYuZwSVAcYJkoGgCEdECTA3Q6wBRgQwT4M817MN4mWwQ0HZGxTkXSBy4XSITANYZg9IJzC7g4JpJzRK5s7DbhMwQoB5GRJ485cqAHM0yDxgMgAHxYK1IJOAmRtoat9qkHl728AywGwOUgcOEGBmBwfYAkggzQG5FYtNwOgA5mSwKDA7KwDzM8iECbMhNgHtBvFAUQvM3CD2HoifgJkcZPvizSCb9oBkgLkdoqcHlOhQbarl4tK1U4Dl22gfw1gFFL4RGt8YzFfmAgA)]
-- [鋼琴伴奏 TMD 檔案](zuoyouming_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzcxLL82PT85IzEtPT83KjDdSgisry88pzU3Fq6Q4v7QomRgl8QWJ6alWBoa6BkhSBUX5Zal5iXlAEwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQXphYVg3xRkJmYlx-fWFQEtD81NzWvBKGkJAMoYJVakpGZXKzEpaWl8HTX8qf9m192zXi_p-Nl957nE7Y82bPl6dL-550d7_d0KmhpcSnaKliacdnbKjhz2Zjom9iBzHq2qeNZ67aXW3Y_377i-a6mxw2NL5oXPp0w--m-lc8WLHyxAijS9WzDxKdzup9O2fhsbc_L2W0Kz9esebILxHrc0A207MmOrmdbtz-d2va0e-bT3g3PZu94uWTF-z09hpaGxkCbgayXCxqf7JrytLfxyc65jxomP21dC2QrcXHpaynYUgtwKSgoPG6Y8Gz2puez171YterZjL7HDRPBos0gzwElIKLw4Hm_p__lohVo4fR-zyyQHgUFQz2Fp529QHEFDc-8kqJ8TaDM0_5pT3Z0P-3terZu64u-rpftvc9WND3tX_pk75ynG_qAah83NEF0G-kpPNmxG6hMQSMYkiIdIQZsftbZ_XT_gqfrlz2d2PG8f9_TvvlPO7qeTe9-uq_7RUf7kx2dz1cvAIbzi5XzgAH3dPsyoPonu5c-XdAK1PJsR-uzmRue7OxWcFZ4umT5i1X7FTyB4ekZBiRAuCxT4emknheNm142bHqxsAfiL5AxG6eCrFq74-mCphcrJj_t7oTYADTpaefsp41Ln21Y_GLjQqjrKY8LKFDQ0ufiAgeeVQAoIQd5ONQY1FSDQ8jGQssOzKhRqM4tqFUwUNCFY1MgrlEwBpK6QNIESIJwDVgchM3A4iARmJwRXJchWBcEgsyq4apFcYMPDjegOyEeYlq8NpgFgibx8dqGMA5YyhjGMwNKgTkwQaDLkFWbAjnm8Wh6ESajuBWWXAgEWRqWIANL-hjWoMg87V6CkDNClXvRvgohZ4wq93x1N1gOaqNhHNiZQMoIxAITwDgCUWACLA8masDxA8LmUAzXDQ0NFLcCUyVY9OnSvQpPp_aDWK1LwZqe7tsO4s3fBXLp9jVA8tlaiMyTHb0gme2bwH7YAmL3NoNlXrb3INn0ZBdIL8LvT_YvhNi1ZJXCy8Y-EGvfJIi-qSC7Xq6cCpadBfL_tIlgmectID3POiaAzVsGIveCVNUovFg8B8mu54tXoITl03UgU4Cm7Z-u8HQCyKyny5og_trQAuLtbQC5fgWYXAhyNdCu2aCweNkIdgUkLPZD_PW0fzGSXU87VoLtgsYNtXIKLEqeT5kPsQYYEU92TAN5rmcbxMtgh77Yvh4k29sFIhdOh8g0gGX2gHQ-Ww9KOk92QqNk7jzsNgEj5DkwIsCBN3-pwou1M0DmAZMBOCgWrAWZ1AIKxBd9q0Hm7W0DyzzZ1wFSBw4QYMELDrAFkECaA3IrFpuA0fFsDSixANVOn6PwEmw2sJKD2AS0G8QDRe2zlj0g9h6In562gcx9sXgzyKY9IJlnm0DJAKinB5ToCORdXEUNRnEHLjFg-QypXMBSbMDlkIsfLKWNEd7CBqeNdCrjdO0UwEWyApABC7NoH8NYVL4RGt8YzFfmAgA)]
+- [主旋律 TMD 檔案](zuoyouming.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzcxLL82PT85IzEtPT83KjDdSgisry88pzU3Fq6Q4v7QomRgl8QWJ6alWBoa6BkhSBUX5Zal5iXlAEwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQXphYVg3wBtaOkKDGvOLkoswDkNYSq_KLM9Mw8q_LU4pLUorz43NSc_JRKhHRJRirQl6klGZnJxUpcWloKT3ctf9q_-WXXDAUtLS5FWwVLMy57WwVnLhsTfRM7kLZnmzqetW57uWX38-0rnu9qetzQ-KJ54dMJs5_uW_lswcIXK4AiXc82THw6p_vplI3P1va8nN2m8HzNmie7QKzHDd3v93Q82dH1bOv2p1PbnnbPfNq74dnsHS-XrHi_p8fQ0tD4_Z5OIOvlgsYnu6Y87W18snPuo4bJT1vXAtlKXFz6Wgq21AJcCgoKjxsmPJu96fnsdS9WrXo2o-9xw0SwaPPup-27Xsyc-n7PrIHzLlDns77mZ_39z1ZNUTAw1MsqSAfKGRiBGEBtjxuaYG7tm_-0o-vZipkvVswAuvhxQw88Eh839AK5zi9W7VcAxh-QB7Ts2ZxVz_duerFyHtDnT_bOedHQChR8sqPz-eoFQPcDxYHcp3s2vti6_cmOhmfdQC0dCQ41uoY1CSi2vtjb-bKnBRJuQFtBogoKhnoKT1tXAA1WsFB4uq7n2dQtTzf0P1_f8LR_2dOuBRBTFQwVIKa-XDYNyFBIMAUZ_H7PbFCw7Wh4sRDowtUQbc-bdr2c2fJy9zxgcD7taHs5f_PzNcsUjKH6EwzjFHQV9CC6e150tEPCHWgAmkUQG55O6ACaB3GVgglICmIJ0Ga4hZCgJGQtyFaFGnB4gIJu31yFEF8XhWe790MMebGs_-m6Wc-m7Xm6YR9Qy4vFcyAuebJn4rO1i0BGJRgkQANSQcEIFmRAa57On_-ifZVCgmGCgoaziabCi_bNCgnGcUCeq6kmKJ2snvG0dfXTXcuAbgP6F-JIkLOX9j9r6gQ6BOJ-SNTAbTCG2fB0_4Kn65c92T_3-dSZ0ESzdvHTtdOBnnq6DJiQe15sXwNJMU8XTocwXuyZD2E8X7IKyliwFsJ4sq8DqnhvA4TxrGUPOIkhp80JPUCLXzQ0P5s8C5SbgOxV-5_1LQR689naCc-2bAKKACMA6Jln05c-m7MGkokeN3S8WLXgceO6l42THzcAA7nj2ZRtQC8BwxSU3aZtAIbv09ZJz1cvhanvBgbN87Wdz5dPfD5l-9O1E55PAeawTmBkA30OcQPITbAsD07moDCZ1g7N8uBsCkwKnSDO0-4lT9fueLp079Op_U9blz7dt_3p_F0KwMB5tnbpkx29T7dvetG-5Wlv88v2HpDyJ7t2PZ8yH6jwyY5pz3u2AdPfi-3rFZ72dgFD8QU4CJ-t736ys_nl3HlgF4Ds2tUDtQsYEE_2L3y6ZNXLxr6n-ya9nLr95cqpCk-XzHo-beLzloXPOiY82bXsyd6pwFQEUv588QpgTDyfv_TF2hlABwIj41nLLIUXfauf7G0DRsjT_sXALP2yccHTOdPgdu0ABiDYrueru0EBt3_60wkTgRH-dEMLMOoUXqwA5bnnwFKpcSrIw_ubgaaAg6Fj5bM1m15On_NywVpgiQe09OmEZQrASH66Z_rTtgUvFm9-smfPs00TnvdsASmnvESGAgUtfS6uYEgd7WgVkJmYlw8uf6rBydnGQssOzKhRMABmRBg2BeIasLiPIaoMMDYRckaocqDcBpczRpUDhhZYDmoZuLDRBVFGIBaYqFEwBlFgAiwPJmoUzIAkCJtDMVw3BKK6FZjUwKLA6FQAhj-I1boUrAmY8EA8YNoDunT7GiAJTIBgGWAqBMls3wT2wxYQu7cZLANMk0g2AZMmit-BSQ1i15JVCsAEB2LtmwTRNxVkFyjtgWRngfw_bSJYBpgKQTZ3TACbtwxE7gWpqlEAlWwIu4BJEyUsgUkNYtf-6QrABAdiLWuC-GtDC4gHTHtA168AkwtBrgbaNRsUFsCECJKHhMV-iL-AaRLJLmDSBNsFjRtjsKAxsFTXBeMacBCDMCgWQLI1cDkjqAwwTpAMBEU4IkqA2RliDTAigJka5LmebRAvgx0Kyt-gIO8CkQunQ2QawDJ7QDqB-R0UTDuhUTJ3HnabgBECzMyQwJu_VAGYpUHmAZMBOCgWrAWZBMzdQFP7VoPM29sGlgHmc5A6cIAAczs4wBZAAmkOyK1YbAJGBzArg0WB-VkBmKFBJkyYDbEJaDeIB4paYO4GsfdA_ATM5SDbF28G2bQHJAPM7hA9PaBEh2pTLReXrp0CLONG-xjGKqDwjdD4xmC-MhcA)]
+- [鋼琴伴奏 TMD 檔案](zuoyouming_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7PKzcxLL82PT85IzEtPT83KjDdSgisry88pzU3Fq6Q4v7QomRgl8QWJ6alWBoa6BkhSBUX5Zal5iXlAEwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQXphYVg3xRkJmYlx-fWFQEtD81NzWvBKEkvygzPTPPqjy1uCS1KC8-NzUnP6USIV2SAVRvlVqSkZlcrMSlpaXwdNfyp_2bX3bNeL-n42X3nucTtjzZs-Xp0v7nnR3v93QqaGlxKdoqWJpx2dsqOHPZmOib2IHMerap41nrtpdbdj_fvuL5rqbHDY0vmhc-nTD76b6VzxYsfLECKNL1bMPEp3O6n07Z-Gxtz8vZbQrP16x5sgvEetzQDbTsyY6uZ1u3P53a9rR75tPeDc9m73i5ZMX7PT2GlobGQJuBrJcLGp_smvK0t_HJzrmPGiY_bV0LZCtxcelrKdhSC3ApKCg8bpjwbPam57PXvVi16tmMvscNE8GizSDPASUgovDgeb-n_-WiFWjh9H7PLJAeBQVDPYWnnb1AcQUNz7ySonxNoMzT_mlPdnQ_7e16tm7ri76ul-29z1Y0Pe1f-mTvnKcb-oBqHzc0QXQb6Sk82bEbqExBIxiSYB0hBmx-1tn9dP-Cp-uXPZ3Y8bx_39O--U87up5N7366r_tFR_uTHZ3PVy8AhvOLlfOAAfd0-zKg-ie7lz5d0ArU8mxH67OZG57s7FZwVni6ZPmLVfsVPIHh6RkGJEC4LFPh6aSeF42bXjZserGwB-IvkDEbp4KsWrvj6YKmFysmP-3uhNgANOlp5-ynjUufbVj8YuNCqOspjwsoUNDS5-ICB55VACidB3k41Oga1lSDg8jGQssOzKhRqM4tqFUwUNCFY1MgrlEwBpK6QNIESIJwDVgchM3A4iARmJwRXJchWBcEgsyq4apFcYQPLkeguyEeYly8NpgFgibx8dqGMA5YyhjGMwNKgTkwQaDTkFWbAjnm8Wh6ESajOBaWYAgFWhqWQANL-hjWoMg87V6CkDNClXvRvgohZ4wq93x1N1gOaqNhHNidQMoIxAITwFgCUWACLA8masAxBMLmUAzXDQ0OFLcCEyZY9OnSvQpPp_aDWK1LwZqe7tsO4s3fBXLp9jVA8tlaiMyTHb0gme2bwH7YAmL3NoNlXrb3INn0ZBdIL8LvT_YvhNi1ZJXCy8Y-EGvfJIi-qSC7Xq6cCpadBfL_tIlgmectID3POiaAzVsGIveCVNUovFg8B8mu54tXoITl03UgU4Cm7Z-u8HQCyKyny5og_trQAuLtbQC5fgWYXAhyNdCu2aCweNkIdgUkLPZD_PW0fzGSXU87VoLtgsYNtfIKLEqeT5kPsQYYEU92TAN5rmcbxMtgh77Yvh4k29sFIhdOh8g0gGX2gHQ-Ww9KOk92QqNk7jzsNgEj5DkwIsCBN3-pwou1M0DmAZMBOCgWrAWZ1AIKxBd9q0Hm7W0DyzzZ1wFSBw4QYNkLDrAFkECaA3IrFpuA0fFsDSixANVOn6PwEmw2sJ6D2AS0G8QDRe2zlj0g9h6In562gcx9sXgzyKY9IJlnm0DJAKinB5ToCGRenIUNRokHLjNgGQ2pZMBScMDlkAsgLOWNEd7iBqeNdCrldO0UwKWyApABC7RoH8NYVL4RGt8YzFfmAgA)]
 
 ## 分析
 
@@ -87,14 +88,14 @@ tmd_source:
 ================================================================================
 📊 TMD Song Profile: [ 座右銘 ]
 ================================================================================
-⏱  Duration:       1:07 (67.5s), 27 measures total
+⏱  Duration:       1:00 (60.0s), 24 measures total
 🎼 Key & Tempo:    首調基準 C, != 96.0 BPM, <4/4>
    - 分析範圍：      由實際發聲的音符與和弦推測調性；播放脈絡另行呈現
 🎤 人聲音域:    C4 (MIDI 60) – E5 (MIDI 76) [跨度: 16 個半音 / 1.3 個八度, 難度: moderate]
    - 最低音:  C4 in [SectionA[L1] #1 @ m.9, 0:20]
    - 最高音: E5 in [SectionA[L1] #1 @ m.3, 0:05]
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
-🏛  結構:      SectionA[L1] (22.5s) -> SectionA[L2] (22.5s) -> SectionA[L3] (22.5s)
+🏛  結構:      SectionA[L1] (20.0s) -> SectionA[L2] (20.0s) -> SectionA[L3] (20.0s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
 🗝  調性診斷：       C 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
@@ -104,7 +105,7 @@ tmd_source:
    - 候選調性 (K-S): C 大調 (0.98), A 小調 (0.69), F 大調 (0.60)
    - 五度圈歷程:   +0 -> +0 -> +0
    - 各段落調性細節:
-     • [SectionA[L1] #1]: C 大調 (r: 0.98, 自然音純度: 100.0%)
+     • [SectionA[L1] #1]: C 大調 (r: 0.97, 自然音純度: 100.0%)
      • [SectionA[L2] #1]: C 大調 (r: 0.98, 自然音純度: 100.0%)
      • [SectionA[L3] #1]: C 大調 (r: 0.98, 自然音純度: 100.0%)
 

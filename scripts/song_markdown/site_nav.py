@@ -9,6 +9,7 @@ from typing import Any
 from .catalog import (
     COLLECTION_ORDER,
     COLLECTION_TITLES,
+    NAV_COLLECTION_GROUPS,
     SINGLE_LEVEL_COLLECTIONS,
     get_volume_nav_title,
 )
@@ -193,20 +194,36 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
     write_song_index_json(docs_dir)
 
     lines: list[str] = [MKDOCS_CONFIG_HEADER.rstrip()]
+    active_nav_group: str | None = None
 
     for col_slug, col_nav_title in COLLECTION_ORDER:
         col_dir = docs_dir / col_slug
         if not col_dir.is_dir():
             continue
 
+        group_title = NAV_COLLECTION_GROUPS.get(col_slug)
+
         if col_slug in SINGLE_LEVEL_COLLECTIONS:
-            lines.append(f"  - {col_nav_title}:")
+            if group_title:
+                if active_nav_group != group_title:
+                    lines.append(f"  - {group_title}:")
+                    active_nav_group = group_title
+                sub_label = get_volume_nav_title(col_slug, col_slug)
+                lines.append(f"      - {sub_label}:")
+                item_indent = "          "
+            else:
+                active_nav_group = None
+                lines.append(f"  - {col_nav_title}:")
+                item_indent = "      "
+
             if (col_dir / "index.md").is_file():
-                lines.append(f"      - 總覽: {col_slug}/index.md")
+                lines.append(f"{item_indent}- 總覽: {col_slug}/index.md")
             if (col_dir / "0_book_info" / "index.md").is_file():
-                lines.append(f"      - 書訊與掃描頁: {col_slug}/0_book_info/index.md")
+                lines.append(
+                    f"{item_indent}- 書訊與掃描頁: {col_slug}/0_book_info/index.md"
+                )
             for extra_title, extra_path in COLLECTION_EXTRA_NAV_ITEMS.get(col_slug, []):
-                lines.append(f"      - {_yaml_quote(extra_title)}: {extra_path}")
+                lines.append(f"{item_indent}- {_yaml_quote(extra_title)}: {extra_path}")
             for item in sorted(
                 col_dir.iterdir(), key=lambda p: natural_sort_key(p.name)
             ):
@@ -218,8 +235,9 @@ def update_site_indexes_and_mkdocs(docs_dir: Path, mkdocs_path: Path) -> None:
                     continue
                 entry = _song_nav_entry(item, docs_dir)
                 if entry:
-                    lines.append(f"      - {_yaml_quote(entry[0])}: {entry[1]}")
+                    lines.append(f"{item_indent}- {_yaml_quote(entry[0])}: {entry[1]}")
         else:
+            active_nav_group = None
             vol_dirs = [
                 d
                 for d in sorted(
