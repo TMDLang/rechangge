@@ -22,6 +22,7 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
     ("minguo_changgeji_2", "民國唱歌集 第二集（1913）"),
     ("minguo_changgeji_3", "民國唱歌集 第三集（1913）"),
     ("minguo_changgeji_4", "民國唱歌集 第四集（1913）"),
+    ("xiaoxuesheng_changgeji_1930", "小學生唱歌集（1930）"),
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("qingliang_geji_1936", "清涼歌集（1936）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
@@ -35,6 +36,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "《民國唱歌集》",
     "minguo_changgeji_3": "《民國唱歌集》",
     "minguo_changgeji_4": "《民國唱歌集》",
+    "xiaoxuesheng_changgeji_1930": "《小學生唱歌集》",
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "qingliang_geji_1936": "《清涼歌集》",
     "xingong_changgeji": "《心工唱歌集》",
@@ -48,6 +50,7 @@ VOLUME_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "第二集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_3": "第三集・女學校適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_4": "第四集・遊戲軍隊社會適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
+    "xiaoxuesheng_changgeji_1930": "全一冊（錢君匋、陳嘯空合編，上海北新書局，1930 初版／1935 三版）",
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "qingliang_geji_1936": "全一冊（弘一法師作歌，劉質平等作曲，1936）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
@@ -63,6 +66,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "第二集",
     "minguo_changgeji_3": "第三集",
     "minguo_changgeji_4": "第四集",
+    "xiaoxuesheng_changgeji_1930": "全一冊",
     "changge_bisai_1933": "全一冊",
     "qingliang_geji_1936": "全一冊",
     "xingong_changgeji": "全一冊",
@@ -77,6 +81,7 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "minguo_changgeji_2",
     "minguo_changgeji_3",
     "minguo_changgeji_4",
+    "xiaoxuesheng_changgeji_1930",
     "changge_bisai_1933",
     "qingliang_geji_1936",
     "xingong_changgeji",
@@ -132,6 +137,13 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P002.jpg": "目次：《民國唱歌集 第四集》（遊戲適用 9 首、軍隊適用 4 首、社會適用 8 首，北平特別市中山圖書館藏書章），全冊 21 首。",
         "P064.jpg": "封底與館藏編號（`341103`）。",
     },
+    "xiaoxuesheng_changgeji_1930": {
+        "P002.jpg": "封面：《小學生唱歌集》，錢君匋、陳嘯空合編（錢君匋經典紅藍幾何 Art Deco 裝幀設計）。",
+        "P004.jpg": "內封：《小學生唱歌集》，錢君匋、陳嘯空合編，上海北新書局印行（臺灣省圖書館藏書章）。",
+        "P005.jpg": "版權頁：1930 年 8 月初版、1935 年 9 月三版，每冊實價三角。",
+        "P006.jpg": "目次：全冊正文頁 1–49，收錄 59 首白話兒童歌曲（目次頁 37 誤植為「回家 四季歌」，正文實為單曲〈田家四季歌〉）。",
+        "P057.jpg": "臺灣省圖書館借書卡與書袋（登記號 `4608`、類碼 `784 To`）。",
+    },
     "changge_bisai_1933": {
         "P001.jpg": "封面：《北平市中小學二十二年春季唱歌比賽會用歌曲》，中華樂社出版。",
         "P002.jpg": "目錄：全書 5 題共 9 個聲部編制版本（頁 1–15）。",
@@ -178,6 +190,7 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "minguo_changgeji_2": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第二集》（上海商務印書館，民國二年一月初版、三年五月五版，國家圖書館藏本）原書彩色封面、藏書卡、目次、版權頁與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_3": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第三集（女學校適用）》（上海商務印書館，民國二年五月再版）原書封面、目次、版權頁與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_4": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第四集（遊戲・軍隊・社會適用）》（上海商務印書館，1913 年初版）原書封面、目次與封底掃描（共 {img_count} 頁）。",
+    "xiaoxuesheng_changgeji_1930": "錢君匋、陳嘯空合編《小學生唱歌集》（上海北新書局，1930 年 8 月初版、1935 年 9 月三版，國立臺灣圖書館藏本）原書紅藍幾何封面、內封、版權頁、目次與臺灣省圖書館借書卡掃描（共 {img_count} 頁）。",
     "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingliang_geji_1936": "弘一法師作歌、劉質平等作曲《清涼歌集》（開明書店，民國二十五年十月初版）原書篆書封面、弘一上人肖像、夏丏尊序、目次、書目廣告與版權頁掃描（共 {img_count} 頁）。",
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
@@ -216,6 +229,10 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
     ),
     ("minguo_changgeji_4", "minguo_changgeji_4"): (
         "《民國唱歌集 第四集》由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於民國初年（1913）發行，分為「遊戲適用」（9 首，附隊形圖解與演習規則）、「軍隊適用」（4 首，含三部和聲原譜〈鳩迦進軍〉即 *Marching Through Georgia*）與「社會適用」（8 首，涵蓋〈親恩〉、〈尊俠〉、〈戒賭博〉、〈戒鴉片〉、〈戒紙煙〉、〈剪辮〉、〈勸用國貨〉、〈改良私塾〉），全冊共 21 首。"
+    ),
+    ("xiaoxuesheng_changgeji_1930", "xiaoxuesheng_changgeji_1930"): (
+        "《小學生唱歌集》由民國著名書籍裝幀家兼音樂教育家錢君匋（1907–1998）與陳嘯空合編，上海北新書局於 1930 年 8 月初版印行（本冊為國立臺灣圖書館藏 1935 年 9 月三版，封面採錢君匋招牌之紅藍現代幾何裝幀設計）。"
+        "全書以清晰手寫石印單聲部五線譜收錄 59 首民國白話新體兒歌與童謠，題材涵蓋昆蟲花鳥、四時自然、兒童生活遊戲與民間歌謠（如〈小蟬子〉、〈放風箏〉、〈月亮白光光〉、〈王小五〉、〈採茶〉、〈不倒翁〉、〈竹馬歌〉、〈田家四季歌〉、〈打豆歌〉、〈小老鼠〉等），呈現五四以後清新活潑的民國小學音樂風貌。"
     ),
     ("changge_bisai_1933", "changge_bisai_1933"): (
         "《北平市中小學二十二年春季唱歌比賽會用歌曲》由北平市中小學唱歌比賽會編、中華樂社於中華民國二十二年（1933）五月出版、和濟印書局印刷。"
@@ -257,6 +274,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "minguo_changgeji_2": "曲次",
     "minguo_changgeji_3": "曲次",
     "minguo_changgeji_4": "曲次",
+    "xiaoxuesheng_changgeji_1930": "曲次",
     "changge_bisai_1933": "曲次",
     "qingliang_geji_1936": "曲次",
     "xingong_changgeji": "曲次",
@@ -280,6 +298,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "minguo_changgeji_4": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "xiaoxuesheng_changgeji_1930": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "changge_bisai_1933": lambda _, parts: (

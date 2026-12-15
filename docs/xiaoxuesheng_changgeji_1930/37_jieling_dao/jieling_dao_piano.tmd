@@ -1,0 +1,39 @@
+::SCORE::
+~ "tag: collection:xiaoxuesheng_changgeji_1930"
+~ "tag: volume:xiaoxuesheng_changgeji_1930"
+~ "tag: source:xiaoxuesheng_changgeji_1930"
+~ "tag: source_page:P033"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:piano_arrangement"
+~ "tag: origin:chinese_original"
+~ "tag: theme:seasons"
+** 節令到（鋼琴伴奏版） **
+!= 96
+?= G
+<2/4>
+~ "編者：錢君匋、陳嘯空"
+~ "《小學生唱歌集》，頁 33，上海北新書局，1930 初版／1935 三版"
+
+/* =========================================================================
+   【曲目說明】
+   ・編曲說明（鋼琴伴奏版）：
+     右手 (PianoRH) 忠實呈現原譜主旋律與歌詞，左手 (PianoLH) 配以輕盈明快之兒歌五聲和聲伴奏。
+   ========================================================================= */
+
+JielingDao:PianoRH@|0|{
+    <16*>
+    | 5 - 6 5 3 - 2 - | 1 - - - - - - - | 2 - 6_ 2 1 - 6_ - | 5_ - - - - - - - |
+    L| 喫 - 了 - 端 - 午 - | 糉 - - - - - - - | 就 - 把 - 棉 - 衣 - | 送 - - - - - - - |
+
+    | 6_ - 5_ 6_ 2 - 1 - | 2 - - - - - - - | 5 - 6 5 3 - 2 - | 1 - - - - - - - |
+    L| 喫 - 了 - 重 - 陽 - | 糕 - - - - - - - | 棉 - 衣 - 要 - 開 - | 包 - - - - - - - |
+}
+
+JielingDao:PianoLH@|0|{
+    <4*>
+    | 1_ 5_ | 1_ 3_ | 5__ 6__ | 5__ 2_ |
+    | 6__ 1_ | 5__ 2_ | 1_ 5_ | 1_+5_ - |
+}
+
+-> JielingDao -> #

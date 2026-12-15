@@ -1,0 +1,39 @@
+::SCORE::
+~ "tag: collection:xiaoxuesheng_changgeji_1930"
+~ "tag: volume:xiaoxuesheng_changgeji_1930"
+~ "tag: source:xiaoxuesheng_changgeji_1930"
+~ "tag: source_page:P031"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:piano_arrangement"
+~ "tag: origin:chinese_original"
+~ "tag: theme:play"
+** 竹馬歌（鋼琴伴奏版） **
+!= 108
+?= G
+<4/4>
+~ "編者：錢君匋、陳嘯空"
+~ "《小學生唱歌集》，頁 31，上海北新書局，1930 初版／1935 三版"
+
+/* =========================================================================
+   【曲目說明】
+   ・編曲說明（鋼琴伴奏版）：
+     右手 (PianoRH) 忠實呈現原譜主旋律與歌詞，左手 (PianoLH) 配以輕快奔馳之兒歌節奏伴奏。
+   ========================================================================= */
+
+ZhumaGe:PianoRH@|0|{
+    <8*>
+    | 5 - 6 - 3 6 5 - | 3 3 2 1 5_ - - - | 1 2 6_ - 1 2 6_ - |
+    L| 騎 - 馬 - 都 都 馳 - | 上 街 買 竹 紙 - - - | 買 幾 張？ - 買 三 張 - |
+
+    | 3 1 2 6_ 6_ 1 2 - | 3 1 2 5_ 6_ - 7_ - | 1 - - - 0 - - - |
+    L| 買 給 嫂 嫂 剪 花 樣 - | 買 給 哥 哥 做 - 文 - | 章 - - - 0 - - - |
+}
+
+ZhumaGe:PianoLH@|0|{
+    <4*>
+    | 1_ 5_ 1_ 5_ | 1_ 3_ 5__ 2_ | 1_ 6__ 1_ 6__ |
+    | 1_ 6__ 6__ 5__ | 1_ 5__ 6__ 5__ | 1_+5_ - 0 - |
+}
+
+-> ZhumaGe -> #

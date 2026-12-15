@@ -1,0 +1,36 @@
+::SCORE::
+~ "tag: collection:xiaoxuesheng_changgeji_1930"
+~ "tag: volume:xiaoxuesheng_changgeji_1930"
+~ "tag: source:xiaoxuesheng_changgeji_1930"
+~ "tag: source_page:P022"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:source_transcription"
+~ "tag: origin:chinese_original"
+~ "tag: theme:children"
+** 星 **
+!= 96
+?= C
+<2/4>
+~ "編者：錢君匋、陳嘯空"
+~ "《小學生唱歌集》（上海北新書局，1930 初版／1935 三版），頁 22"
+
+/* =========================================================================
+   【曲目說明】
+   ・出處：錢君匋、陳嘯空合編《小學生唱歌集》（上海北新書局，1930 初版／1935 三版），第 22 頁下半部。
+   ・調性與拍號：C 大調（無升降記號），2/4 拍，全曲 8 小節，音域 C4–A4。
+
+   【歌詞全文】
+   亮晶晶，滿天星，好像青石板上釘銅釘。
+   ========================================================================= */
+
+Xing:Piano@|0|{
+    <8*>
+    | 3 - 1 - | 5 - - - | 3 - 1 - | 5 - - - |
+    L| 亮 - 晶 - | 晶 - - - | 滿 - 天 - | 星 - - - |
+
+    | 3 - 1 - | 5 6 5 4 | 3 - 2 3 | 1 - - - |
+    L| 好 - 像 - | 青 石 板 上 | 釘 - 銅 - | 釘 - - - |
+}
+
+-> Xing -> #

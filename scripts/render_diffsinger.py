@@ -31,6 +31,7 @@ import argparse
 import ctypes
 from dataclasses import dataclass
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -1295,6 +1296,289 @@ def _is_diffsinger_up_to_date(song_dir: Path, main_tmd: Path, piano_tmd: Path) -
     return all(out_mtime >= src.stat().st_mtime for src in sources)
 
 
+# ---------------------------------------------------------------------------
+# Multi-part choral track discovery, extraction & stereo choir mixer
+# ---------------------------------------------------------------------------
+
+_TMD_BLOCK_RE = re.compile(
+    r"^\s*([A-Za-z0-9_]+)\s*:\s*([A-Za-z0-9_-]+)(?:\[[^\]]*\])?\s*(?:@[^\n{]*)?\{(.*?)\n\s*\}",
+    re.M | re.S,
+)
+_LYRIC_LINE_RE = re.compile(r"^\s*L\d*\|", re.M)
+_PLAYBACK_LINE_RE = re.compile(r"^\s*->.*->\s*#\s*$", re.M)
+
+
+def find_lyric_tracks(tmd_text: str) -> list[str]:
+    """Return ordered unique track names in a TMD score that contain lyric lines."""
+    no_comments = re.sub(r"/\*.*?\*/", "", tmd_text, flags=re.S)
+    no_comments = re.sub(r"//[^\n]*", "", no_comments)
+    tracks: list[str] = []
+    for _sec, trk, body in _TMD_BLOCK_RE.findall(no_comments):
+        if _LYRIC_LINE_RE.search(body) and trk not in tracks:
+            tracks.append(trk)
+    return tracks
+
+
+def extract_single_track_tmd(tmd_text: str, track_name: str) -> tuple[str, bool]:
+    """Create a single-track TMD containing only `track_name`.
+
+    Returns `(filtered_tmd_text, all_playback_sections_present)`.
+    """
+    present_sections: set[str] = set()
+
+    def _keep_or_drop(match: re.Match[str]) -> str:
+        sec, trk = match.group(1), match.group(2)
+        if trk == track_name:
+            present_sections.add(sec)
+            return match.group(0)
+        return ""
+
+    # Replace only outside block comments by splitting on /* ... */
+    parts = re.split(r"(/\*.*?\*/)", tmd_text, flags=re.S)
+    for i in range(0, len(parts), 2):
+        parts[i] = _TMD_BLOCK_RE.sub(_keep_or_drop, parts[i])
+    filtered = "".join(parts)
+
+    all_present = True
+    m_play = _PLAYBACK_LINE_RE.search(filtered)
+    if m_play:
+        tokens = [t.strip() for t in m_play.group(0).split("->")]
+        kept_tokens: list[str] = []
+        for tok in tokens:
+            if not tok or tok == "#":
+                continue
+            sec_base = tok.split("[", 1)[0].strip()
+            if sec_base in present_sections:
+                kept_tokens.append(tok)
+            else:
+                all_present = False
+        if kept_tokens:
+            new_play = "-> " + " -> ".join(kept_tokens) + " -> #"
+            filtered = (
+                filtered[: m_play.start()] + new_play + filtered[m_play.end() :]
+            )
+
+    return filtered, all_present
+
+
+def _parse_part_overrides(
+    values: list[str] | None, cast=str
+) -> dict[str, object]:
+    overrides: dict[str, object] = {}
+    for item in values or []:
+        part, sep, val = item.partition("=")
+        if not sep or not part.strip() or not val.strip():
+            raise ValueError(f"Invalid part override '{item}' (expected PART=VALUE)")
+        overrides[part.strip().casefold()] = cast(val.strip())
+    return overrides
+
+
+def _lookup_part_override(part_name: str, overrides: dict[str, object] | None):
+    if not overrides:
+        return None
+    low = part_name.casefold()
+    if low in overrides:
+        return overrides[low]
+    for key, val in overrides.items():
+        if low.endswith(key) or key in low:
+            return val
+    return None
+
+
+def _default_part_pan(part_name: str, idx: int, total: int) -> float:
+    """Return stereo pan in [-1.0 (left), +1.0 (right)] for choral seating."""
+    if total <= 1:
+        return 0.0
+    low = part_name.casefold()
+    if "soprano" in low:
+        return -0.35
+    if "alto" in low:
+        return 0.35
+    if "tenor" in low:
+        return -0.18
+    if "bass" in low or "baritone" in low:
+        return 0.18
+    return -0.35 + (0.70 * idx / max(1, total - 1))
+
+
+def _is_low_voice(part_name: str) -> bool:
+    low = part_name.casefold()
+    return any(k in low for k in ("tenor", "bass", "baritone"))
+
+
+def _synthesize_single_part(
+    part_tmd: Path,
+    part_name: str,
+    tmp_dir: Path,
+    engine: DiffSingerEngine,
+    *,
+    steps: int,
+    octave_shift: int | None,
+    pinyin_engine: str,
+    align_piano_tmd: Path | None,
+) -> tuple[Path, int] | None:
+    """Export UST, synthesize vocal WAV, align offset, and normalize one vocal part."""
+    ust_path = tmp_dir / f"{part_tmd.stem}.ust"
+    tempo, notes = export_ust_from_tmd(part_tmd, ust_path)
+
+    sung_midis = [n.midi for n in notes if not n.is_rest and n.midi > 0]
+    if not sung_midis:
+        print(f"    [{part_name}] Skipping (no sung lyrics)")
+        return None
+
+    max_midi = max(sung_midis)
+    if octave_shift is None:
+        auto_oct = -1 if ("ria" in engine.vb_dir.name.lower() and max_midi > 70) else 0
+    else:
+        auto_oct = octave_shift
+    semitone_shift = auto_oct * 12
+    if semitone_shift != 0:
+        print(
+            f"    [{part_name}] Applying octave shift: {auto_oct:+d} ({semitone_shift:+d} semitones; max MIDI {max_midi} -> {max_midi + semitone_shift})"
+        )
+
+    events = build_word_events(
+        notes,
+        tempo,
+        engine,
+        semitone_shift=semitone_shift,
+        pinyin_engine=pinyin_engine,
+    )
+
+    sample_pairs = [
+        f"{e.get('lyric')}({e.get('pinyin')})" for e in events if not e["is_rest"]
+    ]
+    print(
+        f"    [{part_name}] Lyrics ({len(sample_pairs)} syllables): "
+        f"{' '.join(sample_pairs[:18])}{' ...' if len(sample_pairs) > 18 else ''}"
+    )
+
+    phrases = split_into_phrases(events)
+    print(
+        f"    [{part_name}] Synthesizing {len(phrases)} phrase(s) at {tempo:.1f} BPM "
+        f"(vb={engine.vb_dir.name}, gender={engine.gender:+.2f}, steps={steps}, dspitch={engine.has_pitch})..."
+    )
+    wav_chunks: list[np.ndarray] = []
+    for idx, ph_events in enumerate(phrases, 1):
+        wav = engine.synthesize_phrase(ph_events)
+        wav_chunks.append(wav)
+        print(
+            f"      [{part_name}] phrase {idx}/{len(phrases)}: {len(wav) / engine.sample_rate:.2f}s"
+        )
+
+    vocal_wav = (
+        np.concatenate(wav_chunks) if wav_chunks else np.zeros(1, dtype=np.float32)
+    )
+
+    if align_piano_tmd is not None and align_piano_tmd.is_file():
+        offset_sec = detect_vocal_offset_seconds(part_tmd, notes, tempo, align_piano_tmd)
+        if offset_sec > 1e-4:
+            print(
+                f"    [{part_name}] Aligning vocal offset: +{offset_sec:.3f}s (synced to piano)"
+            )
+            pad = np.zeros(
+                int(round(offset_sec * engine.sample_rate)), dtype=np.float32
+            )
+            vocal_wav = np.concatenate([pad, vocal_wav])
+        elif offset_sec < -1e-4:
+            trim_samples = int(round((-offset_sec) * engine.sample_rate))
+            print(
+                f"    [{part_name}] Aligning vocal offset: {offset_sec:.3f}s (trimming leading silence)"
+            )
+            vocal_wav = (
+                vocal_wav[trim_samples:]
+                if trim_samples < len(vocal_wav)
+                else np.zeros(1, dtype=np.float32)
+            )
+
+    peak = float(np.max(np.abs(vocal_wav))) if len(vocal_wav) else 0.0
+    if peak > 1e-6:
+        vocal_wav = vocal_wav * (0.708 / peak)
+
+    safe_name = re.sub(r"[^A-Za-z0-9_]+", "_", part_name)
+    vocal_path = tmp_dir / f"vocal_{safe_name}.wav"
+    sf.write(str(vocal_path), vocal_wav, engine.sample_rate, subtype="PCM_16")
+    return vocal_path, len(sample_pairs)
+
+
+def mix_choral_audio(
+    part_wavs: list[tuple[str, Path, float, float]],
+    out_mp3: Path,
+    *,
+    piano_mp3: Path | None,
+    reverb: float,
+    vocal_gain_db: float,
+    piano_gain_db: float,
+) -> None:
+    """Mix 1..N synthesized vocal tracks (with stereo seating + shared hall reverb) and optional piano."""
+    n_parts = len(part_wavs)
+    choral_headroom_db = -3.0 * math.log2(n_parts) if n_parts > 1 else 0.0
+
+    ffmpeg_cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
+    for _pname, wav_path, _pan, _extra_db in part_wavs:
+        ffmpeg_cmd += ["-i", str(wav_path)]
+    if piano_mp3 is not None and piano_mp3.is_file():
+        ffmpeg_cmd += ["-i", str(piano_mp3)]
+
+    filter_parts: list[str] = []
+    part_labels: list[str] = []
+    for idx, (pname, _wav_path, pan, extra_db) in enumerate(part_wavs):
+        hp_freq = 65 if _is_low_voice(pname) else 90
+        total_db = vocal_gain_db + choral_headroom_db + extra_db
+        angle = (max(-1.0, min(1.0, pan)) + 1.0) * (math.pi / 4.0)
+        l_gain = math.cos(angle)
+        r_gain = math.sin(angle)
+        lbl = f"vp{idx}"
+        filter_parts.append(
+            f"[{idx}:a]highpass=f={hp_freq},volume={total_db:+.2f}dB,"
+            f"pan=stereo|c0={l_gain:.4f}*c0|c1={r_gain:.4f}*c0[{lbl}]"
+        )
+        part_labels.append(f"[{lbl}]")
+
+    if n_parts > 1:
+        filter_parts.append(
+            f"{''.join(part_labels)}amix=inputs={n_parts}:duration=longest:dropout_transition=0:normalize=0[choir_bus]"
+        )
+    else:
+        filter_parts.append(f"{part_labels[0]}anull[choir_bus]")
+
+    if reverb > 0.0:
+        wet_vol = max(0.05, min(1.0, reverb))
+        filter_parts.append(
+            f"[choir_bus]asplit=2[v_dry][v_wet_in];"
+            f"[v_wet_in]highpass=f=220,lowpass=f=4800,"
+            f"aecho=0.8:0.85:23|41|67:0.35|0.25|0.18,"
+            f"aecho=0.8:0.80:31|59:0.25|0.15,"
+            f"volume={wet_vol:.2f}[v_wet];"
+            f"[v_dry][v_wet]amix=inputs=2:duration=longest:normalize=0[v]"
+        )
+    else:
+        filter_parts.append("[choir_bus]anull[v]")
+
+    if piano_mp3 is not None and piano_mp3.is_file():
+        piano_idx = n_parts
+        filter_parts.append(f"[{piano_idx}:a]volume={piano_gain_db:+.1f}dB[p]")
+        filter_parts.append(
+            "[v][p]amix=inputs=2:duration=longest:dropout_transition=2:normalize=0,"
+            "alimiter=limit=0.95[out]"
+        )
+    else:
+        filter_parts.append("[v]alimiter=limit=0.95[out]")
+
+    ffmpeg_cmd += [
+        "-filter_complex",
+        ";".join(filter_parts),
+        "-map",
+        "[out]",
+        "-codec:a",
+        "libmp3lame",
+        "-q:a",
+        "2",
+        str(out_mp3),
+    ]
+    subprocess.run(ffmpeg_cmd, check=True)
+
+
 def render_song_folder(
     song_dir: Path,
     *,
@@ -1311,7 +1595,12 @@ def render_song_folder(
     vocal_gain_db: float = 1.5,
     piano_gain_db: float = -6.0,
     pinyin_engine: str = "auto",
+    multipart: bool = True,
+    part_voices: dict[str, str] | None = None,
+    part_genders: dict[str, float] | None = None,
+    part_gains: dict[str, float] | None = None,
     engine: DiffSingerEngine | None = None,
+    engine_cache: dict[str, DiffSingerEngine] | None = None,
 ) -> Path:
     song_dir = song_dir.resolve()
     tmds = sorted(p for p in song_dir.glob("*.tmd") if not p.stem.endswith("_piano"))
@@ -1322,6 +1611,9 @@ def render_song_folder(
     piano_tmd = song_dir / f"{stem}_piano.tmd"
     piano_mp3 = song_dir / f"{stem}.mp3"
     out_mp3 = song_dir / f"{stem}_diffsinger.mp3"
+
+    if engine_cache is None:
+        engine_cache = {}
 
     if engine is None:
         vb_dir, voc_onnx = _discover_model_paths(diffsinger_home, voicebank)
@@ -1337,156 +1629,135 @@ def render_song_folder(
             breathiness_offset=breathiness_offset,
             voicing_offset=voicing_offset,
         )
-    else:
-        vb_dir = engine.vb_dir
+    engine_cache.setdefault(engine.vb_dir.name.casefold(), engine)
 
-    print(f"==> Rendering {main_tmd.name} ({song_dir.name})")
+    def _get_engine_for_part(part_name: str) -> DiffSingerEngine:
+        vb_override = _lookup_part_override(part_name, part_voices)
+        if not vb_override:
+            return engine
+        vb_key = str(vb_override).casefold()
+        if vb_key not in engine_cache:
+            p_vb_dir, p_voc = _discover_model_paths(diffsinger_home, str(vb_override))
+            print(f"==> Loading part voicebank for {part_name}: {p_vb_dir.name}")
+            engine_cache[vb_key] = DiffSingerEngine(
+                p_vb_dir,
+                p_voc,
+                steps=steps,
+                gender=gender,
+                expr=expr,
+                breathiness_offset=breathiness_offset,
+                voicing_offset=voicing_offset,
+            )
+        return engine_cache[vb_key]
+
+    choral_source: Path | None = None
+    choral_tracks: list[str] = []
+    if multipart:
+        main_tracks = find_lyric_tracks(main_tmd.read_text(encoding="utf-8"))
+        if len(main_tracks) >= 2:
+            choral_source = main_tmd
+            choral_tracks = main_tracks
+        elif piano_tmd.is_file():
+            piano_tracks = find_lyric_tracks(piano_tmd.read_text(encoding="utf-8"))
+            if len(piano_tracks) >= 2:
+                choral_source = piano_tmd
+                choral_tracks = piano_tracks
+
+    if choral_source is not None:
+        print(
+            f"==> Rendering multi-part choir from {choral_source.name} ({song_dir.name}): "
+            f"{len(choral_tracks)} parts {choral_tracks}"
+        )
+    else:
+        print(f"==> Rendering {main_tmd.name} ({song_dir.name})")
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        ust_path = tmp_dir / f"{stem}.ust"
-        tempo, notes = export_ust_from_tmd(main_tmd, ust_path)
+        part_wavs: list[tuple[str, Path, float, float]] = []
 
-        sung_midis = [n.midi for n in notes if not n.is_rest and n.midi > 0]
-        if not sung_midis:
+        if choral_source is not None:
+            choral_text = choral_source.read_text(encoding="utf-8")
+            total_parts = len(choral_tracks)
+            for idx, trk in enumerate(choral_tracks):
+                part_text, all_secs_present = extract_single_track_tmd(choral_text, trk)
+                safe_trk = re.sub(r"[^A-Za-z0-9_]+", "_", trk)
+                part_tmd = tmp_dir / f"{stem}_{safe_trk}.tmd"
+                part_tmd.write_text(part_text, encoding="utf-8")
+
+                part_eng = _get_engine_for_part(trk)
+                orig_gender = part_eng.gender
+                g_ov = _lookup_part_override(trk, part_genders)
+                if g_ov is not None:
+                    part_eng.gender = float(g_ov)
+
+                align_target = (
+                    None
+                    if (choral_source == piano_tmd and all_secs_present)
+                    else (
+                        piano_tmd
+                        if (not vocal_only and piano_tmd.is_file() and piano_mp3.is_file())
+                        else None
+                    )
+                )
+                try:
+                    res = _synthesize_single_part(
+                        part_tmd,
+                        trk,
+                        tmp_dir,
+                        part_eng,
+                        steps=steps,
+                        octave_shift=octave_shift,
+                        pinyin_engine=pinyin_engine,
+                        align_piano_tmd=align_target,
+                    )
+                finally:
+                    part_eng.gender = orig_gender
+
+                if res is not None:
+                    wav_path, _nsyl = res
+                    pan = _default_part_pan(trk, idx, total_parts)
+                    gain_ov = _lookup_part_override(trk, part_gains)
+                    extra_db = float(gain_ov) if gain_ov is not None else 0.0
+                    part_wavs.append((trk, wav_path, pan, extra_db))
+        else:
+            align_target = (
+                piano_tmd
+                if (not vocal_only and piano_tmd.is_file() and piano_mp3.is_file())
+                else None
+            )
+            res = _synthesize_single_part(
+                main_tmd,
+                "Lead",
+                tmp_dir,
+                engine,
+                steps=steps,
+                octave_shift=octave_shift,
+                pinyin_engine=pinyin_engine,
+                align_piano_tmd=align_target,
+            )
+            if res is not None:
+                wav_path, _nsyl = res
+                part_wavs.append(("Lead", wav_path, 0.0, 0.0))
+
+        if not part_wavs:
             print(f"    Skipping instrumental score (no sung lyrics): {main_tmd.name}")
             return out_mp3
-        max_midi = max(sung_midis) if sung_midis else 60
-        if octave_shift is None:
-            auto_oct = -1 if ("ria" in vb_dir.name.lower() and max_midi > 70) else 0
-        else:
-            auto_oct = octave_shift
-        semitone_shift = auto_oct * 12
-        if semitone_shift != 0:
-            print(
-                f"    Applying octave shift: {auto_oct:+d} ({semitone_shift:+d} semitones; max MIDI {max_midi} -> {max_midi + semitone_shift})"
-            )
 
-        events = build_word_events(
-            notes,
-            tempo,
-            engine,
-            semitone_shift=semitone_shift,
-            pinyin_engine=pinyin_engine,
+        if len(part_wavs) > 1:
+            pan_summary = ", ".join(
+                f"{p}(pan={pan:+.2f}, gain={db:+.1f}dB)"
+                for p, _w, pan, db in part_wavs
+            )
+            print(f"    Mixing {len(part_wavs)} vocal parts: {pan_summary}")
+
+        mix_choral_audio(
+            part_wavs,
+            out_mp3,
+            piano_mp3=None if vocal_only else (piano_mp3 if piano_mp3.is_file() else None),
+            reverb=reverb,
+            vocal_gain_db=vocal_gain_db,
+            piano_gain_db=piano_gain_db,
         )
-
-        sample_pairs = [
-            f"{e.get('lyric')}({e.get('pinyin')})" for e in events if not e["is_rest"]
-        ]
-        print(
-            f"    Lyrics ({len(sample_pairs)} syllables): {' '.join(sample_pairs[:24])}{' ...' if len(sample_pairs) > 24 else ''}"
-        )
-
-        phrases = split_into_phrases(events)
-        print(
-            f"    Synthesizing {len(phrases)} phrase(s) at {tempo:.1f} BPM (steps={steps}, dspitch={engine.has_pitch})..."
-        )
-        wav_chunks: list[np.ndarray] = []
-        for idx, ph_events in enumerate(phrases, 1):
-            wav = engine.synthesize_phrase(ph_events)
-            wav_chunks.append(wav)
-            print(
-                f"      phrase {idx}/{len(phrases)}: {len(wav) / engine.sample_rate:.2f}s"
-            )
-
-        vocal_wav = (
-            np.concatenate(wav_chunks) if wav_chunks else np.zeros(1, dtype=np.float32)
-        )
-
-        offset_sec = 0.0
-        if not vocal_only and piano_tmd.is_file() and piano_mp3.is_file():
-            offset_sec = detect_vocal_offset_seconds(main_tmd, notes, tempo, piano_tmd)
-            if offset_sec > 1e-4:
-                print(
-                    f"    Aligning vocal offset: +{offset_sec:.3f}s (synced to first sung lyric in piano)"
-                )
-                pad = np.zeros(
-                    int(round(offset_sec * engine.sample_rate)), dtype=np.float32
-                )
-                vocal_wav = np.concatenate([pad, vocal_wav])
-            elif offset_sec < -1e-4:
-                trim_samples = int(round((-offset_sec) * engine.sample_rate))
-                print(
-                    f"    Aligning vocal offset: {offset_sec:.3f}s (trimming leading silence)"
-                )
-                vocal_wav = (
-                    vocal_wav[trim_samples:]
-                    if trim_samples < len(vocal_wav)
-                    else np.zeros(1, dtype=np.float32)
-                )
-
-        peak = float(np.max(np.abs(vocal_wav))) if len(vocal_wav) else 0.0
-        if peak > 1e-6:
-            vocal_wav = vocal_wav * (0.708 / peak)
-
-        vocal_path = tmp_dir / "vocal.wav"
-        sf.write(str(vocal_path), vocal_wav, engine.sample_rate, subtype="PCM_16")
-
-        if reverb > 0.0:
-            wet_vol = max(0.05, min(1.0, reverb))
-            vocal_chain = (
-                f"[0:a]highpass=f=90,volume={vocal_gain_db:+.1f}dB,aformat=channel_layouts=stereo,asplit=2[v_dry][v_wet_in];"
-                f"[v_wet_in]highpass=f=220,lowpass=f=4800,"
-                f"aecho=0.8:0.85:23|41|67:0.35|0.25|0.18,"
-                f"aecho=0.8:0.80:31|59:0.25|0.15,"
-                f"volume={wet_vol:.2f}[v_wet];"
-                f"[v_dry][v_wet]amix=inputs=2:duration=longest:normalize=0[v]"
-            )
-        else:
-            vocal_chain = f"[0:a]highpass=f=90,volume={vocal_gain_db:+.1f}dB,aformat=channel_layouts=stereo[v]"
-
-        if not vocal_only and piano_mp3.is_file():
-            filter_complex = (
-                f"{vocal_chain};"
-                f"[1:a]volume={piano_gain_db:+.1f}dB[p];"
-                f"[v][p]amix=inputs=2:duration=longest:dropout_transition=2:normalize=0,"
-                f"alimiter=limit=0.95[out]"
-            )
-            subprocess.run(
-                [
-                    "ffmpeg",
-                    "-y",
-                    "-hide_banner",
-                    "-loglevel",
-                    "error",
-                    "-i",
-                    str(vocal_path),
-                    "-i",
-                    str(piano_mp3),
-                    "-filter_complex",
-                    filter_complex,
-                    "-map",
-                    "[out]",
-                    "-codec:a",
-                    "libmp3lame",
-                    "-q:a",
-                    "2",
-                    str(out_mp3),
-                ],
-                check=True,
-            )
-        else:
-            subprocess.run(
-                [
-                    "ffmpeg",
-                    "-y",
-                    "-hide_banner",
-                    "-loglevel",
-                    "error",
-                    "-i",
-                    str(vocal_path),
-                    "-filter_complex",
-                    f"{vocal_chain};[v]alimiter=limit=0.95[out]",
-                    "-map",
-                    "[out]",
-                    "-codec:a",
-                    "libmp3lame",
-                    "-q:a",
-                    "2",
-                    str(out_mp3),
-                ],
-                check=True,
-            )
 
     print(f"==> Wrote: {out_mp3} ({out_mp3.stat().st_size / 1024:.1f} KB)")
     return out_mp3
@@ -1559,6 +1830,32 @@ def main() -> int:
         help="Chinese->Pinyin engine (default: auto = mcbopomofo if available, else pypinyin, else macOS ICU)",
     )
     parser.add_argument(
+        "--no-multipart",
+        action="store_true",
+        help="Disable automatic multi-part choral synthesis (render only main .tmd lead track)",
+    )
+    parser.add_argument(
+        "--part-voice",
+        action="append",
+        default=[],
+        metavar="PART=VOICEBANK",
+        help="Override DiffSinger voicebank for a choral part (repeatable, e.g. --part-voice bass=MyMaleVB)",
+    )
+    parser.add_argument(
+        "--part-gender",
+        action="append",
+        default=[],
+        metavar="PART=FLOAT",
+        help="Override formant/gender shift for a choral part (repeatable, e.g. --part-gender bass=0.5)",
+    )
+    parser.add_argument(
+        "--part-gain",
+        action="append",
+        default=[],
+        metavar="PART=DB",
+        help="Override volume gain in dB for a choral part (repeatable, e.g. --part-gain soprano=+1.5)",
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="Re-render even if *_diffsinger.mp3 is up-to-date",
@@ -1617,6 +1914,11 @@ def main() -> int:
         voicing_offset=args.voicing_offset,
     )
 
+    part_voices = _parse_part_overrides(args.part_voice, str)
+    part_genders = _parse_part_overrides(args.part_gender, float)
+    part_gains = _parse_part_overrides(args.part_gain, float)
+    engine_cache: dict[str, DiffSingerEngine] = {engine.vb_dir.name.casefold(): engine}
+
     errors: list[str] = []
     for idx, sdir in enumerate(to_render, 1):
         print(f"\n[{idx}/{len(to_render)}] {sdir.name}")
@@ -1634,7 +1936,12 @@ def main() -> int:
                 reverb=args.reverb,
                 vocal_only=args.vocal_only,
                 pinyin_engine=args.pinyin_engine,
+                multipart=not args.no_multipart,
+                part_voices=part_voices,
+                part_genders=part_genders,
+                part_gains=part_gains,
                 engine=engine,
+                engine_cache=engine_cache,
             )
         except Exception as exc:
             err = f"{sdir.name}: {exc}"

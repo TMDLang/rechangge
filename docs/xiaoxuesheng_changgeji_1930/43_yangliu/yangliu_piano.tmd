@@ -1,0 +1,39 @@
+::SCORE::
+~ "tag: collection:xiaoxuesheng_changgeji_1930"
+~ "tag: volume:xiaoxuesheng_changgeji_1930"
+~ "tag: source:xiaoxuesheng_changgeji_1930"
+~ "tag: source_page:P036"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:piano_arrangement"
+~ "tag: origin:chinese_original"
+~ "tag: theme:childhood"
+** 楊柳（鋼琴伴奏版） **
+!= 96
+?= G
+<2/4>
+~ "編者：錢君匋、陳嘯空"
+~ "《小學生唱歌集》，頁 36，上海北新書局，1930 初版／1935 三版"
+
+/* =========================================================================
+   【曲目說明】
+   ・編曲說明（鋼琴伴奏版）：
+     右手 (PianoRH) 忠實呈現原譜主旋律與歌詞，左手 (PianoLH) 配以清朗輕快之 2/4 拍兒歌伴奏。
+   ========================================================================= */
+
+YangLiu:PianoRH@|0|{
+    <8*>
+    | 3 4 3 2 | 1 - - - | 1 2 1 5_ | 1 - - - |
+    L| 楊 - 柳 - | 青 - - - | 放 - 風 - | 箏 - - - |
+
+    | 5 6 5 3 | 2 - - - | 1 2 1 6_ | 1 - - - |
+    L| 楊 - 柳 - | 黃 - - - | 踢 - 鍵 - | 忙 - - - |
+}
+
+YangLiu:PianoLH@|0|{
+    <4*>
+    | 1_ 4__ | 1_ 5_ | 1_ 5__ | 1_ 5_ |
+    | 1_ 3_ | 5__ 2_ | 1_ 6__ | 1_+5_ - |
+}
+
+-> YangLiu -> #

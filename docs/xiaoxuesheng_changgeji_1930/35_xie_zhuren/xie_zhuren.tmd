@@ -1,0 +1,36 @@
+::SCORE::
+~ "tag: collection:xiaoxuesheng_changgeji_1930"
+~ "tag: volume:xiaoxuesheng_changgeji_1930"
+~ "tag: source:xiaoxuesheng_changgeji_1930"
+~ "tag: source_page:P032"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:source_transcription"
+~ "tag: origin:chinese_original"
+~ "tag: theme:daily_life"
+** 謝主人 **
+!= 104
+?= G
+<2/4>
+~ "編者：錢君匋、陳嘯空"
+~ "《小學生唱歌集》，頁 32，上海北新書局，1930 初版／1935 三版"
+
+/* =========================================================================
+   【曲目說明】
+   ・出處：錢君匋、陳嘯空合編《小學生唱歌集》（上海北新書局，1930 初版／1935 三版），頁 32（下半頁）。
+   ・調性與拍號：G 大調（一升號），2/4 拍，全曲 10 小節，音域 D4–D5。
+
+   【歌詞全文】
+   多謝你家茶，多謝你家烟，多謝你家板橙坐半天。
+   ========================================================================= */
+
+XieZhuren:Piano@|0|{
+    <8*>
+    | 2 - 2 - | 1 - 1 - | 5_ - - - | 2 - 2 - | 1 - 1 - |
+    L| 多 - 謝 - | 你 - 家 - | 茶 - - - | 多 - 謝 - | 你 - 家 - |
+
+    | 5 - - - | 2 - 2 - | 5 3 2 1 | 2 - 5_ - | 1 - - - |
+    L| 烟 - - - | 多 - 謝 - | 你 家 板 橙 | 坐 - 半 - | 天 - - - |
+}
+
+-> XieZhuren -> #
