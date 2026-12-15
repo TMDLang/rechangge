@@ -21,7 +21,7 @@ Usage:
     venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji/01_meizai_zhonghua
 
     # Recursive batch render of an entire collection or docs/ (skips up-to-date MP3s):
-    venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji --octave-shift -1 --reverb 0.4
+    venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji --reverb 0.4
     venv/bin/python scripts/render_diffsinger.py docs/ --force
 """
 

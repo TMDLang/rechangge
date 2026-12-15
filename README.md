@@ -96,12 +96,13 @@ venv/bin/python scripts/download_diffsinger_models.py --only vocoder --vocoder-p
    預設採跨平台整句 `pypinyin` 進行漢字轉拼音（macOS 與有安裝 `opencc` 時會自動先做繁轉簡以啟用詞組消歧義；若未安裝 `pypinyin` 則於 macOS fallback 至 CoreFoundation ICU），並套用 `scripts/pinyin_overrides.json` 處理文言破音字，產出 `<slug>_diffsinger.mp3`：
    ```sh
    venv/bin/python scripts/render_diffsinger.py docs/xingong_changgeji/01_meizai_zhonghua \
-     --octave-shift -1 --reverb 0.4
+     --reverb 0.4
    # 產出後重新產生歌曲頁面以顯示雙播放器：
    python3 scripts/generate_song_markdown.py docs/xingong_changgeji/01_meizai_zhonghua
    ```
+   - **多聲部合唱自動偵測與立體聲混音**：若主 `.tmd` 或 `*_piano.tmd` 內含 2 軌以上帶歌詞的聲部（如 SATB 四部合唱），腳本會自動逐軌合成、依合唱座席立體聲擺位並共用禮堂殘響混音（可用 `--part-voice`、`--part-gender`、`--part-gain` 個別微調，或以 `--no-multipart` 停用）。
    - **進階：搭配小麥注音（McBopomofoWeb）CLI 強化繁體破音字辨識（選用）**：若本機已安裝 [McBopomofoWeb](https://github.com/openvanilla/McBopomofoWeb) CLI（於該專案執行 `npm install && npm run build:cli && npm link` 使 `mcbopomofo` 位於 `PATH`，或設定環境變數 `MCBOPOMOFO_CLI=/path/to/McBopomofoWeb/output/cli/index.js`），`render_diffsinger.py` 在預設 `--pinyin-engine auto` 下會自動優先使用小麥注音詞庫轉拼音，無需修改任何程式碼。
-   - 常用微調參數：`--pinyin-engine`（`auto|mcbopomofo|pypinyin|icu`）、`--octave-shift`（八度偏移）、`--reverb`（禮堂殘響，預設 `0.35`）、`--gender`（音色共振峰 `-5..+5`）、`--expr`（唱腔表情 `0..1`）、`--steps`（擴散步數，預設 `20`）、`--voicebank`（指定聲庫）。
+   - 常用微調參數：`--pinyin-engine`（`auto|mcbopomofo|pypinyin|icu`）、`--octave-shift`（八度偏移，Qixuan 聲庫預設 `0` 即對應原譜音域，勿誤加 `-1`）、`--reverb`（禮堂殘響，預設 `0.35`）、`--gender`（音色共振峰 `-5..+5`）、`--expr`（唱腔表情 `0..1`）、`--steps`（擴散步數，預設 `20`）、`--voicebank`（指定聲庫）。
 4. **同步媒體至 Cloudflare R2**：
    設定 `R2_ACCESS_KEY_ID`、`R2_SECRET_ACCESS_KEY`、`R2_ENDPOINT` 後執行：
    ```sh
