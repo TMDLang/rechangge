@@ -28,6 +28,7 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("qingliang_geji_1936", "清涼歌集（1936）"),
     ("xingong_changgeji", "心工唱歌集（1937）"),
+    ("dazhong_jiuwang_1937", "大眾救亡歌集（1937）"),
     ("qingnianjun_geji", "青年軍歌集（1945）"),
 ]
 
@@ -44,6 +45,7 @@ COLLECTION_TITLES: dict[str, str] = {
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "qingliang_geji_1936": "《清涼歌集》",
     "xingong_changgeji": "《心工唱歌集》",
+    "dazhong_jiuwang_1937": "《大眾救亡歌集》",
     "qingnianjun_geji": "《青年軍歌集》",
 }
 
@@ -60,6 +62,7 @@ VOLUME_TITLES: dict[str, str] = {
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "qingliang_geji_1936": "全一冊（弘一法師作歌，劉質平等作曲，1936）",
     "xingong_changgeji": "全一冊（原名《學校唱歌集》，1937）",
+    "dazhong_jiuwang_1937": "全一冊（俞樹連編著，七七社發行、上海聯益書局總經售，1937）",
     "qingnianjun_geji": "青年軍人叢書第十五種（1945）",
 }
 
@@ -78,6 +81,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "changge_bisai_1933": "全一冊",
     "qingliang_geji_1936": "全一冊",
     "xingong_changgeji": "全一冊",
+    "dazhong_jiuwang_1937": "全一冊",
     "qingnianjun_geji": "全一冊",
 }
 
@@ -95,6 +99,7 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "changge_bisai_1933",
     "qingliang_geji_1936",
     "xingong_changgeji",
+    "dazhong_jiuwang_1937",
     "qingnianjun_geji",
 }
 
@@ -212,6 +217,12 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P003.jpg": "目次（一）：第 1–23 首（頁 1–36）。",
         "P004.jpg": "目次（二）：第 24–40 首（頁 38–65）。",
     },
+    "dazhong_jiuwang_1937": {
+        "P001.jpg": "封面：《大眾救亡歌集（附全面抗戰）》，總經售處上海聯益書局。",
+        "P002.jpg": "目錄：《大眾救亡歌曲集》全冊 36 首曲目總目（頁 1–38）。",
+        "P041.jpg": "版權頁：編著人俞樹連、發行者七七社、總經售處上海聯益書局（西安中山大街三八三號），每冊實價壹角，中華民國二十六年十一月初版。",
+        "P042.jpg": "封底（附早期讀者英文手寫練習與圖書館印記）。",
+    },
 }
 
 BOOK_INFO_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
@@ -228,6 +239,7 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingliang_geji_1936": "弘一法師作歌、劉質平等作曲《清涼歌集》（開明書店，民國二十五年十月初版）原書篆書封面、弘一上人肖像、夏丏尊序、目次、書目廣告與版權頁掃描（共 {img_count} 頁）。",
     "xingong_changgeji": "沈心工著《心工唱歌集》（原名《學校唱歌集》，民國二十六年三月出版）原書封面、吳稚暉序、黃自序、自序、目錄、各調長音階與鍵盤、版權頁與封底掃描（共 {img_count} 頁）。",
+    "dazhong_jiuwang_1937": "俞樹連編著《大眾救亡歌集（附全面抗戰）》（七七社發行、上海聯益書局總經售，民國二十六年十一月初版）原書封面、目錄、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingnianjun_geji": "軍事委員會全國知識青年志願從軍編練總監部印行《青年軍歌集》（青年軍人叢書第十五種，民國三十四年六月）封面、編輯大意與目次掃描（共 {img_count} 頁）。",
 }
 
@@ -292,6 +304,13 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "於民國二十六年（1937）三月由沈心工自印發行、文瑞印書館印刷、生活書店代售，前有吳稚暉序、黃今吾（黃自）序與著者自序，"
         "全書共收錄 82 首單聲部五線譜歌曲（上海圖書館藏本，索書號 `A541 212 0015 2099B`）。"
     ),
+    ("dazhong_jiuwang_1937", "dazhong_jiuwang_1937"): (
+        "《大眾救亡歌集》（附全面抗戰，目錄題《大眾救亡歌曲集》）由俞樹連編著、七七社發行、上海聯益書局（西安中山大街三八三號）總經售，"
+        "於中華民國二十六年（1937）十一月初版印行（正值七七事變與淞滬會戰爆發後全面抗戰初期）。"
+        "全書以簡譜鉛字排印，共收錄 36 首抗戰救亡歌曲，囊括聶耳（〈義勇軍進行曲〉、〈萬眾一心〉）、冼星海（〈戰歌〉、〈救國軍歌〉、〈熱血〉、〈青年進行曲〉、〈女性的吶喊〉、〈拉犁歌〉）、"
+        "任光（〈抗敵歌〉、〈大地行軍曲〉）、呂驥（〈保衛我們的祖國〉、〈中華民族不會亡〉、〈民眾救國歌〉、〈民族解放運動進行曲〉）、孫慎（〈救亡進行曲〉、〈前進〉）、"
+        "賀綠汀（〈全面抗戰〉）、孟波（〈犧牲已到最後關頭〉）、劉雪厂（〈幹！幹！幹！〉）、黎錦暉（〈向前快跑〉）與張寒暉（〈松花江上〉）等名家經典（國家圖書館藏本 `NLC416-16jh001878-81164`）。"
+    ),
     ("qingnianjun_geji", "qingnianjun_geji"): (
         "《青年軍歌集》（青年軍人叢書第十五種）於中華民國三十四年（1945）六月由軍事委員會全國知識青年志願從軍編練總監部印行，"
         "全書以簡譜印製，共收錄 40 首曲目，涵蓋中華民國國歌、國旗歌、二戰同盟國國歌、各軍校／軍種及青年遠征軍師團歌、抗戰愛國與激勵歌曲。"
@@ -322,6 +341,7 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "changge_bisai_1933": "曲次",
     "qingliang_geji_1936": "曲次",
     "xingong_changgeji": "曲次",
+    "dazhong_jiuwang_1937": "曲次",
     "qingnianjun_geji": "曲次",
 }
 
@@ -360,6 +380,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "xingong_changgeji": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "dazhong_jiuwang_1937": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "qingnianjun_geji": lambda _, parts: (

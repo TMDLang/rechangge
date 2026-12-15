@@ -1,0 +1,42 @@
+X:1
+T:救亡進行曲
+M:2/4
+L:1/16
+Q:1/4=116
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mf! z4 z2 D D | G4 z2 D D | G4 z2 D D | G4 B,4 |
+D4 z2 B c | d4 z2 B c | d4 z2 B c | d4 B4 |
+G4 z4 || G3 G D3 D | G4 z4 | B3 B G3 G |
+w: * | 工 農 兵 學 | 商 | 一 齊 來 救
+B4 z4 | c3 c B2 A A | G4 D4 | B8 |
+w: 亡 | 拿 起 我 們 的 | 武 器 | 刀
+A4 z4 | D6 D2 | E3 E G3 G | d8 |
+w: 槍 | 走 出 | 工 廠 田 莊 | 課
+B4 z2 B2 | d3 c B3 A | G4 D4 | B4 A4 |
+w: 堂 到 | 前 線 去 吧 | 走 上 | 民 族
+!ff! d4 B3 B | A8 | G4 z4 | !mf! G3 G D3 D |
+w: 解 放 的 | 戰 | 場 | 脚 步 和 着
+G4 G4 | D3 D B,3 B, | D4 D4 | G4 G3 G |
+w: 脚 步 | 臂 膀 和 着 | 臂 膀 | 我 們 的
+D4 D3 D | B2 B2 A4 | d4 z4 | e4 c2 B2 |
+w: 隊 伍 是 | 廣 大 强 | 壯 | 全 世 界
+d4 B2 A2 | G4 D3 G | B2 A2 z2 B2 | d6 G2 |
+w: 被 壓 迫 | 兄 弟 底 | 鬥 爭 是 | 朝 着
+e4 d4 | c4 B4 | A4 z4 | D3 D B,3 D |
+w: 一 個 | 方 _ | 向 | 千 萬 人 的
+G4 G4 | A4 G3 A | B4 c4 | c3 B A3 B |
+w: 聲 音 | 高 呼 着 | 反 抗 | 千 萬 人 的
+d4 D3 G | e4 d4 | c4 c2 B2 | A8 |
+w: 歌 聲 爲 | 革 命 | 鬥 爭 而 | 歌
+d4 z4 | !f! G4 G3 G | c4 c4 | B4 A3 B |
+w: 唱 | 我 們 要 | 建 設 | 大 衆 的
+d4 B4 | e3 d c3 B | A4 A4 | B6 A2 |
+w: 國 防 | 大 衆 起 來 | 武 裝 | 打 倒
+G2 G2 A2 A2 | B3 A G2 E2 | !ff! d4 z2 d2 | e3 d c3 B |
+w: 漢 奸 走 狗 | 槍 口 朝 外 | 向 要 | 收 復 失 地
+d3 c B3 A | G2 F2 G4 | A4 z2 D2 | B3 A G3 A |
+w: 打 倒 陰 險 | 帝 國 主 | 義 把 | 舊 世 界 的
+B4 A4 | !ff! d8 | G4 z4 |]
+w: 强 盜 | 殺 | 光
