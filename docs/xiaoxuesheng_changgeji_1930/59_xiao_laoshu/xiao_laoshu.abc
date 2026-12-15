@@ -6,9 +6,9 @@ Q:1/4=104
 K:F
 V:V1 name="Piano" snm="Pia"
 [V:V1]
-G4 F2 D2 | F8 | c4 G2 A2 | A8 |
+G4 F2 D2 | F8 | c4 G2 c2 | G8 |
 w: 小 老 _ | 鼠 | 上 燈 _ | 台
-c4 G2 A2 | A4 G2 F2 | A4 G2 F2 | c8 |
+c4 G2 c2 | G4 F2 D2 | G4 F2 D2 | c8 |
 w: 偷 油 _ | 吃 _ _ | 不 下 _ | 來
 c4 A2 G2 | F8 | G2 A2 G2 F2 | C8 |
 w: 小 弟 _ | 弟 | 抱 _ 貓 _ | 來

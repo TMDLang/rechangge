@@ -67,8 +67,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](hehexiao.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMTREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6HGgfE5KRn5-ihKXlpbC04lbgej5mokKWlpcirYKhgYWXPa2Cm5cNib6JnYgrc-3r3jR0Pp-z6yXPYueTpj9tKf7cUPjy5mbn85Y_3zlLrDpjxu6nm7of7p2x_Mp859O2fhsbc_L2W2PG7rf7-l5uaBRwdgUyHiyo-vZ1u1Pe6Y_m7bh2ewdTzc2AAVBIajwtGPu886O93v6gTxThSc7OoE8JS4ufS0FW2oBLgUFhccNE57N3vR89roXq1Y9m9H3uGEiWLR599P2XS9mTsXlwacTOoAhgNuHHaR57P2eTqRQAWl-2tsF5ALFHzc0QV30YtX-Zw3LX3S0P-vufTFzPtBpbgpPlywHCoO1NLycCREGGQWMJgWgMqCEM0TgaesKoD8VDM0UgC5-vh7kmpfzNz-dP1_B2eRRw2QXU5A9sABZ2_Ni5TyQjmnt0AB50dzzfG7Dyz2TgfqedU4GsSfuARnb2fuyqevF1g1AEWBygaQbqJOfzel42jrpZUPjs46JT-dMBqKXS4AppufZjPlw8Rcb257u3PdyITDUIHq69z_Z0ftkVxvI7LkTgL4CkkD287WdQPazOc1AnU_beoEWvti-Hqrn6fIuEFq2E4ieTZn5rLP7ZWMfSP-S5U_XbXuxrBtoHLrbKE88UKCgpc_F5ZGakRoBLA2sAjIT8_IdagxqqkGWKNhYaNmBGTUKpgq6CiZA0hhIg2CNghGQNAaShnARZDUgDFFjFg9UYhoPUwU2z6cGFCNALjDYgSQwXuCGAGMHIT5xD1wcGFMgkaYuIAkMPriaGgVQNtcFZXk4CbEI5vJ4kBPMQa4AOQeEa8DOA7FAToY53gyL40EY7kGY04EJA2RV6ySQgxoagSQwJUAcOQfkeAgJTCwIT82Yj0MHMAGBZHbuA8ksBLFRHY8UpFQJdmACBXKBaRRE7oLbpwBMpmBxUJBC2BBxYMKFiwOTL9wXQB1tIDMgUQFMzBgup3qwAzMJyHoIuWwnnAR6aspMkPM6u0GB2NiH8NSS5SBV67aBnLgMJAvxMu40U8vFpWunAMsPCkC2MhcA)]
-- [鋼琴伴奏 TMD 檔案](hehexiao_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMTREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUAZLPScnIz09R4tLSUng6cSsQPV8z8f2ejpfde55P2PJkz5anS_ufd3a839OpoKXFpWirYGhgwWVvq-DGZWOib2IHMu_59hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AW28nFD19MN_U_X7ng-Zf7TKRufre15ObvtcUP3-z09Lxc0KhibAhlPdnQ927r9ac_0Z9M2PJu94-nGBqAgKEwVnnbMBTuhH8gzVXiyoxPIU-Li0tdSsKUW4FJQUHjcMOHZ7E3PZ697sWrVsxl9jxsmgkWbdwM9CJSAiGINGqDfQUoVFJ72b37W2a2gEQCKmSAPTYWn-xc8Xb_s6cSO5_37nvbNf7F2zpMdu59N7366r_tFRzswHF6snAf05tPtyxD6fID6Xrb2Ptm99NmW3c_2TnyxZ-rT_auf7Ox-2joJqOPppJ4XjZsg1j9uaAJZTLn_oUBBS5-LyyM1IzUCmMStoL5wqDGoqQb7z8ZCyw7MqFEwVdBVMAGSxkAaBGsUjICkMZA0hIsgqwFhiBqzeKAS03iYKrB5PjUKL5p7gNzncxuA5Ms9k-GGPOsEsaHiE_fAxZ929oJEmrqA5IutG-BqahSACRhIA1MynIRYBHN5PMgJ5iBXgJwDwjVg54FYICfDHG-GxfEgDPcgzOnP5nSArGqdBHJQQyOQfNYBcgLQkXNAjoeQL5e0Ijw1Yz4OHS82toFkdu4DySwEsVEdjxSkVAn2Z937gdwnO0CB-WQX3D6Fp3MngMVBQQphQ8Sfr-2Eiz-b0wz3BVBHG8gMSFS82L4ew-VUD_any0FxDyWX7YSTQE9NmQlyHjBHAQOxsQ_hqSXLQarWbQM5cRlIFuJl3GmmFj07-CBnBxN4djCMB3nQGEyC_ApmQATRJY3iFUxATAgXHjpQ5ShaYAaYAIWBemBcVOMH1AXa4BQFDiddOwVYUCkA2cpcAA)]
+- [主旋律 TMD 檔案](hehexiao.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMTREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6HGgfE5KRn5-ihKXlpbC04lbgej5mokKWlpcirYKhgYWXPa2Cm5cNib6JnYgrc-3r3jR0Pp-z6yXPYueTpj9tKf7cUPjy5mbn85Y_3zlLrDpjxu6nm7of7p2x_Mp859O2fhsbc_L2W2PG7rf7-l5uaBRwdgUyHiyo-vZ1u1Pe6Y_m7bh2ewdTzc2AAVBIajwtGPu886O93v6gTxThSc7OoE8JS4ufS0FW2oBLgUFhccNE57N3vR89roXq1Y9m9H3uGEiWLR599P2XS9mTsXlwacTOoAhgNuHHaR57P2eTqRQAWl-2tsF5ALFHzc0QV30YtX-Zw3LX3S0P-vufTFzPtBpbgpPlywHCoO1NLycCREGGQWMJgWgMqCEM0TgaesKoD8VDM0UgC5-vh7kmpfzNz-dP1_B2eRRw2QXU5A9sABZ2_Ni5TyQjmnt0AB50dzzfG7Dyz2TgfqedU4GsSfuARnb2fuyqevF1g1AEWBygaQbqJOfzel42jrpZUPjs46JT-dMBqKXS4AppufZjPlw8Rcb257u3PdyITDUIHq69z_Z0ftkVxvI7LkTgL4CkkD287WdQPazOc1AnU_beoEWvti-Hqrn6fIuEFq2E4ieTZn5rLP7ZWMfSP-S5U_XbXuxrBtoHLrbKE88UKCgpc_F5ZGakRoBLA2sAjIT8_IdagxqqkGWKNhYaNmBGTUKpgq6CiZA0hhIg2CNghGQNAaShnARZDUgDFFjFg9UYhoPUwU2z6cGFCNALjDYgSQwXuCGAGMHIT5xD1wcGFMgkaYuIAkMPriaGgVQNtcFZXk4CbEI5vJ4kBPMQa4AOQeEa8DOA7FAToY53gzueBMkD-oiPAhzOjBhgKxqnQRyUEMjkASmBIgj54AcDyGBiQXhqRnzcegAJiCQzM59IJmFIDaq45GClCrBDkygQC4wjYLIXXD7FIDJFCwOClIIGyIOTLhwcWDyhfsCqKMNZAYkKoCJGcPlVA92YCYBWQ8hl-2Ek0BPTZkJcl5nNygQG_sQnlqyHKRq3TaQE5eBZCFexp1marm4dO0UYPlBAchW5gIA)]
+- [鋼琴伴奏 TMD 檔案](hehexiao_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMTREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUAZLPScnIz09R4tLSUng6cSsQPV8z8f2ejpfde55P2PJkz5anS_ufd3a839OpoKXFpWirYGhgwWVvq-DGZWOib2IHMu_59hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AW28nFD19MN_U_X7ng-Zf7TKRufre15ObvtcUP3-z09Lxc0KhibAhlPdnQ927r9ac_0Z9M2PJu94-nGBqAgKEwVnnbMBTuhH8gzVXiyoxPIU-Li0tdSsKUW4FJQUHjcMOHZ7E3PZ697sWrVsxl9jxsmgkWbdwM9CJSAiGINGqDfQUoVFJ72b37W2a2gEQCKmSAPTYWn-xc8Xb_s6cSO5_37nvbNf7F2zpMdu59N7366r_tFRzswHF6snAf05tPtyxD6fID6Xrb2Ptm99NmW3c_2TnyxZ-rT_auf7Ox-2joJqOPppJ4XjZsg1j9uaAJZTLn_oUBBS5-LyyM1IzUCmMStoL5wqDGoqQb7z8ZCyw7MqFEwVdBVMAGSxkAaBGsUjICkMZA0hIsgqwFhiBqzeKAS03iYKrB5PjUKL5p7gNzncxuA5Ms9k-GGPOsEsaHiE_fAxZ929oJEmrqA5IutG-BqahSACRhIA1MynIRYBHN5PMgJ5iBXgJwDwjVg54FYICfDHG8Gd7wJkgd1ER6EOf3ZnA6QVa2TQA5qaASSzzpATgA6cg7I8RDy5ZJWhKdmzMeh48XGNpDMzn0gmYUgNqrjkYKUKsH-rHs_kPtkBygwn-yC26fwdO4EsDgoSCFsiPjztZ1w8WdzmuG-AOpoA5kBiYoX29djuJzqwf50OSjuoeSynXAS6KkpM0HOA-YoYCA29iE8tWQ5SNW6bSAnLgPJQryMO83UomcHH-TsYALPDobxIA8ag0mQX8EMiCC6pFG8ggmICeHCQweqHEULzAAToDBQD5ALJOGKobID6gJtcIoCh5OunQIsqBSAbGUuAA)]
 
 ## 分析
 
@@ -85,15 +85,15 @@ tmd_source:
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      HeheXiao (35.6s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       C 大調（純淨自然大調，未偵測到可信轉調）
-   - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
+🗝  調性診斷：       C 調性不明確（流行色彩大調，未偵測到可信轉調）
+   - 風格氣質:    流行大調（略帶和弦色彩音與裝飾副屬和弦）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  C, G, A, F, D
-   - 調性數值:    C 大調 [相關度: 0.81, 穩定度: Moderate, 自然音純度: 95.3%]
-   - 候選調性 (K-S): C 大調 (0.81), F 大調 (0.73), A 小調 (0.69)
+   - 核心骨幹音:  C, A, G, F, A#
+   - 調性數值:    C 調性不明確 [相關度: 0.78, 穩定度: Ambiguous, 自然音純度: 92.2%]
+   - 候選調性 (K-S): C 大調 (0.78), F 大調 (0.78), A 小調 (0.70)
    - 五度圈歷程:   +0
    - 各段落調性細節:
-     • [HeheXiao #1]: C 大調 (r: 0.81, 自然音純度: 95.3%, 調外音: A#)
+     • [HeheXiao #1]: C 調性不明確 (r: 0.78, 自然音純度: 92.2%, 調外音: A#)
 
   [ 五度圈游移軌跡 ]
               [C ]*
@@ -113,10 +113,10 @@ tmd_source:
      E  : █                          1.6%
      F  : ██████████████            15.6%
      F# :                            0.0%
-     G  : █████████████████████     23.4%
+     G  : ██████████████████        20.3%
      G# :                            0.0%
      A  : █████████████████████     23.4%
-     A# : ████                       4.7%
+     A# : ███████                    7.8%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：

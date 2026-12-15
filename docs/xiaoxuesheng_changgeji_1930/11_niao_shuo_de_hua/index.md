@@ -68,8 +68,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](niao_shuo_de_hua.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwNERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzEHoaAkIxXob6B8TkpRKlCjlpbCy81LX6xa9XxWy4uVGxW0tLgUbRUszbjsbRXcuWxM9E3sQHqfb1_xoqH1_Z5ZL3sWPZ0w-2lP9-OGxpczNz-dsf75yl1g4x83dD3d0P907Y7nU-Y_nbLx2dqel7PbHjd0v9_T8WRH17Ot25_2TH82bcOz2Tuebmx4v6cHFHAKTzvmPu_seL-nH8gzVXiyoxPM6wRKv1zQqAAKQC59LQVbagEuBQWFxw0Tns3e9Hz2OqCnn83oe9wwESzavPtp-64XM6fi8uPTCR3AQKCJJx83NEGd8GLV_mcNy190tD_r7n0xcz7QLe4KT5csBwqDLWh42tsOFgbpBUaNAlAZUMIZIvC0dQXQYwpGhgpAJz5fD7L-5fzNT-fPV3AxedQw2dUU2R6Q14HGP5s648mubqCdT1snPV-99MX0uS8WTgb6CmgQUDvQkKdL-19snPB0fQ_QnqcTVj_tbXzauvZpRxvQ5Odrlr3YPvFp_1Kge1_ObHm5e96TXT1wqedbm56tXQR1Wd_8px1djxt6nq-e-Xxuw-OGXiAb5J2FXUB7gdznazuf7J_7fOpMkMq100EOhUXV2p4XK-eBvDatHRpVTyc2QND7PY1Pdu162bwX5J2OiU929D6d0Pm0YyXI402Ln81YDxR8NmfNk31toMTduOnZhsVAqSd7Fzxr6HvRvPdp_2qIrpcNM5-tWPx06p73e-aDLACpAGpeu_DptDlAFUDNQG0gpfv2QzwA0rN49vs9s582zHjesg2o_sWKvqd9a4Fq4CqBaoCKn85ZATT9xeKF0LAHyr1Y1gjU_HTCRCD76bptT3asBZsF0ga0CSjydMNGkPUrdj6bNxfi3qcNIBNBgm0Ia4AWAD3xYttUIPfl7EVAjQhrgAng2Zzup_3AdAnS_2LrBpAisDXA5ARUCvQcxH9ABBR8sW4yyDVAa2CRAkncYGugIi8bu551bIJaQHlWhAIFLX0uLj9g0RqcUZrvkupRmmgVkJmYl-9QY1BTDbJJwcbQTMsOzKpRMFTQBUMjKG0MpWGwBiwDEgXRINVm8VCGKYgBUQMWA0GQOEghzDi4MWDrfGpASQ0qhI2FsBWYDIE0MCUCSWBiBJLA4ASSwDgC6ZjQCSI7VsLVA5MnlA2MVBgLrAPVGVBvmyJ5CkTDggHV2yAI9hqK35H8DRM3BwmhSmL4HJhvQO7f1wYkgckS5K_GTSBXboC5HMn3exfA_NDQB1IJDgdg9oL7ChIOUL83zISpXgEzC5j3MByCFOUwf5uAnAxVAIt6kAojIM8EJZQwQwdZvxlUBsRH8TXEJ5A4AeYPkMumzYH7AgQhYQExFiQKzJcKwHyuACwVkHwJzGoYjgCWFSD9LduAJMQeYKEBsqFvLVQNwha472E-A7kY5FrMBI8cPrBwgUU0iF2DoccYKA8JM4hKRJxD_QPyB8hPwMIL5BdwfAHLFgyrIe4FlmcoPgaWbHC_AEsakG93gHwIjHmMUAGpAoUoSB2w2IOF_IqdyGGAntqRfQxiQzM0SiaHhBvEj2BZYCZCT-twXbAEgwiIeXPR1EIiDFhAgtjAIIIlEqDaNkQkIiIQFISgbAAsnsGiwAIaHhw1WAITWGCD9M_pBrH7QSRKMkApsWCxjMwHKzEECoMiFjmHo8YYSgmAHJZwQbSsAILA2gPKQvgPEZXAhL1kOdhnoAwDwpAsA_YVnIVwArCqgZsECU9IeMGL14VdILJ1Elb_ozgcj99QSze4LszEBIMGMBXwon_KRjQlwPoQw1Ls7gZWlRgqgXUnQatrubh07RRQakMFoIAyFwA)]
-- [鋼琴伴奏 TMD 檔案](niao_shuo_de_hua_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwNERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5iDUFCSAdQBks9JKUoFmq2lpfBy89IXq1Y9n9XyYuXG93s6XnbveT5hy5M9W54u7X_e2fF-T6eClhaXoq2CpRmXva2CO5eNib6JHcjA59tXvGhofb9n1sueRU8nzH7a0_24ofHlzM1PZ6x_vnIX2M7HDV1PN_Q_Xbvj-ZT5T6dsfLa25-XstscN3UB7nuzoerZ1-9Oe6c-mbXg2e8fTjQ3v9_SAglLhacdcsMX9QJ6pwpMdnRBnAKVfLmhUAAUpl76Wgi21AJeCgsLjhgnPZm96PnsdMCSezeh73DARLNq8G-hHoAREFGvgAL0PUqqg8LR_87PObgWNAFDsBHloKjzdv-Dp-mVPJ3Y879_3tG_-i7VznuzY_Wx699N93S862oFB8WLlPKCfnm5fhtDnA9T3ZPfSZ7tWP9u75NnWxmezFj3Z2a3grvB0yfIXq_Y_7Wh7sXzx00k9T_csA5kxf-PTPf0Q7pNdS172rIe4DGjqi6Xrn3XOAIY9MHafrpgMRC8bJz_Z1waM5uerl77YtvjFqnnPNix-3NAEcj3lgQgFClr6XFx-wGwSnFGa75LqUZpoBQ0PhxqDmmpwSNkYmmnZgVk1CoYKumBoBKWNoTQM1oBlQKIgGqTaLB7KMAUxIGrAYiAIEgcphBkHNwZsnU-NwtOJDVAhbCyErU927QLSL5v3Aklg5APJZx0TgeSTHb0gHRM6QWTHSrj6l02LoexnM9bDWGAdqM6AetsUyVMgGhYMqN4GQbDXUPyO5G-YuDlICFUSw-fP5qwBuX9fG5AEJgKQvxo3gVy5AeZyJN_vXQDzQ0MfSCU4HJ72r4b7ChIOUL83zISpXgEz6-nUPRgOQYpymL9NQE6GKoBFPUiFEZBnghJKmKGDrN8MKgPio_ga4hNInDxbuxDksmlz4L4AQUhYQIwFiT7Zt1_h-eqZCs_nNiD58uXi2RiOeNowA6S_ZRuQhNjzYgUotJ72rYWqQdgC9z3MZyAXg1yLmeCRwwcWLrCIBrFrMPQYA-UhYQZRiYhzqH9A_gD56emcFSC_gOPrxWJQaKBaDXHvi2WNKD5-OgEkCpF7ug7s2x0gHwJjHiNUQKpAIQpS93TDRljIr9iJHAboqR3ZxyA2NEOjZHJIuEH8CJYFZiL0tA7XBUswiICYNxdNLSTCnjaAEzMwiGCJBKi2DRGJiAgEBSEoG7zYNhUs-nL2Inhw1GAJTGDJC9I_pxvE7geRKMkApcSCxTIyH6zEECgMiljkHI4aYyglAHJYwgXRsgIIvti6AcpC-A8RlcCEvWQ52GegDAPCkCwD9hWchXDCi3WT4SZBwhMSXvDidWEXiGydhNX_KA7H4zfU0g2uCzMxwaABTAW86J-yEU0JsArGsBS7u182gtioKp91gIpP_FbXYq0MfZArQxNEXRivYByvDfQjnAFK4_FAz8ZrG8UjM4FhE69gEq8NDBRkUTzmYFWPbjossLAbAWeiGGEC5JgBOUBZJCbMHLi12MwhZDYetwCtAXK1jfH7B80ghCYEC5coYZNAwkguQvI8ipOQXW8ASRG6dgooiUIBKKDMBQA)]
+- [主旋律 TMD 檔案](niao_shuo_de_hua.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwNERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzEHoaAkIxXob6B8TkpRKlCjlpbCy81LX6xa9XxWy4uVGxW0tLgUbRUszbjsbRXcuWxM9E3sQHqfb1_xoqH1_Z5ZL3sWPZ0w-2lP9-OGxpczNz-dsf75yl1g4x83dD3d0P907Y7nU-Y_nbLx2dqel7PbHjd0v9_T8WRH17Ot25_2TH82bcOz2Tuebmx4v6cHFHAKTzvmPu_seL-nH8gzVXiyoxPM6wRKv1zQqAAKQC59LQVbagEuBQWFxw0Tns3e9Hz2OqCnn83oe9wwESzavPtp-64XM6fi8uPTCR3AQKCJJx83NEGd8GLV_mcNy190tD_r7n0xcz7QLe4KT5csBwqDLWh42tsOFgbpBUaNAlAZUMIZIvC0dQXQYwpGhgpAJz5fD7L-5fzNT-fPV3AxedQw2dUU2R6Q14HGP5s648mubqCdT1snPV-99MX0uS8WTgb6CmgQUDvQkKdL-19snPB0fQ_QnqcTVj_tbXzauvZpRxvQ5Odrlr3YPvFp_1Kge1_ObHm5e96TXT1wqedbm56tXQR1Wd_8px1djxt6nq-e-Xxuw-OGXiAb5J2FXUB7gdznazuf7J_7fOpMkMq100EOhUXV2p4XK-eBvDatHRpVTyc2QND7PY1Pdu162bwX5J2OiU929D6d0Pm0YyXI402Ln81YDxR8NmfNk31toMTduOnZhsVAqSd7Fzxr6HvRvPdp_2qIrpcNM5-tWPx06p73e-aDLACpAGpeu_DptDlAFUDNQG0gpfv2QzwA0rN49vs9s582zHjesg2o_sWKvqd9a4Fq4CqBaoCKn85ZATT9xeKF0LAHyr1Y1gjU_HTCRCD76bptT3asBZsF0ga0CSjydMNGkPUrdj6bNxfi3qcNIBNBgm0Ia4AWAD3xYttUIPfl7EVAjQhrgAng2Zzup_3AdAnS_2LrBpAisDXA5ARUCvQcxH9ABBR8sW4yyDVAa2CRAkncYGugIi8bu551bIJaQHlWhAIFLX0uLj9g0RqcUZrvkupRmmgVkJmYl-9QY1BTDbJJwcbQTMsOzKpRMFTQBUMjKG0MpWGwBiwDEgXRINVm8VCGKYgBUQMWA0GQOEghzDi4MWDrfGpASQ0qhI2FsBWYDIE0MCUCSWBiBJLA4ASSwDgC6ZjQCSI7VsLVA5MnlA2MVBgLrAPVGVBvmyJ5CkTDggHV2yAI9hrM7-YgDtyzEEWo4vBAwfA5MN-A3L-vDUgCkyXIX42bQK7cAHM5ku_3LoD5oaEPpBIcDsDsBfcVJBygfm-YCVO9AmYWMO9hOAQpymH-NgE5GaoAFvUgFUZAnglKKGGGDrJ-M6gMiI_ia4hPIHECzB8gl02bA_cFCELCAmIsSBSYLxWA-VwBWCog-RKY1TAcASwrQPpbtgFJiD3AQgNkQ99aqBqELXDfw3wGcjHItZgJHjl8YOECi2gQXYOhxxgoDgkzqAp4nEP9A_IHyE_AwgvkF3B8AcsWDKsh7gWWZyg-BpZscL8ASxqQb3eAfAiMeYxQAakChShIHbDYg4X8ip3IYYCe2pF9DGJDMzRKJof4zxCsBiwLzEToaR2uC5ZgEAExby6aWkiEAQtIEBsYRLBEAlTbhohERASCghCUDYDFM1gUWEDDg6MGS2ACC2yQ_jndIHY_iERJBrjKPbjL4R4GiaDme0R8oeR_5JCEC6JlBBAE1h1QFsJ3iIgEJusly8H-AmUXEIZkGLCf4CyEE4AVDdwkSGhCQgteuC7sApGtk5B9D_cKisPx-A21bIPrwkxKMGgAUwEv-KdsRFMCrA0xLMXubmBFiaESWHMStLqWi0vXTgGlLlQACihzAQA)]
+- [鋼琴伴奏 TMD 檔案](niao_shuo_de_hua_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwNERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5iDUFCSAdQBks9JKUoFmq2lpfBy89IXq1Y9n9XyYuXG93s6XnbveT5hy5M9W54u7X_e2fF-T6eClhaXoq2CpRmXva2CO5eNib6JHcjA59tXvGhofb9n1sueRU8nzH7a0_24ofHlzM1PZ6x_vnIX2M7HDV1PN_Q_Xbvj-ZT5T6dsfLa25-XstscN3UB7nuzoerZ1-9Oe6c-mbXg2e8fTjQ3v9_SAglLhacdcsMX9QJ6pwpMdnRBnAKVfLmhUAAUpl76Wgi21AJeCgsLjhgnPZm96PnsdMCSezeh73DARLNq8G-hHoAREFGvgAL0PUqqg8LR_87PObgWNAFDsBHloKjzdv-Dp-mVPJ3Y879_3tG_-i7VznuzY_Wx699N93S862oFB8WLlPKCfnm5fhtDnA9T3ZPfSZ7tWP9u75NnWxmezFj3Z2a3grvB0yfIXq_Y_7Wh7sXzx00k9T_csA5kxf-PTPf0Q7pNdS172rIe4DGjqi6Xrn3XOAIY9MHafrpgMRC8bJz_Z1waM5uerl77YtvjFqnnPNix-3NAEcj3lgQgFClr6XFx-wGwSnFGa75LqUZpoBQ0PhxqDmmpwSNkYmmnZgVk1CoYKumBoBKWNoTQM1oBlQKIgGqTaLB7KMAUxIGrAYiAIEgcphBkHNwZsnU-NwtOJDVAhbCyErU927QLSL5v3Aklg5APJZx0TgeSTHb0gHRM6QWTHSrj6l02LoexnM9bDWGAdqM6AetsUyVMgGhYMqN4GQbDXYH43B3HgnoUoQhWHBwqGz5_NWQNy_742IAlMBCB_NW4CuXIDzOVIvt-7AOaHhj6QSnA4PO1fDfcVJBygfm-YCVO9AmbW06l7MByCFOUwf5uAnAxVAIt6kAojIM8EJZQwQwdZvxlUBsRH8TXEJ5A4ebZ2Ichl0-bAfQGCkLCAGAsSfbJvv8Lz1TMVns9tQPLly8WzMRzxtGEGSH_LNiAJsefFClBoPe1bC1WDsAXue5jPQC4GuRYzwSOHDyxcYBENomsw9BgDxSFhBlUBj3Oof0D-APnp6ZwVIL-A4-vFYlBooFoNce-LZY0oPn46ASQKkXu6DuzbHSAfAmMeI1RAqkAhClL3dMNGWMiv2IkcBuipHdnHIDY0Q6Nkcoj_DMFqwLLATISe1uG6YAkGERDz5qKphUTY0wZwYgYGESyRANW2ISIREYGgIARlgxfbpoJFX85eBA-OGiyBCSx5QfrndIPY_SASJRngKvfgLod7GCSCmu8R8YWS_5FDEi6IlhFA8MXWDVAWwneIiAQm6yXLwf4CZRcQhmQYsJ_gLIQTXqybDDcJEpqQ0IIXrgu7QGTrJGTfw72C4nA8fkMt2-C6MJMSDBrAVMAL_ikb0ZQAK2AMS7G7-2UjiI2q8lkHqPDEb3Ut1qrQB7kqNEHUhPEKxvHaQD_CGaAUHg_0bLy2UTwyExg28Qom8drAQEEWxWMOXL0ZUL1hvLYxFsNhYYXdBDgTxR0mQA7QSG2gLBITZg7cVmzmEDIbj1tAngApxeMZIkwBMkkzBGYtkhlInkYJF2T7DCAJQddOASUtKAAFlLkA)]
 
 ## 分析
 
@@ -89,12 +89,12 @@ tmd_source:
 🗝  調性診斷：       G 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  G, A, B, D, E
-   - 調性數值:    G 大調 [相關度: 0.84, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): G 大調 (0.84), E 小調 (0.71), D 大調 (0.67)
+   - 核心骨幹音:  G, A, B, E, D
+   - 調性數值:    G 大調 [相關度: 0.79, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G 大調 (0.79), D 大調 (0.68), E 小調 (0.67)
    - 五度圈歷程:   +1
    - 各段落調性細節:
-     • [NiaoShuoDeHua #1]: G 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [NiaoShuoDeHua #1]: G 大調 (r: 0.79, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -107,18 +107,18 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ████                       3.9%
+     C  : ████                       3.6%
      C# :                            0.0%
-     D  : ████████████              13.0%
+     D  : ███████████               11.7%
      D# :                            0.0%
-     E  : ████████████              13.0%
+     E  : ████████████              12.0%
      F  :                            0.0%
-     F# : ██████                     6.0%
-     G  : ████████████████████████  25.3%
+     F# : ██████                     6.6%
+     G  : ████████████████████████  24.7%
      G# :                            0.0%
-     A  : ███████████████████       19.9%
+     A  : ██████████████████████    22.9%
      A# :                            0.0%
-     B  : ██████████████████        19.0%
+     B  : ██████████████████        18.4%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : D4 – E5 (14 個半音 / 1.2 個八度, 116 個音符)

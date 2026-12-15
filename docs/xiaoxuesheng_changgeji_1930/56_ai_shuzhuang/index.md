@@ -66,8 +66,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](ai_shuzhuang.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMzBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PGUxMycyviczDSg_VpaCs9aZj9btPnpsrkKWlpcirYKhgYmXPa2Cs5cNsb6JnYgvc-3r3jR0Pp-z6yXPYueTpj9tKf7cUPjy5mbn85Y_3zlLrDxjxu6nm7of7p2x_Mp859O2fhsbc_L2W2PG7rf7-l5uaBRwcQMyHiyo-vZ1u1Pe6Y_m7bh2ewdTzc2AAVBQajwtGPu886O93v6gTxThSc7OoE8JS4ufS0FW2oBLgUFhccNE57N3vR89roXq1Y9m9H3uGEiWLR599P2XS9mTsXlwacTOoAhgNuHHaR57P2eTnioAIW6n_Z2PW5ogrrkxar9zxqWv-hof9bd-2LmfKCTnBWeLlkOFAba87xl4dPe9pcze1-smAGWBBkEjCQFoGIg6-mejS-2blcwhHA7HGp0DWsgap62rgB6XMHQSAHohefrgc7reNq_7OmE1RAtMEGwu-Zvfjp_voKzyaOGyc6mIIfBQm5tz4uV80AmTWuHhtzTJateztz7tLUTiJ63Ln86Z8WzuRufTdsJsnHdNhBauvlp6yR4AoN6E-ifp8snPOvZ-7Sh-_nsJS_39b5cvRuUPnb1gMT7Jz3d0PuyfeLLzZuftm-A6nk2Z-6THb1PG2eBzF4y51kr0LdbwWmq8-WCyS96tr1cvP7p_pnP1u161r7t6fKJT1fMgOqkPOlAgYKWPheXY2ZwRmlVRimwBLAKyEzMyweHcjXIIgUbCy07MKNGwUBBF4yNFUwUasBiPghBYLApAMMNKAFVbQoUBGFjBSMgzxDIAmEEzxiIjYAsuEnA8AaZAyaBAa8ADHmgUmDgA_nA8AfJrdsGxkC1SzeD1U4CybXMVgBGBarNIGgMZEF4Jig2w-XgNgOLCYgwMBYVgNEFsrdnL4jf0A1yzewlCsAIBYoC4xSqEhivEJUwWyF2QP2E5gbDOCjXFMSE2wtMFSA7NvQCSWDaUAAmDpDf2jdAVQPTBzAvgewFphG4C-coABMKNt8ag3mmYJYRim9BEYTw7Z6tMD_s6FQAJjSgQmBaUwAmNgVgalMAJjcFYHoD-m4iyOYVM1AMqeXi0rVTQEoxCkCuMhcA)]
-- [鋼琴伴奏 TMD 檔案](ai_shuzhuang_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMzBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWSmJlTGZ-TmQa0XEtL4VnL7GeLNj9dNvf9no6X3XueT9jyZM-Wp0v7n3d2vN_TqaClxaVoq2BoYMJlb6vgzGVjrG9iBzLw-fYVLxpa3--Z9bJn0dMJs5_2dD9uaHw5c_PTGeufr9wFtvNxQ9fTDf1P1-54PmX-0ykbn63teTm77XFD9_s9PS8XNCqYmAEZT3Z0Pdu6_WnP9GfTNjybvePpxgagIChQFZ52zAU7oR_IM1V4sqMTyFPi4tLXUrClFuBSUFB43DDh2exNz2eve7Fq1bMZfY8bJoJFm3cDPQiUgIhiDRqg30FKFRSe9m9-1tmtoBEAipogD02Fp_sXPF2_7OnEjuf9-572zX-xds6THbufTe9-uq_7RUc7MBxerJwH9ObT7csQ-nyA-p7sXvpiz9Sn-1cDffusu_fp2glP50x-0TEP6I6ne_qfTup50bgJ4oLHDU0guykPAihQ0NLn4nLMDM4orcooBaYsK6hfHGp0DWuqwd60sdCyAzNqFAwUdMHYWMFEoQYs5oMQfLpklcLLmXuBElDVpkBBEDZWMALyDIEsEEbwjIHYCMiCm_S0tRNkDph83rpc4emcFUClz-ZuBPKfTdsJklu3DYyBapduBqudBJJrma0ATMqoNoOgMZAF4Zmg2AyXg9u8bC5U-OkSoL3LJ4Ds7dkL4jd0g1wze4nCy329QNGXq3dDVT7Z1QNRCbMVYgfUT2huMIyDck1BTLi9z_pB7n-6oRdIvmyfqPByM9AXCk_bN0BVP5szF5gDQPY-bZwFd-EchWetPdh8awzmmYJZRii-BUUQwrd7tsL8sKNT4eWCyUCFL3q2KbxcvB6YhGcqPFu3S-FZOzCkl08E2bxiBoohtVgSjA9KgjFBSjAgCLEY6Jh4BeN4bVMYiU_ANB7IhfkPyDYCi0JIiIgJigi6SbAoASo0xKsQl04CToOaCgoTcIjo2ikgBYoCkKvMBQA)]
+- [主旋律 TMD 檔案](ai_shuzhuang.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMzBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PGUxMycyviczDSg_VpaCs9aZj9btPnpsrkKWlpcirYKhgYmXPa2Cs5cNsb6JnYgvc-3r3jR0Pp-z6yXPYueTpj9tKf7cUPjy5mbn85Y_3zlLrDxjxu6nm7of7p2x_Mp859O2fhsbc_L2W2PG7rf7-l5uaBRwcQMyHiyo-vZ1u1Pe6Y_m7bh2ewdTzc2AAVBQajwtGPu886O93v6gTxThSc7OoE8JS4ufS0FW2oBLgUFhccNE57N3vR89roXq1Y9m9H3uGEiWLR599P2XS9mTsXlwacTOoAhgNuHHaR57P2eTnioAIW6n_Z2PW5ogrrkxar9zxqWv-hof9bd-2LmfKCTnBWeLlkOFAba87xl4dPe9pcze1-smAGWBBkEjCQFoGIg6-mejS-2blcwhHA7HGp0DWsgap62rgB6XMHQSAHohefrgc7reNq_7OmE1RAtMEGwu-Zvfjp_voKzyaOGyc6mIIfBQm5tz4uV80AmTWuHhtzTJateztz7tLUTiJ63Ln86Z8WzuRufTdsJsnHdNhBauvlp6yR4AoN6E-ifp8snPOvZ-7Sh-_nsJS_39b5cvRuUPnb1gMT7Jz3d0PuyfeLLzZuftm-A6nk2Z-6THb1PG2eBzF4y51kr0LdbwWmq8-WCyS96tr1cvP7p_pnP1u161r7t6fKJT1fMgOqkPOlAgYKWPheXY2ZwRmlVRimwBLAKyEzMyweHcjXIIgUbCy07MKNGwUBBF4yNFUwUasBiPghBYLApAMMNKAFVbQoUBGFjBSMgzxDIAmEEzxiIjYAsuEnA8AaZAyaBAa8ADHmgUmDgA_nA8AfJrdsGxkC1SzeD1U4CybXMVgBGBarNIAh2J5hngmIzCBoB-QibgcUERBgYiwrA6ALZ27MXxG_oBrlm9hIFYIQCRYFxClUJjFeISpitEDugfkJygynI1jgo1xTEhNsLTBUgOzb0Aklg2lAAJg6Q39o3QFUD0wcwL4HsBaYRuAvnKAATCjbfAn0E5JmCWUYovgVFEMK3e7bC_LCjUwGY0IAKgWlNAZjYFICpTQGY3BSA6Q3ou4kgm1fMQDGklotL104BKcUoALnKXAA)]
+- [鋼琴伴奏 TMD 檔案](ai_shuzhuang_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMzBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWSmJlTGZ-TmQa0XEtL4VnL7GeLNj9dNvf9no6X3XueT9jyZM-Wp0v7n3d2vN_TqaClxaVoq2BoYMJlb6vgzGVjrG9iBzLw-fYVLxpa3--Z9bJn0dMJs5_2dD9uaHw5c_PTGeufr9wFtvNxQ9fTDf1P1-54PmX-0ykbn63teTm77XFD9_s9PS8XNCqYmAEZT3Z0Pdu6_WnP9GfTNjybvePpxgagIChQFZ52zAU7oR_IM1V4sqMTyFPi4tLXUrClFuBSUFB43DDh2exNz2eve7Fq1bMZfY8bJoJFm3cDPQiUgIhiDRqg30FKFRSe9m9-1tmtoBEAipogD02Fp_sXPF2_7OnEjuf9-572zX-xds6THbufTe9-uq_7RUc7MBxerJwH9ObT7csQ-nyA-p7sXvpiz9Sn-1cDffusu_fp2glP50x-0TEP6I6ne_qfTup50bgJ4oLHDU0guykPAihQ0NLn4nLMDM4orcooBaYsK6hfHGp0DWuqwd60sdCyAzNqFAwUdMHYWMFEoQYs5oMQfLpklcLLmXuBElDVpkBBEDZWMALyDIEsEEbwjIHYCMiCm_S0tRNkDph83rpc4emcFUClz-ZuBPKfTdsJklu3DYyBapduBqudBJJrma0ATMqoNoMg2J1gngmKzSBoBOQjbF42Fyr8dAnQ3uUTQPb27AXxG7pBrpm9ROHlvl6g6MvVu6Eqn-zqgaiE2QqxA-onJDeYgmyNg3JNQUy4vc_6Qe5_uqEXSL5sn6jwcjPQFwpP2zdAVT-bMxeYA0D2Pm2cBXfhHIVnrT3YfAv0EZBnCmYZofgWFEEI3-7ZCvPDjk6FlwsmAxW-6Nmm8HLxemASnqnwbN0uhWftwJBePhFk84oZKIbUYkkwPigJxgQpwYAgxGKgY-IVjOO1TWEkPgHTeCAX5j8g2wghCiZNwHyIKA5tJkC2IXZluOwn6E6IAyCmgsIDHBq6dgpIAaIA5CpzAQA)]
 
 ## 分析
 
@@ -88,11 +88,11 @@ tmd_source:
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  G, C, E, D, F
-   - 調性數值:    C 大調 [相關度: 0.90, 穩定度: High, 自然音純度: 100.0%]
-   - 候選調性 (K-S): C 大調 (0.90), G 大調 (0.69), E 小調 (0.65)
+   - 調性數值:    C 大調 [相關度: 0.92, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): C 大調 (0.92), G 大調 (0.68), E 小調 (0.63)
    - 五度圈歷程:   +0
    - 各段落調性細節:
-     • [AiShuzhuang #1]: C 大調 (r: 0.87, 自然音純度: 100.0%)
+     • [AiShuzhuang #1]: C 大調 (r: 0.89, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
               [C ]*
@@ -105,14 +105,14 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █████████████████████     29.2%
+     C  : ███████████████████████   29.2%
      C# :                            0.0%
-     D  : ███████                    9.7%
+     D  : █████████                 11.1%
      D# :                            0.0%
-     E  : ███████████████           20.8%
-     F  : █████                      6.9%
+     E  : ████████████████          20.8%
+     F  : ███████                    8.3%
      F# :                            0.0%
-     G  : ████████████████████████  33.3%
+     G  : ████████████████████████  30.6%
      G# :                            0.0%
      A  :                            0.0%
      A# :                            0.0%

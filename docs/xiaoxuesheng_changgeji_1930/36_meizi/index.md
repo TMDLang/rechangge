@@ -65,8 +65,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](meizi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPFrU-XTtBQUuLS9FWwdDAgMveVsGZy8ZI38QOpOn59hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AU293FD19MN_U_X7ng-Zf7TKRufre15ObvtcUP3-z09Lxc0KhgbAxlPdnQ927r9ac_0Z9M2PJu94-nGBqAgKOwUnnbMfd7Z8X5PP5BnqvBkRyeQp8TFpa-lYEstwKWgoPC4YcKz2Zuez173YtWqZzP6HjdMBIs2737avuvFzKm4PPh0QgcwBHD7sIM0j73f04kUKiDNT3u7gFyg-OOGJqiLXqza_6xh-YuO9mfdvS9mzgc6zVnh6ZLlQGGgluctC5_2tr-cCZEBmQaMKQWgSiDraesKoB8VDM0UgK59vh7kkpfzNz-dP1_B2eRRw2RnU5AdsMBY2_Ni5TyQjmnt0MB4NmPps-lLn83cAtQHSRUv504Canm6pB8o_nLqdoT47maoc4Eqnjb3P9-_8Pn-BUBRIPtl-0SQvbubgYyXsxe_2LT96dK9T1s7X87cANVDeYRCgYKWPheXb2pmVaZVQGZiXr5DjUFNNcgGBRsLLTswo0bBSEFXwVDBGMgyBbJAEMIyBpI1CoZxMEGwcp8aUCgAuUAPg1UCQwOuC-h3IA3KLCAe0OdwrVCrQMaaKpgBWcYoVhmBrTdEtwkYrkg2AcMXl027m9FtgnjKCGoTyA6oV8zAvjJDtwriWGDsgFUCowtIA2MMyXiYHDDW0C0DGwzxF5IdkDAEOQHDYxATISYBebMXA2lgOgDzgIkBZFtrJ0Ru5ga45louLl07BXB0KgAZylwA)]
-- [鋼琴伴奏 TMD 檔案](meizi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZotanaye839PxsnvP8wlbnuzZ8nRp__POjvd7OhW0tLgUbRUMDQy47G0VnLlsjPRN7EAmPd--4kVD6_s9s172LHo6YfbTnu7HDY0vZ25-OmP985W7wJY9buh6uqH_6dodz6fMfzpl47O1PS9ntz1u6H6_p-flgkYFY2Mg48mOrmdbtz_tmf5s2oZns3c83dgAFASFpsLTjrlgJ_QDeaYKT3Z0AnlKXFz6Wgq21AJcCgoKjxsmPJu96fnsdS9WrXo2o-9xw0SwaPNuoAeBEhBRrEED9DtIqYLC0_7Nzzq7FTQCQHES5KGp8HT_gqfrlz2d2PG8f9_Tvvkv1s55smP3s-ndT_d1v-hoB4bDi5XzgN58un0ZQp8PUN_L1t4nu5c-29H6cnbrs12rn-1d8mRn95NdU140bnrWsPzppB4gA-KCxw1NILspDwIoUNDS5-LyTc2syrSC-sKhxqCmGuw_GwstOzCjRsFIQVfBUMEYyDIFskAQwjIGkjUKhnEwQbBynxqFZzOWArnPpoNIIG_mFrguYJID0sBUB-a9nDsJrhVqFchYUwUzIMsYxSojsPWG6DY9XdKPZNPLqdtx2bS7Gd0miKeMoDaB7IB6xQzsKzN0qyCOfdoMsrBG4fn-hUD6-f4FSMbD5F62T0S3DGwwxF9IdkDCEOQEDI9BTISYBOTNXgykX2wCeQ_o6aV7Qba1dkLkZm6Aa65FiU0f5Ng0gcemaXy8gmE8yNJ4IBtCGyPxYU6OVzBBlgVpgylHUgYSNkIzDazPDCgBYiCMQ5FGMk4bSENdr2unAPaAApChzAUA)]
+- [主旋律 TMD 檔案](meizi.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPFrU-XTtBQUuLS9FWwdDAgMveVsGZy8ZI38QOpOn59hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AU293FD19MN_U_X7ng-Zf7TKRufre15ObvtcUP3-z09Lxc0KhgbAxlPdnQ927r9ac_0Z9M2PJu94-nGBqAgKOwUnnbMfd7Z8X5PP5BnqvBkRyeQp8TFpa-lYEstwKWgoPC4YcKz2Zuez173YtWqZzP6HjdMBIs2737avuvFzKm4PPh0QgcwBHD7sIM0j73f04kUKiDNT3u7gFyg-OOGJqiLXqza_6xh-YuO9mfdvS9mzgc6zVnh6ZLlQGGgluctC5_2tr-cCZEBmQaMKQWgSiDraesKoB8VDM0UgK59vh7kkpfzNz-dP1_B2eRRw2RnU5AdsMBY2_Ni5TyQjmnt0MB4NmPps-lLn83cAtQHSRUv504Canm6pB8o_nLqdoT47maoc4Eqnjb3P9-_8Pn-BUBRIPtl-0SQvbubgYyXsxe_2LT96dK9T1s7X87cANVDeYRCgYKWPheXb2pmVaZVQGZiXr5DjUFNNcgGBRsLLTswo0bBWEFXwRBI1iiYAlkgCGEZA8kaBcM4mCBYuU8NKBSAXKCHwSqBoQHXBfQ7kAZlFhAP6HO4VqhVIGNNFcygliKsMgJbb4huEzBckWwChi8um3Y3o9tkBPaUEdQmkB1Qr5iBfWWGbhXEscDYAasERheQBsYYkvEwOWCsoVsGNhjiLygTFpo4PAYxEWISkDd7MZAGpgMwD5gYQLa1dkLkZm6Aa67l4tK1UwBHpwKQocwFAA)]
+- [鋼琴伴奏 TMD 檔案](meizi_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjREyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZotanaye839PxsnvP8wlbnuzZ8nRp__POjvd7OhW0tLgUbRUMDQy47G0VnLlsjPRN7EAmPd--4kVD6_s9s172LHo6YfbTnu7HDY0vZ25-OmP985W7wJY9buh6uqH_6dodz6fMfzpl47O1PS9ntz1u6H6_p-flgkYFY2Mg48mOrmdbtz_tmf5s2oZns3c83dgAFASFpsLTjrlgJ_QDeaYKT3Z0AnlKXFz6Wgq21AJcCgoKjxsmPJu96fnsdS9WrXo2o-9xw0SwaPNuoAeBEhBRrEED9DtIqYLC0_7Nzzq7FTQCQHES5KGp8HT_gqfrlz2d2PG8f9_Tvvkv1s55smP3s-ndT_d1v-hoB4bDi5XzgN58un0ZQp8PUN_L1t4nu5c-29H6cnbrs12rn-1d8mRn95NdU140bnrWsPzppB4gA-KCxw1NILspDwIoUNDS5-LyTc2syrSC-sKhxqCmGuw_GwstOzCjRsFYQVfBEEjWKJgCWSAIYRkDyRoFwziYIFi5T43CsxlLgdxn00EkkDdzC1wXMMkBaWCqA_Nezp0E1wq1CmSsqYIZ1FKEVUZg6w3RbXq6pB_JppdTt-OyaXczuk1GYE8ZQW0C2QH1ihnYV2boVkEc-7QZZGGNwvP9C4H08_0LkIyHyb1sn4huGdhgiL-gTFho4vAYxESISUDe7MVA-sUmkPeAnl66F2RbaydEbuYGuOZalNj0QY5NE3hsGsYrmMaj0sZIfIQqE2RZ03hUbbD4AgoboZkG1mcGlAAxcFiKZJw2kIY6XtdOAex-BSBDmQsA)]
 
 ## 分析
 
@@ -88,7 +88,7 @@ tmd_source:
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  C, G, E, A, D
    - 調性數值:    C 大調 [相關度: 0.91, 穩定度: High, 自然音純度: 100.0%]
-   - 候選調性 (K-S): C 大調 (0.91), G 大調 (0.73), E 小調 (0.59)
+   - 候選調性 (K-S): C 大調 (0.91), G 大調 (0.69), E 小調 (0.66)
    - 五度圈歷程:   +0
    - 各段落調性細節:
      • [Meizi #1]: C 大調 (r: 0.91, 自然音純度: 100.0%)
@@ -106,14 +106,14 @@ tmd_source:
   [ 十二半音累積音高分佈 ]
      C  : ████████████████████████  31.2%
      C# :                            0.0%
-     D  : ████████                  10.9%
+     D  : ██████                     7.8%
      D# :                            0.0%
-     E  : ████████████              15.6%
+     E  : ████████████████          20.3%
      F  :                            0.0%
      F# :                            0.0%
      G  : ███████████████████████   29.7%
      G# :                            0.0%
-     A  : ██████████                12.5%
+     A  : ████████                  10.9%
      A# :                            0.0%
      B  :                            0.0%
 --------------------------------------------------------------------------------

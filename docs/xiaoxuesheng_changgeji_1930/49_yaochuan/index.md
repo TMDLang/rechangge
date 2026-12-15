@@ -67,8 +67,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](yaochuan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtCkwMERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzFHiUtLS-HZhGkvOnYqaGlxKdoqWJpx2dsquHDZGOmb2IG0P9--4mXjjvd7Zr3sWfR0wuynPd2PGxpfztz8dMb65yt3gW143ND1dEP_07U7nk-Z_3TKxmdre17Obnvc0P1-T8_LBY0KJoZAxpMdXc-2bn_aM_3ZtA3PZu94urEBKAgKI4WnHXOfd3a839MP5JkqPNnRCeQpcXHpaynYUgtwKSgoPG6Y8Gz2puez171YterZjL7HDRPBos27n7bvejFzKi4PPp3QAQwB3D7sIM1j7_d0wkMFKNT1tLfrcUMT1CUvVu1_1rD8RUf7s-7eFzPnA53kovB0yXKgMMieXT1Pe9vBwiAjgNGjAFQGZD1tXQH0mIKRmQLQic_Xg6x_OX_z0_nzFVxMHjVMdjEFWQALgbU9L1bOA-mY1g4NAWDsQxA4khog7KcdG54umfZ0ZduzlcDQALsPwn_av_pZx8SnS_c-Xb8NiIB6nm-eBtT2tKcVyH42bw6c_bKp5dmczpdLWp-2Tno6qef5xs3PN0-FmvVk74IXyxqfTmgGOX_DxqfdU591glILUOTJjt6n63pAZnXvfzFx-outG6B6KE8FUKCgpc_FFZmYn5xRmphnFZCZmJfvUGNQUw2yRMHGQssOzKhRMFLQVTAF4hoFwzggBYIYguYKZkAmSMAYKFUD1ulTAwpToBCEhPEg-oHBgyEDDGwwDxjCIN7KNhAPHGMga-BajYEkyHqImBGQD7EZIgZigdXB3bCyG64VxWQFYByC3NAxEcJbuhckt34bhAemIQZBXQCy1wzVDrAYNBjQxJBCAZgygEIQHwNN7mmFKwWmExwywFQDctucTmQXQMLXECMMEFECDn3MMACmPpDfWidB7JnUA6SBCRHMA6ZGuBHA9AikgUkSom5CM7YwMAWHOFJaADMhoiA3QAThaQHhQphrgCkd5JpukL3AMOhEih-wjcCkD-GtA7kTGlLd-0EumzgdzAPmBrihtVxcunYKsHSsAGQrcwEA)]
-- [鋼琴伴奏 TMD 檔案](yaochuan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtCkwMERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5ijxKWlpfBswrQXHTvf7-l42b3n-YQtT_Zsebq0_3lnx_s9nQpaWlyKtgqWZlz2tgouXDZG-iZ2IDOfb1_xsnHH-z2zXvYsejph9tOe7scNjS9nbn46Y_3zlbvA1j5u6Hq6of_p2h3Pp8x_OmXjs7U9L2e3PW7ofr-n5-WCRgUTQyDjyY6uZ1u3P-2Z_mzahmezdzzd2AAUBIWawtOOuWAX9AN5pgpPdnQCeUpcXPpaCrbUAlwKCgqPGyY8m73p-ex1L1atejaj73HDRLBo826gB4ESEFGsIQP0O0ipgsLT_s3POrsVNAJAgR_koanwdP-Cp-uXPZ3Y8bx_39O--S_WznmyY_ez6d1P94H8_nT7MoRyH6Dyl629T3YvfbFnKhABY-LZ7M1PdnYruCg8XbL8xar9wIgBhdyiFU872l4sX_x0Us_TPcsg7gAaBnHBs0lrn03Z93zrhGfLu190tANtA9r5dF3P09YVT3Y0vGjf8rihCaSS8iCDAgUtfS6uyMT85IzSxDwrqMcdagxqqsEOsrHQsgMzahSMFHQVTIG4RsEwDkiBIIaguYIZkAkSMAZK1YB1-tSAUiVQCELCeBD9QE9hyDzt2ADmPV0C5q1sA_G4oK4whGs1BpIg6yFiRkA-xGaIGIgFVgd3w8puuFYUk4Gxvhrkho6JEN7SvSC59dsgPDANMQjqApC9Zqh2gMWgwYAmhhQKzzeDbIX4GGhyTytc6bN5c3DIvGxqAbltTieyCyDha4gRBogoAYc-Zhi8XAIy-WnrJIg9k3qA9PONm8G855unwo14sncBkH6xrBGibkIztjAwBYc4UloAMyGiIDdABOFpAeFCmGuebtgIck03yF5gGABzEjx-wDY-2dEL4a0DuRMaUt37QS6bOB3Me7EVlFIghtaiJ2Mf7MnYND5ewSgeSIFIoKvATGMwiUPSDCyPLglLjyj6ITyoQgKG4zEOu41Y7cJuMy0dh89-okyDqgWS0HjTtVOARZ0CkK3MBQA)]
+- [主旋律 TMD 檔案](yaochuan.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtCkwMERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzFHiUtLS-HZhGkvOnYqaGlxKdoqWJpx2dsquHDZGOmb2IG0P9--4mXjjvd7Zr3sWfR0wuynPd2PGxpfztz8dMb65yt3gW143ND1dEP_07U7nk-Z_3TKxmdre17Obnvc0P1-T8_LBY0KJoZAxpMdXc-2bn_aM_3ZtA3PZu94urEBKAgKI4WnHXOfd3a839MP5JkqPNnRCeQpcXHpaynYUgtwKSgoPG6Y8Gz2puez171YterZjL7HDRPBos27n7bvejFzKi4PPp3QAQwB3D7sIM1j7_d0wkMFKNT1tLfrcUMT1CUvVu1_1rD8RUf7s-7eFzPnA53kovB0yXKgMMieXT1Pe9vBwiAjgNGjAFQGZD1tXQH0mIKRmQLQic_Xg6x_OX_z0_nzFVxMHjVMdjEFWQALgbU9L1bOA-mY1g4NAWDsQxA4khog7KcdG54umfZ0ZduzlcDQALsPwn_av_pZx8SnS_c-Xb8NiIB6nm-eBtT2tKcVyH42bw6c_bKp5dmczpdLWp-2Tno6qef5xs3PN0-FmvVk74IXyxqfTmgGOX_DxqfdU591glILUOTJjt6n63pAZnXvfzFx-outG6B6KE8FUKCgpc_FFZmYn5xRmphnFZCZmJfvUGNQUw2yRMHGQssOzKhRMFLQVTAF4hoFwzggBYIYguYKZkAmSMAYKFUD1ulTAwpToBCEhPEg-oHBgyEDDGwwDxjCIN7KNhAPHGMga-BajYEkyHqImBGQD7EZIgZigdXB3bCyG64VxWQFYByC3NAxEcJbuhckt34bhAemIQZBXQCy1wzVDrAYJBhAtiOLIYUCMGUAhSA-Bprc0wpXCkwnOGSAqQbktjmdyC6AhK8hRhggogQc-phhAEx9IL-1ToLYM6kHSAMTIpgHTI1wI4DpEUgDkyRE3YRmbGFgCg5xpLQAZkJEEaEATwsIF8JcA0zpINd0g-wFhkEnUvyAbQQmfQhvHcid0JDq3g9y2cTpYB4wN8ANreXi0rVTgKVjBSBbmQsA)]
+- [鋼琴伴奏 TMD 檔案](yaochuan_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtCkwMERIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5ijxKWlpfBswrQXHTvf7-l42b3n-YQtT_Zsebq0_3lnx_s9nQpaWlyKtgqWZlz2tgouXDZG-iZ2IDOfb1_xsnHH-z2zXvYsejph9tOe7scNjS9nbn46Y_3zlbvA1j5u6Hq6of_p2h3Pp8x_OmXjs7U9L2e3PW7ofr-n5-WCRgUTQyDjyY6uZ1u3P-2Z_mzahmezdzzd2AAUBIWawtOOuWAX9AN5pgpPdnQCeUpcXPpaCrbUAlwKCgqPGyY8m73p-ex1L1atejaj73HDRLBo826gB4ESEFGsIQP0O0ipgsLT_s3POrsVNAJAgR_koanwdP-Cp-uXPZ3Y8bx_39O--S_WznmyY_ez6d1P94H8_nT7MoRyH6Dyl629T3YvfbFnKhABY-LZ7M1PdnYruCg8XbL8xar9wIgBhdyiFU872l4sX_x0Us_TPcsg7gAaBnHBs0lrn03Z93zrhGfLu190tANtA9r5dF3P09YVT3Y0vGjf8rihCaSS8iCDAgUtfS6uyMT85IzSxDwrqMcdagxqqsEOsrHQsgMzahSMFHQVTIG4RsEwDkiBIIaguYIZkAkSMAZK1YB1-tSAUiVQCELCeBD9QE9hyDzt2ADmPV0C5q1sA_G4oK4whGs1BpIg6yFiRkA-xGaIGIgFVgd3w8puuFYUk4Gxvhrkho6JEN7SvSC59dsgPDANMQjqApC9Zqh2gMUgwQCyHVkMKRSebwbZCvEx0OSeVrjSZ_Pm4JB52dQCctucTmQXQMLXECMMEFECDn3MMHi5BGTy09ZJEHsm9QDp5xs3g3nPN0-FG_Fk7wIg_WJZI0TdhGZsYWAKDnGktABmQkQRoQBPCwgXwlzzdMNGkGu6QfYCwwCYk-DxA7bxyY5eCG8dyJ3QkOreD3LZxOlg3outoJQCMbQWPRn7YE_GpvHxCkbxQApEAl0FZhqDSRySZmB5dElYekTRD-FBFRIwHI9x2G0kxq0wq2npOlTjsPPwmgZVCyShEadrpwCLOwUgW5kLAA)]
 
 ## 分析
 
@@ -85,21 +85,21 @@ tmd_source:
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      Yaochuan (32.5s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       A 調性不明確（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  D, A, E, F#, B
-   - 調性數值:    D 大調 [相關度: 0.86, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): D 大調 (0.86), A 大調 (0.78), F# 小調 (0.60)
-   - 五度圈歷程:   +2
+   - 核心骨幹音:  A, D, E, F#, B
+   - 調性數值:    A 調性不明確 [相關度: 0.82, 穩定度: Ambiguous, 自然音純度: 100.0%]
+   - 候選調性 (K-S): A 大調 (0.82), D 大調 (0.81), F# 小調 (0.59)
+   - 五度圈歷程:   +3
    - 各段落調性細節:
-     • [Yaochuan #1]: D 大調 (r: 0.86, 自然音純度: 100.0%)
+     • [Yaochuan #1]: A 調性不明確 (r: 0.82, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
          F            G  
-      Bb              [D ]*
-      Eb               A  
+      Bb               D  
+      Eb              [A ]*
          Ab           E  
             Db       B  
                F# 
@@ -108,14 +108,14 @@ tmd_source:
   [ 十二半音累積音高分佈 ]
      C  :                            0.0%
      C# : █                          1.0%
-     D  : ████████████████████████  29.8%
+     D  : ██████████████████████    26.0%
      D# :                            0.0%
-     E  : ████████████████          20.2%
+     E  : █████████████████████     24.0%
      F  :                            0.0%
-     F# : ███████████████           18.3%
+     F# : ████████████████          18.3%
      G  :                            0.0%
      G# :                            0.0%
-     A  : ██████████████████████    27.9%
+     A  : ████████████████████████  27.9%
      A# :                            0.0%
      B  : ██                         2.9%
 --------------------------------------------------------------------------------

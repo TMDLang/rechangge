@@ -77,8 +77,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](xiao_quezi_2.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMLXUDDIyQpAuK8stS8xLzgMYVFGXmlaSmxBcn5xelIlSklmWmpELlcxOLKoHyiXlI7k4tKgZ5EmpPSVFiXnFyUWYByOcIVflFmemZeVbJGZl5qcWp8RBuYg5CQUlGKtD3QPmclKJUoEYtLYWnG_pfzm54unaCgpYWl6KtgqGBCZe9rYIbl42JvokdSOfz7SteNLS-3zPrZc-ipxNmP-3pftzQ-HLm5qcz1j9fuQts-OOGLqA5T9fueD5l_tMpG5-t7Xk5u-1xQ_f7PR1PdnQ927r9ac_0Z9M2PJu94-nGhvd7ekCBp_C0Y-7zzo73e_qBPFOFJzs6wbxOoPTLBY0KhpaPGiaDwpBLX0vBllqAS0FB4XHDhGezNz2fve7FqlXPZvQ9bpgIFm3e_bR914uZU3F59OmEDmBIUNmnz9esAfpUAejhF-2bQRwjAxAHaNTT3q6XzUDrmqCOe7Fq_7OG5S862p91976YOR_oSjeFp0uWA4XBVje8nAkRBpkKjDkFoDIg62nrCqBfFYwsQPH8fD3IRS_nb346f76CswkwfF1MERY82zMF5KGe9udLdgGNfNo3_2lH17MVM1-smAE2dRZInYKCrgLImZZQ815s3Q6UedzQAw6Ulc97VwDNeNzQi6zW0BBdMSjBYSozxjBzQgcWZeYkWG2E1eq1E7CoNEVX-XzOPqgyWKJZ2_Ni5TxQiE5rhyYaeOZ5v6cRid3zbPpSIIKkjxddG5_OmfRi8UKgOJwNZDxbu_jlNGC66XnWMeH5viXPt054OavryT5gYgLHCCgKkDwGjAKIV-F2PNm74Om6bU_nrHiydyo42TZCvQTUCQlgiJ5nHRNB6jYAbV7xsmHm04ZuuCuAViH0QEIbqOf58u6nS1YCXQJKP0v6geynfbtB7pyzFYhAmlsnvWze-2JZ4_O5ICOIdu2-BohTwcbNB7rl2YrFT9u2P5_VArTj2YbFGF4ARxTcF88apr6cM-fpJGAcrgKl48Wzn06Y-Lxt49Md2yAOBNoBdNSLxr0gL4M09gCz99OdW0Dctl5I0CIsgMQv0HR0Z_btfr4XmAZ6nq_tfNqx4dmMpaDQAIrDjADpp7wkggIFLX0urghgFRNYmlqVaWQVkJmYl-9QY1BTDU6dNhZadmBGjYJpPDCpGioYKRgDaRCsAfJ0gTwTBVO4CIhlBsQgGqSuBqzZpwaUUoFcoD-BJKiwh2nAJQ5MvkAaQgKDCcRe2wM2EOociN26QPfA7SbCgTDnAFMRyOA5k4AkMCHCNeAXB2YZkGOndcONg4UN2B5DsM0gNsRmGDQAi4AcCpKDycDdAsx_QC4wC4LIrSA2MCOCtQDjG8MYHAEGc4kx0B5QGJiBAgPidhQhcCBhCT2YY4AJTQGYXYFBsALInqoAzC5wg4DpGCK3YSNYHpiDQI5oAAUHzqBDOAzifUR8wdyA5FQjYFxBnAt2qRG2gIS5FFhMgOxbshJIIgIKGEBLQAEEEQfmJYTr52wFY5A7gSWIArAIAbl0WSNYFliUYFiE0-VAFwNdByRBwYoIZkT8gkQJJn1wUO9rgAczsmMhQQssn0B62rYDSWAphe4ocMAhErsZ0HpI8CGcBAlMcKSjRDMkeEAQWO4hgggYwcBSTgFYzCkAyzmgm1chXLR4tgKwvFMAFngKwBIP2bUwN0GCBTUHmoKdAMobcBGMbIqc9kDxASxBIWkNnO-hTpvRpwAsSiHibb2oMY4_S2ArpWBhBYoqoIPwJDOQo2AJCVguw80Als7AdtUGoMOWgkMTqg7oNBw5l6uWi0vXTgFR1ioAecpcAA)]
-- [鋼琴伴奏 TMD 檔案](xiao_quezi_2_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMLXUDDIyQpAuK8stS8xLzgMYVFGXmlaSmxBcn5xelIlSklmWmpELlcxOLKoHyiXlI7k4tKgZ5siAzMS8_PrGoCOiM1NzUvBKEkvyizPTMPKvkjMy81OLUeAg3MQehoCQDqAMkn5NSlAo0W0tL4emG_pezG56unfB-T8fL7j3PJ2x5smfL06X9zzs73u_pVNDS4lK0VTA0MOGyt1Vw47Ix0TexAxn3fPuKFw2t7_fMetmz6OmE2U97uh83NL6cufnpjPXPV-4C2_i4oQto-NO1O55Pmf90ysZna3tezm573NANtOjJjq5nW7c_7Zn-bNqGZ7N3PN3Y8H5PDyg4FZ52zAXb3A_kmSo82dEJcQdQ-uWCRgVDy0cNk0GhyqWvpWBLLcCloKDwuGEC0EvPZm96sWrVsxl9jxsmgkWbdz_t3_yss1tBIwAU7EEemgpP9y94un7Z04kdz_v3Pe2b_2LtnCc7dj-b3v10H9Bns59uX4ZQ7gNU_rK198nupS_2TH0-u-PZrtXPZk17PqsFGChPFzQ9bZ0EDJSnk3peNG6CBDrQm08n7nnW3gkOuJUvOtrh0fN0Qy8wEIF6n3VsetrV_qxl_uOGJpAbKfc_FCho6XNxRQCTemBpalWmkRXUxw41BjXVIIsUbCy07MCMGgXTeAVdBUMFIwVjIA2CNUCeLpBnomAKFwGxzIAYRIPU1YA1-9SA0hyQC_QXkAR6Da4Bl_iz6UuBNIQEBgKIvbYHbCDUORC7dYHugdtNhANhznnRBTLy6ZxJQPLF4oVwDfjFn61dDHLstG64cbCwAdtjCLYZxIbYDIMGYBGQQ0FyMBm4W551gLz9fN8SELkVxH45qwus5cm-NgxjcAQYzCXGQHtAYWAGCgyI21GEwIGEJfRgjnmyd4HC03XbgEGwAsieqvBi5lS4Qc86JkLkNmwEy79smAlyRAMoOHAGHcJhEO8j4gvmBiSnGgHjCuJcsEuNsAUkzKXPl4PsfbpkJZBEBBQwgJaAAggi_rRvN8L1c7aCMcidwGyo8LJ5L8ilyxrBss_nwlyMsAiny4EuBroOSIKCFRHMiPgFiRJM-uCg3tcAD2Zkx0KC9tkKUHp72rYdSAKLAXRHgQMOkdjNgNZDgg_hJEhggiMdJZohwQOCzzaA7EBE8LOGqQov58xRAJZRQDevQrho8WyFpxMmKjxvAwbfDmAiQLgW5iZIsKDmQFOwE0B5Ay6CkU2R0x4oPl407oWkNXC-hzptRp_C051bIOJtvagxjj9LYCulYGEFiiqgg_AkM5CjYAnp-V5QTEDMeL62E1hzbQA6bCk4NKHqgE7DkXO5ajGLWh_kotYEXtQaxisYx2uDwhLGwC5mAkqE2oZIQugGmMYDcxEeE7CIEWuEATguYXLY9INkzYAYKAFMGihCIBq7HURZj2yqUTwwHEBMqPEYrsRnIoKNy5tgI-EJHCSkbQxxAISFiAU0E4DCmN6CCqLGAKYIoTjBngaw-x6Y7HTtFBApTwHIU-YCAA)]
+- [主旋律 TMD 檔案](xiao_quezi_2.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMLXUDDIyQpAuK8stS8xLzgMYVFGXmlaSmxBcn5xelIlSklmWmpELlcxOLKoHyiXlI7k4tKgZ5EmpPSVFiXnFyUWYByOcIVflFmemZeVbJGZl5qcWp8RBuYg5CQUlGKtD3QPmclKJUoEYtLYWnG_pfzm54unaCgpYWl6KtgqGBCZe9rYIbl42JvokdSOfz7SteNLS-3zPrZc-ipxNmP-3pftzQ-HLm5qcz1j9fuQts-OOGLqA5T9fueD5l_tMpG5-t7Xk5u-1xQ_f7PR1PdnQ927r9ac_0Z9M2PJu94-nGhvd7ekCBp_C0Y-7zzo73e_qBPFOFJzs6wbxOoPTLBY0KhpaPGiaDwpBLX0vBllqAS0FB4XHDhGezNz2fve7FqlXPZvQ9bpgIFm3e_bR914uZU3F59OmEDmBIUNmnz9esAfpUAejhF-2bQRwjAxAHaNTT3q6XzUDrmqCOe7Fq_7OG5S862p91976YOR_oSjeFp0uWA4XBVje8nAkRBpkKjDkFoDIg62nrCqBfFYwsQPH8fD3IRS_nb346f76CswkwfF1MERY82zMF5KGe9udLdgGNfNo3_2lH17MVM1-smAE2dRZInYKCrgLImZZQ815s3Q6UedzQAw6Ulc97VwDNeNzQi6zW0BBdMSjBYSozxjBzQgcWZeYkWG2E1eq1E7CoNEVX-XzOPqgyWKJZ2_Ni5TxQiE5rhyYaeOZ5v6cRid3zbPpSIIKkjxddG5_OmfRi8UKgOJwNZDxbu_jlNGC66XnWMeH5viXPt054OavryT5gYgLHCCgKkDwGjAKIV-F2PNm74Om6bU_nrHiydyo42TZCvQTUCQlgiJ5nHRNB6jYAbV7xsmHm04ZuuCuAViH0QEIbqOf58u6nS1YCXQJKP0v6geynfbtB7pyzFYhAmlsnvWze-2JZ4_O5ICOIdu2-BohTwcbNB7rl2YrFT9u2P5_VArTj2YbFGF4ARxTcF88apr6cM-fpJGAcrgKl48Wzn06Y-Lxt49Md2yAOBNoBdNSLxr0gL4M09gCz99OdW0Dctl5I0CIsgMQv0HR0Z_btfr4XmAZ6nq_tfNqx4dmMpaDQAIrDjADpp7wkggIFLX0urghgFRNYmlqVaWQVkJmYl-9QY1BTDU6dNhZadmBGjYJpPDCpGioYKRgDaRCsAfJ0gTwTBVO4CIhlBsQgGqSuBqzZpwaUUoFcoD-BJKiwh2nAJQ5MvkAaQgKDCcRe2wM2EOociN26QPfA7SbCgTDnAFMRyOA5k4AkMCHCNeAXB2YZkGOndcONg4UN2B6Q3RCvQ2yGQQOwCEwOJgN3CzD_AbnALAgit4LYwIwI1gKMbwxjcAQYzCXGQHtA7jADBQbE7ShC4EDCEnowxwATmgIwuwKDYAWQPVUBmF3gBgHTMURuw0awPDAHgRzRAAoOnEGHcBjE-4j4grkByalGwLiCOBfsUkNsAQlzKbCYANm3ZCWQRAQUMICWgAIIIg7MSwjXz9kKxiB3AksQBWARAnLpskawLLAowbAIp8uBLga6DkhCYhwWzIj4BYkSTPrgoN7XAA9mZMdCghZYPoH0tG0HksBSCt1R4IBDJHZTpMCDOQnCB0c6SjRDggcEgeUeIoiAEQws5RSAxZwCsJwDunkVwkWLZysAyzsFYIGnACzxkF0LcxMkWFBzoCnYCaC8ARfByKbIaQ8UH8ASFJLWwPke6rQZfQrAohQi3taLGuP4swS2UsoMGlqgqAI6CE8yAzkKlpCA5TLcDGDpDGxXbQA6bCk4NKHqgE7DkXO5arm4dO0UEGWtApCnzAUA)]
+- [鋼琴伴奏 TMD 檔案](xiao_quezi_2_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMLXUDDIyQpAuK8stS8xLzgMYVFGXmlaSmxBcn5xelIlSklmWmpELlcxOLKoHyiXlI7k4tKgZ5siAzMS8_PrGoCOiM1NzUvBKEkvyizPTMPKvkjMy81OLUeAg3MQehoCQDqAMkn5NSlAo0W0tL4emG_pezG56unfB-T8fL7j3PJ2x5smfL06X9zzs73u_pVNDS4lK0VTA0MOGyt1Vw47Ix0TexAxn3fPuKFw2t7_fMetmz6OmE2U97uh83NL6cufnpjPXPV-4C2_i4oQto-NO1O55Pmf90ysZna3tezm573NANtOjJjq5nW7c_7Zn-bNqGZ7N3PN3Y8H5PDyg4FZ52zAXb3A_kmSo82dEJcQdQ-uWCRgVDy0cNk0GhyqWvpWBLLcCloKDwuGEC0EvPZm96sWrVsxl9jxsmgkWbdz_t3_yss1tBIwAU7EEemgpP9y94un7Z04kdz_v3Pe2b_2LtnCc7dj-b3v10H9Bns59uX4ZQ7gNU_rK198nupS_2TH0-u-PZrtXPZk17PqsFGChPFzQ9bZ0EDJSnk3peNG6CBDrQm08n7nnW3gkOuJUvOtrh0fN0Qy8wEIF6n3VsetrV_qxl_uOGJpAbKfc_FCho6XNxRQCTemBpalWmkRXUxw41BjXVIIsUbCy07MCMGgXTeAVdBUMFIwVjIA2CNUCeLpBnomAKFwGxzIAYRIPU1YA1-9SA0hyQC_QXkAR6Da4Bl_iz6UuBNIQEBgKIvbYHbCDUORC7dYHugdtNhANhznnRBTLy6ZxJQPLF4oVwDfjFn61dDHLstG64cbCwAdsDshvidYjNMGgAFoHJwWTgbnnWAfL2831LQORWEPvlrC6wlif72jCMwRFgMJcYA-0BucMMFBgQt6MIgQMJS-jBHPNk7wKFp-u2AYNgBZA9VeHFzKlwg551TITIbdgIln_ZMBPkiAZQcOAMOoTDIN5HxBfMDUhONQLGFcS5YJcaYgtImEufLwfZ-3TJSiCJCChgAC0BBRBE_GnfboTr52wFY5A7gdlQ4WXzXpBLlzWCZZ_PhbkYYRFOlwNdDHQdkITEOCyYEfELEiWY9MFBva8BHszIjoUE7bMVoPT2tG07kAQWA-iOAgccIrGbIgUezEkQPjjSUaIZEjwg-GwDyA5EBD9rmKrwcs4cBWAZBXTzKoSLFs9WeDphosLzNmDw7QAmAoRrYW6CBAtqDjQFOwGUN-AiGNkUOe2B4uNF415IWgPne6jTZvQpPN25BSLe1osa4_izBLZSygwaWqCoAjoITzIDOQqWkJ7vBcUExIznazuBNdcGoMOWgkMTqg7oNBw5l6sWs6j1QS5qTeBFrWG8gnG8NigsYQzsYiagRKhtiCSEboBpfLyCER4TsIgRa4QBOC5hctj0g2TNgBgoAUwaKEIgGrsdRFmPbKpRPDAcQEyo8RiuxGcigo3Lm2Aj4QkcJKRtDHEAhIU9EEBMYOxg-gsqiKoSU4RQpGBPBNi9D0x3unYKiKSnAOQpcwEA)]
 
 ## 分析
 
@@ -98,12 +98,12 @@ tmd_source:
 🗝  調性診斷：       F 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, F, C, G, D
-   - 調性數值:    F 大調 [相關度: 0.84, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): F 大調 (0.84), C 大調 (0.73), A 小調 (0.67)
+   - 核心骨幹音:  F, A, C, G, D
+   - 調性數值:    F 大調 [相關度: 0.87, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): F 大調 (0.87), C 大調 (0.72), A 小調 (0.66)
    - 五度圈歷程:   -1
    - 各段落調性細節:
-     • [XiaoQuezi2 #1]: F 大調 (r: 0.84, 自然音純度: 100.0%)
+     • [XiaoQuezi2 #1]: F 大調 (r: 0.87, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -116,16 +116,16 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ██████████████████████    22.0%
+     C  : █████████████████████     22.0%
      C# :                            0.0%
-     D  : █████████                  8.7%
+     D  : ████████                   8.3%
      D# :                            0.0%
      E  :                            0.0%
-     F  : ████████████████████████  23.4%
+     F  : ████████████████████████  25.7%
      F# :                            0.0%
-     G  : ███████████████████       19.3%
+     G  : █████████████████         18.3%
      G# :                            0.0%
-     A  : ████████████████████████  23.9%
+     A  : █████████████████████     22.9%
      A# : ███                        2.8%
      B  :                            0.0%
 --------------------------------------------------------------------------------

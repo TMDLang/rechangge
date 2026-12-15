@@ -67,8 +67,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](taoli.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMLBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPFjY_W7RCQUuLS9FWwdKMy95WwZnLxkTfxA6k5_n2FS8aWt_vmfWyZ9HTCbOf9nQ_bmh8OXPz0xnrn6_cBTb2cUPX0w39T9fueD5l_tMpG5-t7Xk5u-1xQ_f7PT0vFzQqmFgAGU92dD3buv1pz_Rn0zY8m73j6cYGoCAo6BSedsx93tnxfk8_kGeq8GRHJ5CnxMWlr6VgSy3ApaCg8LhhwrPZm57PXvdi1apnM_oeN0wEizbvftq-68XMqbg8-HRCBzAEcPuwgzSPvd_TCQ-Vxw1NUCe8WLX_WcPyFx3tz7p7X8ycD3SLs8LTJcuBwkALnrcsfNrb_nJm74sVM8CSIBOAsaMAVAyUdoYIPG1dAfSegqGZAtChz9eDHPFy_uan8-crOJs8apjsbAqyDRYOa3terJwH0jGtHRoOLxtmPt248dmc2S-Wdb9sWgxkv1w9A2gGssiTHQ0vF7YBUwvU4U_2LnjW0Pd8_tKXjZOf7J72bMZ6oNz7PfNfTOx8unbC0w3TgOjZip1PdvQCzYLqwbTnyd4-THueLd4KTJK47Vm0AmjP0_5tIHvmzAAioD1P-zuAZkH1UJ5moEBBS5-LKyQxPyfTKiAzMS_focagphpkg4KNhZYdmFGjYKigC4TGCqZQEigSB2SaK5gBIUhKF1kIpApE1oB1-9SAAgWsBuh3BWBAAFnAsADrAQYIVFxXARiIcLOQVSGrqQFHMVCBMZADcpURXAtIBGQz2BkgRg3YbSAWCIMVwRwEjAGQwQvbgCQwTuFmAGMCJNLQBySB8QFS0zgZIrN7GkhmxnpUHTDngC0F-RkSQiAdEJYRNOzAAYQeijDnABMUyIdrJ4DIDSCLICQwHFbsBNLAFIYWPjhDFKuDcMUPZijCYwwpzIGJDm4GzniBBikwXYNIYGmLFkDExA5qosIRivAoJC6qEC5RAGYnRCjPAYUlhISFMjB_ofqWq5aLS9dOAZw5FIAMZS4A)]
-- [鋼琴伴奏 TMD 檔案](taoli_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMLBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZwuZni1a839PxsnvP8wlbnuzZ8nRp__POjvd7OhW0tLgUbRUszbjsbRWcuWxM9E3sQAY9377iRUPr-z2zXvYsejph9tOe7scNjS9nbn46Y_3zlbvAdj1u6Hq6of_p2h3Pp8x_OmXjs7U9L2e3PW7ofr-n5-WCRgUTCyDjyY6uZ1u3P-2Z_mzahmezdzzd2AAUBAWmwtOOuWAX9AN5pgpPdnQCeUpcXPpaCrbUAlwKCgqPGyY8m73p-ex1L1atejaj73HDRLBo826gB4ESEFGsIQP0O0ipgsLT_s3POrsVNAJAURLkoanwdP-Cp-uXPZ3Y8bx_39O--S_WznmyY_ez6d1P93W_6GgHhsOLlfOA3ny6fRlCnw9Q38vW3ie7lwLte7Jr3bMdrcAgebKz-2VL59M5859tmPhizYKnk3peNG6COOJxQxPIespDAQoUtPS5uEIS83MyraAecagxqKkGe9HGQssOzKhRMFTQBUJjBVMoCRSJAzLNFcyAECSliywEUgUia8C6fWoUXjbMBKt5unGjwrM5s4GsF8u6wXpeNi2GiusqvFw9A24WsipkNTVcUBcZAzkgVxnBtYBEQDaDnQFi1IDdBmKBMFgRzEFPdjSADF7YBiSB2QBuxpO9C0AiDX1A8vn8pSA1jZMhMrungWRmrEfVAXMO2FKQnyEhBNIBYRlBww4cQOihCHPOi4mdIB-unQAiN4AsgpDAcFixE0g_2dGLFj44QxSrg3DFD2YowmMMKcyf7AUFB4F4gQbps8VbQeSiFegBREzsoCYqHKEIj0LiogrhEmCO3YYI5TmgsISQsFB-2t-B6luuWpS84YOcN0wQeSNewTRewRhM1iiYxMcDsYIZkAIKwfkQRRDHw7SYAqWMQGogXKgSfDqAJNhQkE4kHSguQNeAxUw0-4nRge4tuAu0gSQ0qHTtFMChpQBkKHMBAA)]
+- [主旋律 TMD 檔案](taoli.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMLBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPFjY_W7RCQUuLS9FWwdKMy95WwZnLxkTfxA6k5_n2FS8aWt_vmfWyZ9HTCbOf9nQ_bmh8OXPz0xnrn6_cBTb2cUPX0w39T9fueD5l_tMpG5-t7Xk5u-1xQ_f7PT0vFzQqmFgAGU92dD3buv1pz_Rn0zY8m73j6cYGoCAo6BSedsx93tnxfk8_kGeq8GRHJ5CnxMWlr6VgSy3ApaCg8LhhwrPZm57PXvdi1apnM_oeN0wEizbvftq-68XMqbg8-HRCBzAEcPuwgzSPvd_TCQ-Vxw1NUCe8WLX_WcPyFx3tz7p7X8ycD3SLs8LTJcuBwkALnrcsfNrb_nJm74sVM8CSIBOAsaMAVAyUdoYIPG1dAfSegqGZAtChz9eDHPFy_uan8-crOJs8apjsbAqyDRYOa3terJwH0jGtHRoOLxtmPt248dmc2S-Wdb9sWgxkv1w9A2gGssiTHQ0vF7YBUwvU4U_2LnjW0Pd8_tKXjZOf7J72bMZ6oNz7PfNfTOx8unbC0w3TgOjZip1PdvQCzYLqwbTnyd4-THueLd4KTJK47Vm0AmjP0_5tIHvmzAAioD1P-zuAZkH1UJ5moEBBS5-LKyQxPyfTKiAzMS_focagphpkg4KNhZYdmFGjYKigC4TGCqZQEigSB2SaK5iBhUAQTQhE1oB1-9SAAgWsBuh3BWBAAFnAsADrAQYIVFxXARiIcLOQVSGrqQFHMVCBMZADcpURXAtIBGQz2BkgRg3QERAW3I0wBwFjAGTwwjYgCYxTuBnAmACJNPQBSWB8gNQ0TobI7J4GkpmxHlUHzDlgS0F-hoQQSAeEZQQNO3AAoYcizDnABAXy4doJIHIDyCIICQyHFTuBNDCFoYUPzhDF6iBc8YMZivAYQwpzYKKDm4EzXqBBCkzXIBJY2qIFEDGxg3AhSApHKMKjkLioQrhEAZidEKE8BxSWEBIWysD8hepbrlouLl07BXDmUAAylLkA)]
+- [鋼琴伴奏 TMD 檔案](taoli_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgxMLBAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZwuZni1a839PxsnvP8wlbnuzZ8nRp__POjvd7OhW0tLgUbRUszbjsbRWcuWxM9E3sQAY9377iRUPr-z2zXvYsejph9tOe7scNjS9nbn46Y_3zlbvAdj1u6Hq6of_p2h3Pp8x_OmXjs7U9L2e3PW7ofr-n5-WCRgUTCyDjyY6uZ1u3P-2Z_mzahmezdzzd2AAUBAWmwtOOuWAX9AN5pgpPdnQCeUpcXPpaCrbUAlwKCgqPGyY8m73p-ex1L1atejaj73HDRLBo826gB4ESEFGsIQP0O0ipgsLT_s3POrsVNAJAURLkoanwdP-Cp-uXPZ3Y8bx_39O--S_WznmyY_ez6d1P93W_6GgHhsOLlfOA3ny6fRlCnw9Q38vW3ie7lwLte7Jr3bMdrcAgebKz-2VL59M5859tmPhizYKnk3peNG6COOJxQxPIespDAQoUtPS5uEIS83MyraAecagxqKkGe9HGQssOzKhRMFTQBUJjBVMoCRSJAzLNFczAQiCIJgQia8C6fWoUXjbMBKt5unGjwrM5s4GsF8u6wXpeNi2GiusqvFw9A24WsipkNTVcUBcZAzkgVxnBtYBEQDaDnQFi1AAdAWHB3Qhz0JMdDSCDF7YBSWA2gJvxZO8CkEhDH5B8Pn8pSE3jZIjM7mkgmRnrUXXAnAO2FORnSAiBdEBYRtCwAwcQeijCnPNiYifIh2sngMgNIIsgJDAcVuwE0k929KKFD84QxeogXPGDGYrwGEMK8yd7QcFBIF6gQfps8VYQuWgFegAREzsIF4KkcIQiPAqJiyqES4A5dhsilOeAwhJCwkL5aX8Hqm-5alHyhg9y3jBB5I14BdN4BWMwWaNgEh8PxFBBdC6KDlOglBFIDYRLhA4gCbQGGCZAJUg6UByArgGbo1DtJ0YHlGsGpFBdoA0koSGla6cADiwFIEOZCwA)]
 
 ## 分析
 
@@ -89,11 +89,11 @@ tmd_source:
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  G, C, E, A, D
-   - 調性數值:    C 大調 [相關度: 0.87, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): C 大調 (0.87), G 大調 (0.78), E 小調 (0.64)
+   - 調性數值:    C 大調 [相關度: 0.86, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): C 大調 (0.86), G 大調 (0.80), E 小調 (0.64)
    - 五度圈歷程:   +0
    - 各段落調性細節:
-     • [Taoli #1]: C 大調 (r: 0.87, 自然音純度: 100.0%)
+     • [Taoli #1]: C 大調 (r: 0.86, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
               [C ]*
@@ -106,16 +106,16 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ███████████████████       26.6%
+     C  : █████████████████         26.6%
      C# :                            0.0%
      D  : █████                      7.8%
      D# :                            0.0%
-     E  : ██████████                14.1%
+     E  : █████████                 14.1%
      F  :                            0.0%
      F# :                            0.0%
-     G  : ████████████████████████  34.4%
+     G  : ████████████████████████  37.5%
      G# :                            0.0%
-     A  : ██████████                14.1%
+     A  : ███████                   10.9%
      A# :                            0.0%
      B  : ██                         3.1%
 --------------------------------------------------------------------------------

@@ -70,8 +70,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](xiao_quezi_1.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyNEBIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzEHoaAkIxXob6B8TkpRKlCjlpbC0w39L2c3PF07QUFLi0vRVsHSjMveVsFVh8vGRN_EDqTz-fYVLxpa3--Z9bJn0dMJs5_2dD9uaHw5c_PTGeufr9wFNvxxQxfQnKdrdzyfMv_plI3P1va8nN32uKH7_Z6OJzu6nm3d_rRn-rNpG57N3vF0Y8P7PT2gYFN42jH3eWfH-z39QJ6pwpMdnWBeJ1D65YJGBVDwcelrKdhSC3ApKCg8bpjwbPam57PXvVi16tmMvscNE8Gizbuftu96MXMqLj8-ndABDASaePJxQxPUCS9W7X_WsPxFR_uz7t4XM-eD3DKzV8FV4emS5UApsCWdQBGwFEg_MHoUgEqBEs4QgaetK4CeUzAyAcXp8_UgJ7ycv_np_PkKziaPGia7mCLbBfI-0AqgY5_sWPt8zZonOxpeLpsG8SIkPUB89rR_2bM5nWC3Wig8ndDzcmHP86lAP24C2gk072nf_KcdXY8bep5OaH66btbjhl4g--Xi2c9ntQDZz9d2Ptk_9_nUmSBla6eD7IfFwtqeFyvngVw8rR0aC3CLQV5BYj_rmPh8zvxnaxc-nTbnxbLuJ3sXQP0BZAGd9mRX2_Mps17u2vOsrelZSyNQw_OmXU_2Tn06dR8IzWh7tmHx-z3zoRqeLmt6Nm_Oi6ZZQLNfLl4ENX7rMpBZcze-WLof6A-gIJD7ZEfvi2WNL1fOetbaAxLZ1waUetkw88mu2c83boY6AWIcSHPDVKBBEOOe7Nv_tH_9i60bXk4DpiKYUyEB9HTDRmDoPO3bDTJy53ygJU-XzHqxZi5I246Gp_1LIZY_7e-ABOLTfR1Pe9qe7p8JFH-xt_P5nD1A04G6ns9fCjQEmGShFrzctRsUYBO3vlgNCiGgayFuAQbbi_19QBEQd-2Sp_t6IAqeLlkJRBBlEPbTDb1A9cB0_XTnvheNwOgFa29ufblwBsiVfbuf960EKZ6zAhgILxYvBMUtPCooz51QoKClz8UVASxrA0tTqzINrQIyE_PyHWoMaqpB1ijYGJpp2YFZNQrGCrpgaATEILYhlA-DNQqmUJYJEIPYMB0IFWZQFkgGxIbpgKmsAeuF2QKCMBVwM8Cu8akBJV-oEDAioCxQqYpuJbHqgKEPZQNTP5QFjE2Yjmlz4CqBmQJNNzBiMJxJINRgfNqEGkbcwEIN4VJgVoa5flcblAXM2EASmLfBhgIzOJoxwPyO4Thg7oeZs3cqlAUsCDBYwJiYAbMHbt6GxRgOhYYbejiBfIgcfjVwv8JkQaEComHiNQrmUBYszGBmwFVghgqwgAG5ax4otoGlFkgEnFaAZRfcWKSUsnUZkIToBhZnID1L94P0TGiGq0aYDczWIBXLQGEILOegosDiDt3vyO4E-RcjD4BFkUMG5iOECmRZrKkK7vd9oFiBuBhY0oDcuWs2yG8bN2MYihw6UF83gOIcESIItRAxYOkJMr1_PZAEltAgO6ah5x64vwnGF1CFKVDWBO4jTH-DRGEyyGFoFo_hcUSkgz0PrC1A5AZQNAIrAxC7bzfcXGDlAY5AYPWhAKw_YN7bASpSgNUIhjsgpgPrFbhpwNoFJLIPJAKsY0DkflBwowQBzPkgJ2N3PkqsgiByWoCoQC4fsKYOWBAAaziQw-aA8jskpiBpFFjbwb0PrPPgBgNrPZB3wOUosO6DigNrOJBOsIchqQk5BYAgpBwFVoxwdVjjH9lnMAxKE7DyD1UFSBS9RMReKsBUIkIHOWRwlpXA-hvkz32g_InsR2DlDSeR_YssDqzdQf4GhwCwjgeRO0ElIbCmh6tHCp_mViAJrPlBJoJjABL2wCYAwvQ5K0BqwDkU2BwAya4FxR628Kzl4tK1U0BU6wpAnjIXAA)]
-- [鋼琴伴奏 TMD 檔案](xiao_quezi_1_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyNEBIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5iDUFCSAdQBks9JKUoFmq2lpfB0Q__L2Q1P1054v6fjZfee5xO2PNmz5enS_uedHe_3dCpoaXEp2ipYmnHZ2yq46nDZmOib2IGMe759xYuG1vd7Zr3sWfR0wuynPd2PGxpfztz8dMb65yt3gW183NAFNPzp2h3Pp8x_OmXjs7U9L2e3PW7oBlr0ZEfXs63bn_ZMfzZtw7PZO55ubHi_pwcUkApPO-aCbe4H8kwVnuzohLgDKP1yQaMCKEC59LUUbKkFuBQUFB43THg2e9Pz2eterFr1bEbf44aJYNHm3UA_AiUgolhDB-h9kFIFhaf9m591ditoBIDiJshDU-Hp_gVP1y97OrHjef--p33zX6yd82TH7mfTu5_u637R0Q4Mihcr5wH99HT7MoQ-H6C-J7uXPtu1-tn8KS-WrXra0f5kZ_fLmb0KrgpPlyx_sWq_AjD0FZ519z5tnQQ04umknheNmyDuAZk1cc-z9s6na1c-X70UaAcoXnftBkXtht4XKzc-n9XyfMuU53PmP2tufTl_9-OGJpDLKQ9AKFDQ0ufiigBmkMDS1KpMQytoQDjUGNRUg4PIxtBMyw7MqlEwVtAFQyMgBrENoXwYrFEwhbJMgBjEhulAqDCDskAyIDZMB0xlDVgvzBYQhKmAmwF2jU8NKAdAhYChBWUB8wOGlcSqe9YxEcoGBjeU9WztQpiOaXPgKl8s60bT_WTvAgxnEgg1GJ82oYYRN7BQQ7j02ZxOmOt3tUFZz6fMApIvd-0BG_qsrQnNmGctjRiOe960C2bO3qlQ1tOp-zBYwJiYAbMHbt6GxRgOhYYbejiBfIgcfjVwv8JkQaEComHiNQrmUBYszGBmwFVghsrTZSA_P5sHiu0XTaDQgKSVl4sXwY1FSilblwFJiO5nczeC9CzdD9IzoRmuGmH2kx29IBXLQGH4ciXIbHAYtPag-x3ZnSD_YuQBsChyyMB8hFCBLIs1VcH9vg8UKxAXv2yYCXLnrtkgv23cjGEocuhAfd0AinNEiCDUQsSe7AOHR_96IPli6waQHdPQcw_c3wTjC6jCFChrAvcRpr9BojAZ5DA0i8fwOCLSwZ5_ug4c3RtA0fhyMSgInvbthpv7ZOd8cAQ-XTJL4cWauTDv7QAVKU_7l2K4A2L60_4OuGnAshwksg8k8rQHHOj7QcGNEgQw54OcjN35KLEKgshpAaICuXzAmjpgQfBiL6gMeD4HlN8hMQVJo8_ngzwE8f6LmbBcXQMsGUAikHL06cStUPEXq0ExCvEwJDUhpwAQhJSjL_b3wdVhjX9kn8EwKE3Ayj9UFSBR9BIRe6kAU4kIHeSQwVlWPlu7BOTPfaD8iezHp0tWwklk_yKLA6tvkL_BIQBsRYHInaCSEFj1w9UjhU9zK5B8uXAGyERwDEDC_nkfyCyo6XNWgNSAc-iLxaDwfL4WFHvYwrMWs1b3Qa7VTeCVumG8gnG8tmk8goFdzCQemAS1DZGFjOKBotrAhGkaH69gHh-vDRSAhB1FxiKZhhDFYyySemSH4BKHFbFQi1G0wE3FZRCGg0i0HGGAGVDUMF7bGIvfkKTwhyO-cIf5j2CY4RSFpiNdOwVEUlIA8pS5AA)]
+- [主旋律 TMD 檔案](xiao_quezi_1.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyNEBIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvAe1oaQoMa84uSizAORnhKr8osz0zDyr5IzMvNTi1HgINzEHoaAkIxXob6B8TkpRKlCjlpbC0w39L2c3PF07QUFLi0vRVsHSjMveVsFVh8vGRN_EDqTz-fYVLxpa3--Z9bJn0dMJs5_2dD9uaHw5c_PTGeufr9wFNvxxQxfQnKdrdzyfMv_plI3P1va8nN32uKH7_Z6OJzu6nm3d_rRn-rNpG57N3vF0Y8P7PT2gYFN42jH3eWfH-z39QJ6pwpMdnWBeJ1D65YJGBVDwcelrKdhSC3ApKCg8bpjwbPam57PXvVi16tmMvscNE8Gizbuftu96MXMqLj8-ndABDASaePJxQxPUCS9W7X_WsPxFR_uz7t4XM-eD3DKzV8FV4emS5UApsCWdQBGwFEg_MHoUgEqBEs4QgaetK4CeUzAyAcXp8_UgJ7ycv_np_PkKziaPGia7mCLbBfI-0AqgY5_sWPt8zZonOxpeLpsG8SIkPUB89rR_2bM5nWC3Wig8ndDzcmHP86lAP24C2gk072nf_KcdXY8bep5OaH66btbjhl4g--Xi2c9ntQDZz9d2Ptk_9_nUmSBla6eD7IfFwtqeFyvngVw8rR0aC3CLQV5BYj_rmPh8zvxnaxc-nTbnxbLuJ3sXQP0BZAGd9mRX2_Mps17u2vOsrelZSyNQw_OmXU_2Tn06dR8IzWh7tmHx-z3zoRqeLmt6Nm_Oi6ZZQLNfLl4ENX7rMpBZcze-WLof6A-gIJD7ZEfvi2WNL1fOetbaAxLZ1waUetkw88mu2c83boY6AWIcSHPDVKBBEOOe7Nv_tH_9i60bXk4DpiKYUyEB9HTDRmDoPO3bDTJy53ygJU-XzHqxZi5I246Gp_1LIZY_7e-ABOLTfR1Pe9qe7p8JFH-xt_P5nD1A04G6ns9fCjQEmGShFrzctRsUYBO3vlgNCiGgayFuAQbbi_19QBEQd-2Sp_t6IAqeLlkJRBBlEPbTDb1A9cB0_XTnvheNwOgFa29ufblwBsiVfbuf960EKZ6zAhgILxYvBMUtPCooz51QoKClz8UVASxrA0tTqzINrQIyE_PyHWoMaqpB1ijYGJpp2YFZNQrGCrpgaATEILYhlA-DNQqmUJYJEIPYMB0IFWZQFkgGxIbpgKmsAeuF2QKCMBVwM8Cu8akBJV-oEDAioCxQqYpuJbHqgKEPZQNTP5QFjE2Yjmlz4CqBmQJNNzBiMJxJINRgfNqEGkbcwEIN4VJgVoa5flcblAXM2EASmLfBhgIzOJoxwPyO4Thg7oeZs3cqlAUsCDBYwJiYAbMHbt6GxRgOhYYbejiBfIgcfjVwv8JkQaEComHiNQrmUBYszGBmwFVghgqwgAG5ax4otoGlFkgEnFaAZRfcWKSUsnUZkIToBhZnID1L94P0TGiGq0aYDczWIBXLQGEILOegosDiDt3vMDeC_GoeD3U0aqiDpJCDBjMzIsuCPA_zNCKkYZ7fB4oWiJOBRQ3Iobtmgzy3cTOGocjBA_V2AyjSEUGCUAsRAxafINP71wNJYBENsmMaevaBe5xghAFVmAJlTeAZBcNXYFGYDHJAmoECElesgz0PrC5A5AZQPAJrAxC7bzfcXGDtAY5BYP2hAKxAYN7bASpTgPUIhjsgpgMrFrhpwOoFJLIPJAKsZEDkflBwY8Q9LJ1jdz5KrIIgclqAqEAuIJCzBEbcA6s4kMPmgDI8JKYgiRRY3cG9D6z04AYDqz2Qd8AFKbDyg4oDqziQTrCHIakJOQWAIKQgBdaMcHVY4x_ZZzAMShOwAhBVBUgUvUjEXizAVCJCBzlkcBaWwAoc5M99oAyK7Edg7Q0nkf2LLA6s3kH-BocAsJIHkTtBRSGwqoerRwqf5lYgCaz6QSaCYwAS9sA2AML0OStAasA5FNgeAMmuBcUetvCs5eLStVNA1OsKQJ4yFwA)]
+- [鋼琴伴奏 TMD 檔案](xiao_quezi_1_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyNEBIFRfllqXmJeUCDCooy80pSU-KLk_OLUhEqUssyU1Kh8rmJRZVA-cQ8JBenFhWDvFeQmZiXH59YVAR0QGpual4JQkl-UWZ6Zp5VckZmXmpxajyEm5iDUFCSAdQBks9JKUoFmq2lpfB0Q__L2Q1P1054v6fjZfee5xO2PNmz5enS_uedHe_3dCpoaXEp2ipYmnHZ2yq46nDZmOib2IGMe759xYuG1vd7Zr3sWfR0wuynPd2PGxpfztz8dMb65yt3gW183NAFNPzp2h3Pp8x_OmXjs7U9L2e3PW7oBlr0ZEfXs63bn_ZMfzZtw7PZO55ubHi_pwcUkApPO-aCbe4H8kwVnuzohLgDKP1yQaMCKEC59LUUbKkFuBQUFB43THg2e9Pz2eterFr1bEbf44aJYNHm3UA_AiUgolhDB-h9kFIFhaf9m591ditoBIDiJshDU-Hp_gVP1y97OrHjef--p33zX6yd82TH7mfTu5_u637R0Q4Mihcr5wH99HT7MoQ-H6C-J7uXPtu1-tn8KS-WrXra0f5kZ_fLmb0KrgpPlyx_sWq_AjD0FZ519z5tnQQ04umknheNmyDuAZk1cc-z9s6na1c-X70UaAcoXnftBkXtht4XKzc-n9XyfMuU53PmP2tufTl_9-OGJpDLKQ9AKFDQ0ufiigBmkMDS1KpMQytoQDjUGNRUg4PIxtBMyw7MqlEwVtAFQyMgBrENoXwYrFEwhbJMgBjEhulAqDCDskAyIDZMB0xlDVgvzBYQhKmAmwF2jU8NKAdAhYChBWUB8wOGlcSqe9YxEcoGBjeU9WztQpiOaXPgKl8s60bT_WTvAgxnEgg1GJ82oYYRN7BQQ7j02ZxOmOt3tUFZz6fMApIvd-0BG_qsrQnNmGctjRiOe960C2bO3qlQ1tOp-zBYwJiYAbMHbt6GxRgOhYYbejiBfIgcfjVwv8JkQaEComHiNQrmUBYszGBmwFVghsrTZSA_P5sHiu0XTaDQgKSVl4sXwY1FSilblwFJiO5nczeC9CzdD9IzoRmuGmH2kx29IBXLQGH4ciXIbHAYtPag-x3mRpBfzeOhjkYNdZAUctBgZkZkWZDnYZ5GhDTM8_tA0QJx8suGmSCH7poN8tzGzRiGIgcP1NsNoEhHBAlCLUTsyT5wgPSvB5Ivtm4A2TENPfvAPU4wwoAqTIGyJvCMguErsChMBjkgzUABiSvWwZ5_ug4c3xtA8fhyMSgInvbthpv7ZOd8cAw-XTJL4cWauTDv7QCVKU_7l2K4A2L60_4OuGnAwhwksg8k8rQHHOj7QcGNEfewdI7d-SixCoLIaQGiArmAQM4SGHH_Yi-oEHg-B5ThITEFSaTP54M8BPH-i5mwbF0DLBpAIpCC9OnErVDxF6tBMQrxMCQ1IacAEIQUpC_298HVYY1_ZJ_BMChNwApAVBUgUfQiEXuxAFOJCB3kkMFZWD5buwTkz32gDIrsx6dLVsJJZP8iiwPrb5C_wSEAbEaByJ2gohBY98PVI4VPcyuQfLlwBshEcAxAwv55H8gsqOlzVoDUgHPoi8Wg8Hy-FhR72MKzFrNa90Gu1k3gtbphvIJxvLZpPIKBXcwkHpgEtQ2RhYzigaLawIRpGh8PLKfitYECkLCjyFgk0xCieIxFUo_sEFziJDoQvykk2o0w2AwoahivbYzFQUhS-F2Jz1ewcCXoKZyi0GSka6eASEkKQJ4yFwA)]
 
 ## 分析
 
@@ -88,15 +88,15 @@ tmd_source:
    - 適合: soprano, mezzo-soprano, contralto, tenor, baritone, bass
 🏛  結構:      XiaoQuezi1 (60.0s)
 ⚡ 編曲密度:        Peak 1 軌道同時演奏
-🗝  調性診斷：       D# 調性不明確（純淨自然大調，未偵測到可信轉調）
+🗝  調性診斷：       D# 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  G, F, A#, D#, G#
-   - 調性數值:    D# 調性不明確 [相關度: 0.72, 穩定度: Ambiguous, 自然音純度: 100.0%]
-   - 候選調性 (K-S): D# 大調 (0.72), G 小調 (0.70), A# 大調 (0.65)
+   - 調性數值:    D# 大調 [相關度: 0.74, 穩定度: Moderate, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D# 大調 (0.74), G 小調 (0.69), A# 大調 (0.63)
    - 五度圈歷程:   -3
    - 各段落調性細節:
-     • [XiaoQuezi1 #1]: D# 調性不明確 (r: 0.72, 自然音純度: 100.0%)
+     • [XiaoQuezi1 #1]: D# 大調 (r: 0.74, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -111,15 +111,15 @@ tmd_source:
   [ 十二半音累積音高分佈 ]
      C  : ████████                   9.1%
      C# :                            0.0%
-     D  : ███                        2.9%
-     D# : ███████████               12.5%
+     D  : ███                        3.4%
+     D# : █████████████             14.6%
      E  :                            0.0%
      F  : ██████████████████        19.8%
      F# :                            0.0%
      G  : ████████████████████████  26.6%
-     G# : ██████████                10.7%
+     G# : █████████                 10.2%
      A  :                            0.0%
-     A# : █████████████████         18.5%
+     A# : ███████████████           16.4%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
