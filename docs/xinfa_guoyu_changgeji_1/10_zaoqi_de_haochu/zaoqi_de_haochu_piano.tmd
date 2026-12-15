@@ -1,0 +1,45 @@
+::SCORE::
+~ "tag: collection:xinfa_guoyu_changgeji_1"
+~ "tag: volume:xinfa_guoyu_changgeji_1"
+~ "tag: source:xinfa_guoyu_changgeji_1"
+~ "tag: source_page:P039"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:piano_arrangement"
+~ "tag: origin:chinese_original"
+~ "tag: theme:daily_life"
+** 早起的好處（鋼琴伴奏版） **
+!= 104
+?= C
+<4/4>
+~ "編纂：王崇杞"
+~ "校訂：莊俞"
+~ "《新法國語唱歌集 第一冊》，頁 39–40，上海商務印書館，1920"
+
+/* =========================================================================
+   【曲目說明】
+   ・編曲說明（鋼琴伴奏版）：
+     右手 (PianoRH) 忠實呈現原譜主旋律與三段歌詞，左手 (PianoLH) 以明快舒暢的四拍子風琴／鋼琴和聲伴奏。
+   ・注意（原書教學說明）：教歌詞的時候，細細兒說明早起的好處；為什麼身體得著的好處？為什麼得著不遲到的好處？為什麼先生稱讚他好好？
+
+   【歌詞全文】
+   （一）起身須要早，身體就漸漸兒好。
+   （二）起身須要早，天天不會有遲到。
+   （三）起身須要早，先生歡喜道好好。
+   ========================================================================= */
+
+ZaoqiDeHaochu:PianoRH@|0|{
+    <4*>
+    | 1 2 3 5 | 6 - 5 5 | 3 3 2 3 | 1 - - 0 |
+    L1| 起 身 須 要 | 早 - 身 體 | 就 漸 漸 兒 | 好 - - 0 |
+    L2| 起 身 須 要 | 早 - 天 天 | 不 會 有 遲 | 到 - - 0 |
+    L3| 起 身 須 要 | 早 - 先 生 | 歡 喜 道 好 | 好 - - 0 |
+}
+
+ZaoqiDeHaochu:PianoLH@|0|{
+    <4*>
+    | 1_ 5__ 1_+5_ 3_+5_ | 4__ 6__+1_ 1_ 3_+5_ |
+    | 1_ 3_+5_ 5__ 1_+5_ | 1_+3_+5_ - - 0 |
+}
+
+-> ZaoqiDeHaochu[L1] -> ZaoqiDeHaochu[L2] -> ZaoqiDeHaochu[L3] -> #

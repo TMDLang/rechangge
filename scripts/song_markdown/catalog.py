@@ -22,6 +22,8 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
     ("minguo_changgeji_2", "民國唱歌集 第二集（1913）"),
     ("minguo_changgeji_3", "民國唱歌集 第三集（1913）"),
     ("minguo_changgeji_4", "民國唱歌集 第四集（1913）"),
+    ("xinfa_guoyu_changgeji_1", "新法國語唱歌集 第一冊（1920）"),
+    ("xinfa_guoyu_changgeji_2", "新法國語唱歌集 第二冊（1920）"),
     ("xiaoxuesheng_changgeji_1930", "小學生唱歌集（1930）"),
     ("changge_bisai_1933", "唱歌比賽會用歌曲（1933）"),
     ("qingliang_geji_1936", "清涼歌集（1936）"),
@@ -36,6 +38,8 @@ COLLECTION_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "《民國唱歌集》",
     "minguo_changgeji_3": "《民國唱歌集》",
     "minguo_changgeji_4": "《民國唱歌集》",
+    "xinfa_guoyu_changgeji_1": "《新法國語唱歌集》",
+    "xinfa_guoyu_changgeji_2": "《新法國語唱歌集》",
     "xiaoxuesheng_changgeji_1930": "《小學生唱歌集》",
     "changge_bisai_1933": "《唱歌比賽會用歌曲》",
     "qingliang_geji_1936": "《清涼歌集》",
@@ -50,6 +54,8 @@ VOLUME_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "第二集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_3": "第三集・女學校適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_4": "第四集・遊戲軍隊社會適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
+    "xinfa_guoyu_changgeji_1": "第一冊（松江王崇杞編纂、武進莊俞校訂，上海商務印書館，1920）",
+    "xinfa_guoyu_changgeji_2": "第二冊（松江王崇杞編纂、武進莊俞校訂，上海商務印書館，1920）",
     "xiaoxuesheng_changgeji_1930": "全一冊（錢君匋、陳嘯空合編，上海北新書局，1930 初版／1935 三版）",
     "changge_bisai_1933": "北平市中小學二十二年春季（1933）",
     "qingliang_geji_1936": "全一冊（弘一法師作歌，劉質平等作曲，1936）",
@@ -66,6 +72,8 @@ VOLUME_NAV_TITLES: dict[str, str] = {
     "minguo_changgeji_2": "第二集",
     "minguo_changgeji_3": "第三集",
     "minguo_changgeji_4": "第四集",
+    "xinfa_guoyu_changgeji_1": "第一冊",
+    "xinfa_guoyu_changgeji_2": "第二冊",
     "xiaoxuesheng_changgeji_1930": "全一冊",
     "changge_bisai_1933": "全一冊",
     "qingliang_geji_1936": "全一冊",
@@ -81,6 +89,8 @@ SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "minguo_changgeji_2",
     "minguo_changgeji_3",
     "minguo_changgeji_4",
+    "xinfa_guoyu_changgeji_1",
+    "xinfa_guoyu_changgeji_2",
     "xiaoxuesheng_changgeji_1930",
     "changge_bisai_1933",
     "qingliang_geji_1936",
@@ -95,6 +105,8 @@ NAV_COLLECTION_GROUPS: dict[str, str] = {
     "minguo_changgeji_2": "民國唱歌集（1913）",
     "minguo_changgeji_3": "民國唱歌集（1913）",
     "minguo_changgeji_4": "民國唱歌集（1913）",
+    "xinfa_guoyu_changgeji_1": "新法國語唱歌集（1920）",
+    "xinfa_guoyu_changgeji_2": "新法國語唱歌集（1920）",
 }
 
 BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
@@ -136,6 +148,26 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P001.jpg": "封面：《民國唱歌集 第四編》，上海商務印書館發行。",
         "P002.jpg": "目次：《民國唱歌集 第四集》（遊戲適用 9 首、軍隊適用 4 首、社會適用 8 首，北平特別市中山圖書館藏書章），全冊 21 首。",
         "P064.jpg": "封底與館藏編號（`341103`）。",
+    },
+    "xinfa_guoyu_changgeji_1": {
+        "P001.jpg": "封面：《新法國語唱歌集 第一冊》（國民學校用），上海商務印書館印行。",
+        "P002.jpg": "目錄：含編纂大意、教學順序、進行曲、發音練習曲、正譜簡譜對照與樂歌 20 首。",
+        "P003.jpg": "〈編纂的大意〉首頁（說明全套四冊採白話文、注音字母與五線正譜）。",
+        "P008.jpg": "〈進行曲一〉（HINOMARU—FLAG MARCH）風琴／鋼琴譜。",
+        "P015.jpg": "〈發音練習曲〉五線譜。",
+        "P018.jpg": "〈正譜音符和簡譜音符的對照〉圖表。",
+        "P062.jpg": "版權頁：中華民國九年（1920）九月初版，《新法國語唱歌集四冊》第一冊（New Method School Songs in Pai Hua and Phonetic Script），松江王崇杞編纂、武進莊俞校訂，商務印書館發行。",
+        "P063.jpg": "封底與館藏印記。",
+    },
+    "xinfa_guoyu_changgeji_2": {
+        "P001.jpg": "封面：《新法國語唱歌集 第二冊》（國民學校用），上海商務印書館印行。",
+        "P002.jpg": "目錄：含第二學年教學順序、進行曲、發音練習曲與口形圖、音階練習曲、正譜簡譜對照與樂歌 20 首。",
+        "P003.jpg": "〈第二學年的教學順序〉首頁。",
+        "P006.jpg": "〈進行曲一〉大譜表。",
+        "P015.jpg": "〈口形圖〉（A、E、I、O、U 母音發音剖面與口型示意圖）。",
+        "P020.jpg": "〈正譜和簡譜的對照〉（C 調鍵盤與高低音譜對照表）。",
+        "P066.jpg": "版權頁：中華民國九年（1920）十月初版，《新法國語唱歌集四冊》第二冊，松江王崇杞編纂、武進莊俞校訂，商務印書館發行。",
+        "P067.jpg": "封底（商務印書館社徽）。",
     },
     "xiaoxuesheng_changgeji_1930": {
         "P002.jpg": "封面：《小學生唱歌集》，錢君匋、陳嘯空合編（錢君匋經典紅藍幾何 Art Deco 裝幀設計）。",
@@ -190,6 +222,8 @@ BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "minguo_changgeji_2": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第二集》（上海商務印書館，民國二年一月初版、三年五月五版，國家圖書館藏本）原書彩色封面、藏書卡、目次、版權頁與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_3": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第三集（女學校適用）》（上海商務印書館，民國二年五月再版）原書封面、目次、版權頁與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_4": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第四集（遊戲・軍隊・社會適用）》（上海商務印書館，1913 年初版）原書封面、目次與封底掃描（共 {img_count} 頁）。",
+    "xinfa_guoyu_changgeji_1": "王崇杞編纂、莊俞校訂《新法國語唱歌集 第一冊》（上海商務印書館，民國九年九月初版）原書封面、目錄、編纂大意、進行曲、發音練習曲、正譜簡譜對照與版權頁掃描（共 {img_count} 頁）。",
+    "xinfa_guoyu_changgeji_2": "王崇杞編纂、莊俞校訂《新法國語唱歌集 第二冊》（上海商務印書館，民國九年十月初版）原書封面、目錄、教學順序、進行曲、發音口形圖、正譜簡譜對照與版權頁掃描（共 {img_count} 頁）。",
     "xiaoxuesheng_changgeji_1930": "錢君匋、陳嘯空合編《小學生唱歌集》（上海北新書局，1930 年 8 月初版、1935 年 9 月三版，國立臺灣圖書館藏本）原書紅藍幾何封面、內封、版權頁、目次與臺灣省圖書館借書卡掃描（共 {img_count} 頁）。",
     "changge_bisai_1933": "北平市中小學唱歌比賽會編《北平市中小學二十二年春季唱歌比賽會用歌曲》（中華樂社，民國二十二年五月出版）原書封面、目錄、廣告、出版書目、版權頁與封底掃描（共 {img_count} 頁）。",
     "qingliang_geji_1936": "弘一法師作歌、劉質平等作曲《清涼歌集》（開明書店，民國二十五年十月初版）原書篆書封面、弘一上人肖像、夏丏尊序、目次、書目廣告與版權頁掃描（共 {img_count} 頁）。",
@@ -229,6 +263,14 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
     ),
     ("minguo_changgeji_4", "minguo_changgeji_4"): (
         "《民國唱歌集 第四集》由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於民國初年（1913）發行，分為「遊戲適用」（9 首，附隊形圖解與演習規則）、「軍隊適用」（4 首，含三部和聲原譜〈鳩迦進軍〉即 *Marching Through Georgia*）與「社會適用」（8 首，涵蓋〈親恩〉、〈尊俠〉、〈戒賭博〉、〈戒鴉片〉、〈戒紙煙〉、〈剪辮〉、〈勸用國貨〉、〈改良私塾〉），全冊共 21 首。"
+    ),
+    ("xinfa_guoyu_changgeji_1", "xinfa_guoyu_changgeji_1"): (
+        "《新法國語唱歌集 第一冊》（*New Method School Songs in Pai Hua and Phonetic Script*）由松江王崇杞編纂、武進莊俞校訂，上海商務印書館於中華民國九年（1920）九月初版，係民國九年國民學校全面改授「國語」白話文與注音字母後最早刊行之五線譜國語唱歌教材之一。"
+        "全冊正文收錄 20 首單聲部五線譜白話兒歌（由二音、三音循序漸進至完整音階），每曲皆附直排注音字母歌詞與「注意」教學指引。"
+    ),
+    ("xinfa_guoyu_changgeji_2", "xinfa_guoyu_changgeji_2"): (
+        "《新法國語唱歌集 第二冊》（*New Method School Songs in Pai Hua and Phonetic Script*）由松江王崇杞編纂、武進莊俞校訂，上海商務印書館於中華民國九年（1920）十月初版，供國民學校第二學年使用。"
+        "全冊正文收錄 20 首附**原版大譜表低音八度伴奏**之五線譜白話兒歌（如〈螢〉、〈蟋蟀〉、〈不字的練習〉、〈雪的人〉、〈紙鳶〉、〈跳繩〉、〈儲蓄的器具〉等），各曲均附注音字母歌詞與教學注意，伴奏版忠實還原原書低音譜表。"
     ),
     ("xiaoxuesheng_changgeji_1930", "xiaoxuesheng_changgeji_1930"): (
         "《小學生唱歌集》由民國著名書籍裝幀家兼音樂教育家錢君匋（1907–1998）與陳嘯空合編，上海北新書局於 1930 年 8 月初版印行（本冊為國立臺灣圖書館藏 1935 年 9 月三版，封面採錢君匋招牌之紅藍現代幾何裝幀設計）。"
@@ -274,6 +316,8 @@ FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "minguo_changgeji_2": "曲次",
     "minguo_changgeji_3": "曲次",
     "minguo_changgeji_4": "曲次",
+    "xinfa_guoyu_changgeji_1": "曲次",
+    "xinfa_guoyu_changgeji_2": "曲次",
     "xiaoxuesheng_changgeji_1930": "曲次",
     "changge_bisai_1933": "曲次",
     "qingliang_geji_1936": "曲次",
@@ -298,6 +342,12 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "minguo_changgeji_4": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "xinfa_guoyu_changgeji_1": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
+    ),
+    "xinfa_guoyu_changgeji_2": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "xiaoxuesheng_changgeji_1930": lambda _, parts: (

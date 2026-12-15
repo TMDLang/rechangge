@@ -1,0 +1,43 @@
+::SCORE::
+~ "tag: collection:xinfa_guoyu_changgeji_1"
+~ "tag: volume:xinfa_guoyu_changgeji_1"
+~ "tag: source:xinfa_guoyu_changgeji_1"
+~ "tag: source_page:P035"
+~ "tag: provenance:printed_score"
+~ "tag: evidence:primary_scan"
+~ "tag: version:piano_arrangement"
+~ "tag: origin:chinese_original"
+~ "tag: theme:school_life"
+** 好學生（鋼琴伴奏版） **
+!= 100
+?= C
+<4/4>
+~ "編纂：王崇杞"
+~ "校訂：莊俞"
+~ "《新法國語唱歌集 第一冊》，頁 35–36，上海商務印書館，1920"
+
+/* =========================================================================
+   【曲目說明】
+   ・編曲說明（鋼琴伴奏版）：
+     右手 (PianoRH) 忠實呈現原譜主旋律與兩段歌詞，左手 (PianoLH) 以明朗穩健的四拍子風琴／鋼琴和聲伴奏。
+   ・注意（原書教學說明）：這隻歌詞，可以和修身科聯絡起來，叫他們都要做好的學生。
+
+   【歌詞全文】
+   （一）好學生！好學生！讀起書來很用心。
+   （二）好學生！好學生！做起事來很認真。
+   ========================================================================= */
+
+HaoXuesheng:PianoRH@|0|{
+    <4*>
+    | 5 5 4 - | 5 5 4 - | 5 5 4 3 | 2 3 1 - |
+    L1| 好 學 生 - | 好 學 生 - | 讀 起 書 來 | 很 用 心 - |
+    L2| 好 學 生 - | 好 學 生 - | 做 起 事 來 | 很 認 真 - |
+}
+
+HaoXuesheng:PianoLH@|0|{
+    <4*>
+    | 1_ 3_+5_ 4__ 6__+1_ | 1_ 3_+5_ 5__ 7__+2_ |
+    | 1_ 3_+5_ 4__+6__ 1_+5_ | 5__+2_ 1_+5_ 1_+3_+5_ - |
+}
+
+-> HaoXuesheng[L1] -> HaoXuesheng[L2] -> #
