@@ -64,8 +64,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](xie_zhuren.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjRAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PGUxMycyviczDSg_VpaCi_WzH2yY_eTXbsUtLS4FG0VDA1MuOxtFdy5bIz0TexAep9vX_GiofX9nlkvexY9nTD7aU_344bGlzM3P52x_vnKXWDjHzd0Pd3Q_3TtjudT5j-dsvHZ2p6Xs9seN3S_39PzckGjgrERkPFkR9ezrduf9kx_Nm3Ds9k7nm5sAAqCglDhacfc550d7_f0A3mmCk92dAJ5Slxc-loKttQCXAoKCo8bJjybven57HUvVq16NqPvccNEsGjz7qftu17MnIrLg08ndABDALcPO0jz2Ps9nUihAtTc_bS3C8gFij9uaIK66MWq_c8alr_oaH_W3fti5nyg09wVni5ZDhQGa2l42tsOFgYZBYwmBaAyIOtp6wqgB4ExqAB06vP1IGe8nL_56fz5Ci4mjxomu5iCLICFxNqeFyvngXRMa4eGxNMls0CJYe-Cp-u2vejZBjIQSeR5M9A-FJFnc_c_Wznz6dwJQA88XbIS6nrK4woKFLT0ubgiMlOjMkqLUvOsAjIT8_IdagxqqkG2KNhYaNmBGTUKRgq6YFyjYAgkQbhGwTQeSIEgVmmwRp8akI-BXKCHwNJAXwFpoMfAPGAIwI3Aow4cniALsdhnqmAMZBlCxcBOgjgCrBDmCGDA4rEIZA0woBWAIQ2SnzsBZHVvF1T1SrhhtVxcunYK8OBSAHKUuQA)]
-- [鋼琴伴奏 TMD 檔案](xie_zhuren_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjRAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWSmJlTGZ-TmQa0XEtL4cWauU927H6ya9f7PR0vu_c8n7DlyZ4tT5f2P-_seL-nU0FLi0vRVsHQwITL3lbBncvGSN_EDmTg8-0rXjS0vt8z62XPoqcTZj_t6X7c0Phy5uanM9Y_X7kLbOfjhq6nG_qfrt3xfMr8p1M2Plvb83J22-OG7vd7el4uaFQwNgIynuzoerZ1-9Oe6c-mbXg2e8fTjQ1AQVCgKjztmAt2Qj-QZ6rwZEcnkKfExaWvpWBLLcCloKDwuGHCs9mbns9e92LVqmcz-h43TASLNu8GehAoARHFGjRAv4OUKig87d_8rLNbQSMAFDVBHpoKT_cveLp-2dOJHc_79z3tm_9i7RxgCD-b3v10X_eLjnZgOLxYOQ_ozafblyH0-QD1vWztfbJ76Ytlq552tD-d1PO8ddmTnd1PWycBdTybv_Hpnn6g7qcdbS-WLwbKvmjcBHHN44YmkDsoDw4oUNDS5-KKyEyNyigtSs2zgvrKocagphrsXxsLLTswo0bBSEEXjGsUDIEkCNcomMYDKRDEKg3W6FOj8HTJLCAXmPbA0k_2LgDST9dtA_Ne9IBoiBF41HFBHWGKxT5TBWMgyxAqBnYSxBFghTBHPG-ej8cikDXP5u5XeLZyJkh-7gSQ1b1dUNUr4YbVYoSWD3JomcBDyzQ-XsEoHuSQeJCTkATQZdA1oMqjiWhDvAdyh66dAtwpCkCOMhcA)]
+- [主旋律 TMD 檔案](xie_zhuren.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjRAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PGUxMycyviczDSg_VpaCi_WzH2yY_eTXbsUtLS4FG0VDA1MuOxtFdy5bIz0TexAep9vX_GiofX9nlkvexY9nTD7aU_344bGlzM3P52x_vnKXWDjHzd0Pd3Q_3TtjudT5j-dsvHZ2p6Xs9seN3S_39PzckGjgrERkPFkR9ezrduf9kx_Nm3Ds9k7nm5sAAqCglDhacfc550d7_f0A3mmCk92dAJ5Slxc-loKttQCXAoKCo8bJjybven57HUvVq16NqPvccNEsGjz7qftu17MnIrLg08ndABDALcPO0jz2Ps9nUihAtTc_bS3C8gFij9uaIK66MWq_c8alr_oaH_W3fti5nyg09wVni5ZDhQGa2l42tsOFgYZBYwmBaAyIOtp6wqgB4ExqAB06vP1IGe8nL_56fz5Ci4mjxomu5iCLICFxNqeFyvngXRMa4eGxNMls0CJYe-Cp-u2vejZBjIQSeR5M9A-FJFnc_c_Wznz6dwJQA88XbIS6nrK4woKFLT0ubgiMlOjMkqLUvOsAjIT8_IdagxqqkG2KNhYaNmBGTUKRgq6YFyjYAgkzePBTFMQBYLY5cFafWpAfgZygV4CywP9BaSBXgPzgGEANwOPOnCIgmzEYqGpgjGQZQgVA7sJ4gqwQpgjgEGLxyKQNcCgVgCGNUh-7gSQ1b1dUNUr4YbVcnHp2inAA0wByFHmAgA)]
+- [鋼琴伴奏 TMD 檔案](xie_zhuren_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjRAyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWSmJlTGZ-TmQa0XEtL4cWauU927H6ya9f7PR0vu_c8n7DlyZ4tT5f2P-_seL-nU0FLi0vRVsHQwITL3lbBncvGSN_EDmTg8-0rXjS0vt8z62XPoqcTZj_t6X7c0Phy5uanM9Y_X7kLbOfjhq6nG_qfrt3xfMr8p1M2Plvb83J22-OG7vd7el4uaFQwNgIynuzoerZ1-9Oe6c-mbXg2e8fTjQ1AQVCgKjztmAt2Qj-QZ6rwZEcnkKfExaWvpWBLLcCloKDwuGHCs9mbns9e92LVqmcz-h43TASLNu8GehAoARHFGjRAv4OUKig87d_8rLNbQSMAFDVBHpoKT_cveLp-2dOJHc_79z3tm_9i7RxgCD-b3v10X_eLjnZgOLxYOQ_ozafblyH0-QD1vWztfbJ76Ytlq552tD-d1PO8ddmTnd1PWycBdTybv_Hpnn6g7qcdbS-WLwbKvmjcBHHN44YmkDsoDw4oUNDS5-KKyEyNyigtSs2zgvrKocagphrsXxsLLTswo0bBSEEXjGsUDIGkeTyYaQqiQBC7PFirT43C0yWzgFxg6gPLP9m7AEg_XbcNzHvRA6IhZuBRxwV1hikWC00VjIEsQ6gY2E0QV4AVwhzxvHk-HotA1jybu1_h2cqZIPm5E0BW93ZBVa-EG1aLEV4-yOFlAg8v0_h4BaN4kEPiQU5CEkCXQdeAKo8mog3xHsgdunYKcKcoADnKXAA)]
 
 ## 分析
 
@@ -85,12 +85,12 @@ tmd_source:
 🗝  調性診斷：       D 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  A, G, D, B
-   - 調性數值:    D 大調 [相關度: 0.76, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): D 大調 (0.76), G 大調 (0.66), G 小調 (0.53)
+   - 核心骨幹音:  A, D, G, F#, B
+   - 調性數值:    D 大調 [相關度: 0.86, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): D 大調 (0.86), G 大調 (0.56), D 小調 (0.53)
    - 五度圈歷程:   +2
    - 各段落調性細節:
-     • [XieZhuren #1]: D 大調 (r: 0.76, 自然音純度: 100.0%)
+     • [XieZhuren #1]: D 大調 (r: 0.86, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -109,8 +109,8 @@ tmd_source:
      D# :                            0.0%
      E  :                            0.0%
      F  :                            0.0%
-     F# :                            0.0%
-     G  : █████████████████████     32.5%
+     F# : ██████                    10.0%
+     G  : ██████████████            22.5%
      G# :                            0.0%
      A  : ████████████████████████  37.5%
      A# :                            0.0%

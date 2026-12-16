@@ -65,8 +65,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](maotouying.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6HGgfE5KUSpQo5aWwotNk18uWPty-04FLS0uRVsFQwMDLntbBXcuGxN9EzuQzufbV7xoaH2_Z9bLnkVPJ8x-2tP9uKHx5czNT2esf75yF9jwxw1dTzf0P1274_mU-U-nbHy2tufl7LbHDd3v93Q82dH1bOv2pz3Tn03b8Gz2jqcbG97v6QGFm8LTjrnPOzve7-kH8kwVnuzoBPM6gdIvFzQqgIKPS19LwZZagEtBQeFxw4Rnszc9n73uxapVz2b0PW6YCBZt3v20fdeLmVNx-fHphA5gIFDZk8_XrAF6UgHoV6Dup71dL5uBNjRB3fNi1f5nDctfdLQ_6-59MXM-0GHuCk-XLAcKg21reNrbDhYGGQSMJwWgMiDraesKoPcUDI0UgA59vh7kiJfzNz-dP1_B3eRRw2RXU5AFsHBY2_Ni5TyQjmnt0HCAJwWgPmT285l7ny5Z-WJ6_4tdm562Ln22feOzedOhbn3aseHJrrZnM2cBPfFi2eSXi-c_ndAMsnfx7Cf72oDk077dz3o7gYzny_ZC9eCy5-nU_id7Fzxbtwto4tMls55umPiifdXTddue7Nr1fs98kE7KUwEUKGjpc3H5JuaX5JdWZualWwVkJublO9QY1FSDrFGwsdCyAzNqFAwVdIHQSMEYTOsCRYzAtLGCKVzEDEybgtWAZGugqo2gaoEiYNN8akB-BwsAPa0AynQwI3CJA8MezAJGgAIwBoAsYCSAZYAxAZYBRocCMD7gFmFxNwiT5m6IbiR3A-MZLACMGgVgbINYO7ogLl8Gdfni-QrAuIcbDoxyiI59bVA2MCmAZYDpAapjtgIwVaC7HOQ-kDtAtAFYA6aIGZBtAnW5MRBCXA7yA4bLISELClcgCQ5ZiBG4xIGpUAGYDBWA6RDsW2BKBLl9w0SIrvZVIN66beCw2AW3rJaLS9dOAZGiFIA8ZS4A)]
-- [鋼琴伴奏 TMD 檔案](maotouying_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUAZLPSSlKBZqtpaXwYtPklwvWvty-8_2ejpfde55P2PJkz5anS_ufd3a839OpoKXFpWirYGhgwGVvq-DOZWOib2IHMu759hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AW28XFD19MN_U_X7ng-Zf7TKRufre15ObvtcUM30KInO7qebd3-tGf6s2kbns3e8XRjw_s9PaCQVHjaMRdscz-QZ6rwZEcnxB1A6ZcLGhVAAcqlr6VgSy3ApaCg8LhhAtA3z2ZverFq1bMZfY8bJoJFm3c_7d_8rLNbQSMAFOJBHpoKT_cveLp-2dOJHc_79z3tm_9i7ZwnO3Y_m979dB_QU7Ofbl-GUO4DVP5k99LnK1c-bVz6dMe2Z3M6n02d8WRX99M9W592zX4-q-Xp7NnPunufTup50bgJEuRATz6bs_rZuq1PJ-551t75uKEHHjmPG3qf9ve-WNYGlHo6bRZQ-4vNq55O7X-xat6zDYsfNzSBnEx5cECBgpY-F5dvYn5JfmllZl66FTQAHGoMaqpBFinYWGjZgRk1CoYKukBopGAMpnWBIkZg2ljBFC5iBqZNwWpAsjVQ1UZQtUARsGk-NaDkCBYAelsB6G-4EbjEn8_cC2Y9XbJS4cX0fiDrxa5NYJmnrUvBMs-2b1R4Nm863CIs7gZh0twN0Y3k7qcdG8ACT3a1KTybOQvE2tEFcfkyqMsXz1d4OqEZbvjLxbMhOva1QdlP-3aDZZ71dkJ1zFZ4vgziPySXg9wHcgeINgBrwBQxA7JNoC43BkKIy0F-wHA5JGRB4QokwSELMQKXODDVKTzZu0Dh2bpdYN8-XQLy7dMNEyG62leBeOu2gcNiF9yyWswE5YOcoEwQCSpewThe2zQewQB6MD5ewQhd0AQoaBYfrw0UAiKQErBmEAOhHuJNCk3FphCLuQZY-KjGYbUZGjy6dgqIEFIA8pS5AA)]
+- [主旋律 TMD 檔案](maotouying.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6HGgfE5KUSpQo5aWwotNk18uWPty-04FLS0uRVsFQwMDLntbBXcuGxN9EzuQzufbV7xoaH2_Z9bLnkVPJ8x-2tP9uKHx5czNT2esf75yF9jwxw1dTzf0P1274_mU-U-nbHy2tufl7LbHDd3v93Q82dH1bOv2pz3Tn03b8Gz2jqcbG97v6QGFm8LTjrnPOzve7-kH8kwVnuzoBPM6gdIvFzQqgIKPS19LwZZagEtBQeFxw4Rnszc9n73uxapVz2b0PW6YCBZt3v20fdeLmVNx-fHphA5gIFDZk8_XrAF6UgHoV6Dup71dL5uBNjRB3fNi1f5nDctfdLQ_6-59MXM-0GHuCk-XLAcKg21reNrbDhYGGQSMJwWgMiDraesKoPcUDI0UgA59vh7kiJfzNz-dP1_B3eRRw2RXU5AFsHBY2_Ni5TyQjmnt0HCAJwWgPmT285l7ny5Z-WJ6_4tdm562Ln22feOzedOhbn3aseHJrrZnM2cBPfFi2eSXi-c_ndAMsnfx7Cf72oDk077dz3o7gYzny_ZC9eCy5-nU_id7Fzxbtwto4tMls55umPiifdXTddue7Nr1fs98kE7KUwEUKGjpc3H5JuaX5JdWZualWwVkJublO9QY1FSDrFGwsdCyAzNqFAwVdIHQSMEYTOsCRYzAtLGCKVzEDEybgtWAZGugqo2gaoEiYNN8akB-BwsAPa0AynQwI3CJA8MezAJGgAIwBoAsYCSAZYAxAZYBRocCMD7gFmFxNwiT5m6IbiR3A-MZLACMGgVgbINYO7ogLl8Gdfni-QrAuIcbDoxyiI59bVA2MCmAZYDpAapjtgIwVaC7HOQ-kDtAtAFYA6aIGZBtAnW5CZCEuBzkBwyXQ0IWFK5AEhyyECNwiQNToQIwGSoA0yHYt8CUCHL7hokQXe2rQLx128BhsQtuWS0Xl66dAiJFKQB5ylwA)]
+- [鋼琴伴奏 TMD 檔案](maotouying_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgyMjBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUAZLPSSlKBZqtpaXwYtPklwvWvty-8_2ejpfde55P2PJkz5anS_ufd3a839OpoKXFpWirYGhgwGVvq-DOZWOib2IHMu759hUvGlrf75n1smfR0wmzn_Z0P25ofDlz89MZ65-v3AW28XFD19MN_U_X7ng-Zf7TKRufre15ObvtcUM30KInO7qebd3-tGf6s2kbns3e8XRjw_s9PaCQVHjaMRdscz-QZ6rwZEcnxB1A6ZcLGhVAAcqlr6VgSy3ApaCg8LhhAtA3z2ZverFq1bMZfY8bJoJFm3c_7d_8rLNbQSMAFOJBHpoKT_cveLp-2dOJHc_79z3tm_9i7ZwnO3Y_m979dB_QU7Ofbl-GUO4DVP5k99LnK1c-bVz6dMe2Z3M6n02d8WRX99M9W592zX4-q-Xp7NnPunufTup50bgJEuRATz6bs_rZuq1PJ-551t75uKEHHjmPG3qf9ve-WNYGlHo6bRZQ-4vNq55O7X-xat6zDYsfNzSBnEx5cECBgpY-F5dvYn5JfmllZl66FTQAHGoMaqpBFinYWGjZgRk1CoYKukBopGAMpnWBIkZg2ljBFC5iBqZNwWpAsjVQ1UZQtUARsGk-NaDkCBYAelsB6G-4EbjEn8_cC2Y9XbJS4cX0fiDrxa5NYJmnrUvBMs-2b1R4Nm863CIs7gZh0twN0Y3k7qcdG8ACT3a1KTybOQvE2tEFcfkyqMsXz1d4OqEZbvjLxbMhOva1QdlP-3aDZZ71dkJ1zFZ4vgziPySXg9wHcgeINgBrwBQxA7JNoC43AZIQl4P8gOFySMiCwhVIgkMWYgQucWCqU3iyd4HCs3W7wL59ugTk26cbJkJ0ta8C8dZtA4fFLrhltZgJygc5QZkgElS8gnG8tmk8ggH0YHy8ghG6oAlQ0Cw-XhsoBEQgJWDNIAZCPcSbFJqKTSEWcw2w8AkaBw0cXTsFRPgoAHnKXAA)]
 
 ## 分析
 
@@ -87,11 +87,11 @@ tmd_source:
    - 風格氣質:    純淨自然小調（陰鬱抒情、旋律集中，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
    - 核心骨幹音:  B, D, A, G, E
-   - 調性數值:    B 小調 [相關度: 0.75, 穩定度: Moderate, 自然音純度: 98.9%]
-   - 候選調性 (K-S): B 小調 (0.75), D 大調 (0.68), G 大調 (0.67)
+   - 調性數值:    B 小調 [相關度: 0.74, 穩定度: Moderate, 自然音純度: 97.8%]
+   - 候選調性 (K-S): B 小調 (0.74), D 大調 (0.68), G 大調 (0.68)
    - 五度圈歷程:   +5
    - 各段落調性細節:
-     • [Maotouying #1]: B 小調 (r: 0.75, 自然音純度: 98.9%, 調外音: C)
+     • [Maotouying #1]: B 小調 (r: 0.74, 自然音純度: 97.8%, 調外音: C)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -104,18 +104,18 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : █                          1.1%
+     C  : ██                         2.2%
      C# :                            0.0%
-     D  : ████████████████          21.7%
+     D  : █████████████████         21.7%
      D# :                            0.0%
      E  : ██████                     7.6%
      F  :                            0.0%
      F# :                            0.0%
-     G  : ███████████               15.2%
+     G  : ████████████              15.2%
      G# :                            0.0%
-     A  : ████████████████          21.7%
+     A  : █████████████████         21.7%
      A# :                            0.0%
-     B  : ████████████████████████  32.6%
+     B  : ████████████████████████  31.5%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
   - Piano         : G4 – E5 (9 個半音 / 0.8 個八度, 43 個音符)

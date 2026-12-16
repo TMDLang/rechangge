@@ -67,8 +67,8 @@ tmd_source:
 
 ## TMD 檔案連結
 
-- [主旋律 TMD 檔案](chuntian.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMzBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPZix9umSlgpYWl6KtgqGBCZe9rYKjDpeNib6JHUjX8-0rXjS0vt8z62XPoqcTZj_t6X7c0Phy5uanM9Y_X7kLbPDjhq6nG_qfrt3xfMr8p1M2Plvb83J22-OG7vd7el4uaFQwB9JPdnQ927r9ac_0Z9M2PJu94-nGBqAgKOwUnnbMfd7Z8X5PP5BnqvBkRyeQp8TFpa-lYEstwKWgoPC4YcKz2Zuez173YtWqZzP6HjdMBIs2737avuvFzKm4_Pd0QgcwAHB7sIM0j73f0wkLlMcNTVAXvFi1_1nD8hcd7c-6e1_MnA9yysxeBUeFp0uWA6WAdjydPRsoApYCaQfGjAJQKVDCGSLwZFfPs3VbX66eAhR6tr4fyFawVAA6-Pl6kGOe9s1_2tH1smHx8109L1bMeLF2ztPWjQqGFnAVYCfN3_x0_nwF1ySTRw2TXZNMQa6DBdvanhcr5z1tXfFsWjs02Az1oMnmyb42oOYXXRuftk56OQ0U4XD281ktz9uXgVDH7Pd7ZoO0AQFEG0jRnElPWzufty5_PmcPSNvcLS_mbnuyo-Fpfw8QAUWezWwCopeLZ7_YP_F53-7nk5qfr5oODTQjmP1P-3bD7Xw-dyE4oTU8m7705ewVQKc9bV0JYi9agbD_aU8bEL1saHyyqw3TiCd7Jr5Y1ggx6FnHxBeru19uWw_yzsxVT_YueLK3H2o_5UkSChS09Lm4nDNK80oyE_OsAoBEvkONQU012LU2Flp2YEaNgrGCroKRgqGCaTyQAYI1CqZA0gQoYQQXASkyBCvUVTADKawB6_YxrAGFFpAPyue6CsCAgWsBehsk3joJSALjDI84MDoRJhqhmggMQqw6gQEJFwfGC5AGRgfIxNkr4O6oASczkH9ALjYEOh7kDYgeEyQPmYM9BOYC_QbkgQXA6uC-BCY2kK0QsmM23Bxkt0LdNwfkvhqgOztBaluXg8g5e1BNBPoSmIIQrl4EcjXERGAaApkCJoGJCeSbXWDf4AoXmC9BXgF5EOh6kF8h0WYE4oKiFxLJEF_CoAGKF4H5BOSJudtAVgKDFJhXwBhs9cwmMAbmGQVgplEA5hqQtyY1g2WBuQe7qUBvIkcaMA8oADMBNPKApnYA-au7FYA5AawCmBdAqvYuAMsC8wSGqbVcXLp2CrBUHe1jGKuAwjcC85W5AA)]
-- [鋼琴伴奏 TMD 檔案](chuntian_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMzBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZjKVPl6x8v6fjZfee5xO2PNmz5enS_uedHe_3dCpoaXEp2ioYGphw2dsqOOpw2Zjom9iBjHq-fcWLhtb3e2a97Fn0dMLspz3djxsaX87c_HTG-ucrd4Fte9zQ9XRD_9O1O55Pmf90ysZna3tezm573ND9fk_PywWNCuZA-smOrmdbtz_tmf5s2oZns3c83dgAFASFpsLTjrlgJ_QDeaYKT3Z0AnlKXFz6Wgq21AJcCgoKjxsmPJu96fnsdS9WrXo2o-9xw0SwaPNuoP-AEhBRrEED9DpIqYLC0_7Nzzq7FTQCQHES5KGp8HT_gqfrlz2d2PG8f9_Tvvkv1s55smP3s-ndT_d1v-hof7Kr59m6rcDAeLFyHtCzT7cvQ-j2Aep-2dr7ZPfSZ7tWv1y2Amj3sznTn-zsBkbRs-lLn7ZOAuqDOOJxQxPIespDAQoUtPS5uJwzSvNKgA6xgvrFocagphrsSxsLLTswo0bBWEFXwUjBUME0HsgAwRoFUyBpApQwgouAFBmCFeoqmIEU1oB1-xjWgJIbkA9McUDyyb42uJYXXRtB4q2TgOTLad14xJ_PakGYaIRq4tO-3Vh1Pp-7EC7-ZEcDkAYGKMjE2Svg7qjhgnoR7DVDoONB3oDoMUHykDnYQ2Au0G9AHlgArA7uy-fty0C2QsiO2XBzkN0Kdd8ckPtqgO7sBKltXQ4i5-xBNRHoy6etID1QVy8CuRpi4tMekNsh5MuGRpBvdoF9gytcYL4EeQXkQaDrQX6FRJsRiAuKXkgkQ3wJgwYoXnwxdwvIE3O3gawEBunT_h4wBls9swmMXy6erfBi_0SF52Drn09qBss-XzUdu6lAbyJH2pM9ExVeLGuERh7Q1A4gf3W3wstt68EqXs5cBVK1dwFY9snefgxTa9ETtQ9yojaBJ2rDeGCkA8MBQsH5IGyExDeB8uHpBMyF6wJJI-kEawOJgTgGKLqgqpDNRrJbG8SAeALsBV07BZgvon0MYxVQ-EZgvjIXAA)]
+- [主旋律 TMD 檔案](chuntian.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMzBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_wHtaKkKDGvOLkoswDkaYSq_KLM9Mw8q-SMzLzU4tR4CDcxB6GgJCMV6PG8xJJSkN1aWgrPZix9umSlgpYWl6KtgqGBCZe9rYKjDpeNib6JHUjX8-0rXjS0vt8z62XPoqcTZj_t6X7c0Phy5uanM9Y_X7kLbPDjhq6nG_qfrt3xfMr8p1M2Plvb83J22-OG7vd7el4uaFQwB9JPdnQ927r9ac_0Z9M2PJu94-nGBqAgKOwUnnbMfd7Z8X5PP5BnqvBkRyeQp8TFpa-lYEstwKWgoPC4YcKz2Zuez173YtWqZzP6HjdMBIs2737avuvFzKm4_Pd0QgcwAHB7sIM0j73f0wkLlMcNTVAXvFi1_1nD8hcd7c-6e1_MnA9yysxeBUeFp0uWA6WAdjydPRsoApYCaQfGjAJQKVDCGSLwZFfPs3VbX66eAhR6tr4fyFawVAA6-Pl6kGOe9s1_2tH1smHx8109L1bMeLF2ztPWjQqGFnAVYCfN3_x0_nwF1ySTRw2TXZNMQa6DBdvanhcr5z1tXfFsWjs02Az1oMnmyb42oOYXXRuftk56OQ0U4XD281ktz9uXgVDH7Pd7ZoO0AQFEG0jRnElPWzufty5_PmcPSNvcLS_mbnuyo-Fpfw8QAUWezWwCopeLZ7_YP_F53-7nk5qfr5oODTQjmP1P-3bD7Xw-dyE4oTU8m7705ewVQKc9bV0JYi9agbD_aU8bEL1saHyyqw3TiCd7Jr5Y1ggx6FnHxBeru19uWw_yzsxVT_YueLK3H2o_5UkSChS09Lm4nDNK80oyE_OsAoBEvkONQU012LU2Flp2YEaNgrGCroKRgqGCaTyQAYI1CqZA0gQoYQQXASkyBCvUVTADKawB6_YxrAGFFpAPyue6CsCAgWsBehsk3joJSALjDI84MDoRJhqhmggMQqw6gQEJFwfGC5AGRgfIxNkr4O6oASczkH9ALjYEOh7kDYgeEyQPmYM9BOYC_QbkgVhgZXBPAtMayFII2TEbbgyyU6HOmwNyXg3QmZ0gta3LQeScPagmAj0JTEAIRy8CORpiIjAJgUwBk8C0BPLMLrBncAULzJMgv0F8BfEnKBqNgTxINIJIiBdh0ADFg8BMAvLC3G0gC4HhCcwoYAy2eGYTGAMzjAIwxygAswzIU5OawbLArIPdVKAnkWMMmAEUgDkAGnNAUzuA_NXdCsBsAFYBzAggVXsXgGWBGQLD1FouLl07BViSjvYxjFVA4RuB-cpcAA)]
+- [鋼琴伴奏 TMD 檔案](chuntian_piano.tmd) [[在 TMD Studio 編輯](https://tmdlang.github.io/Tmd-TS/#tmd=s7IKdvYPcrWy4qpTUCpJTLdSSM7PyUlNLsnMz7OqyEzMryhNLc5IzUuPT85IzEtPT83KjDe0NDZQgqsvy88pzU0lTm1xfmlRMklq4wsS01OtAgwMzBEyBUX5Zal5iXlAkwqKMvNKUlPii5Pzi1IRKlLLMlNSofK5iUWVQPnEPCQnpxYVg_xXkJmYlx-fWFQEdEFqbmpeCUJJflFmemaeVXJGZl5qcWo8hJuYg1BQkgHUYZWXWFIKslhLS-HZjKVPl6x8v6fjZfee5xO2PNmz5enS_uedHe_3dCpoaXEp2ioYGphw2dsqOOpw2Zjom9iBjHq-fcWLhtb3e2a97Fn0dMLspz3djxsaX87c_HTG-ucrd4Fte9zQ9XRD_9O1O55Pmf90ysZna3tezm573ND9fk_PywWNCuZA-smOrmdbtz_tmf5s2oZns3c83dgAFASFpsLTjrlgJ_QDeaYKT3Z0AnlKXFz6Wgq21AJcCgoKjxsmPJu96fnsdS9WrXo2o-9xw0SwaPNuoP-AEhBRrEED9DpIqYLC0_7Nzzq7FTQCQHES5KGp8HT_gqfrlz2d2PG8f9_Tvvkv1s55smP3s-ndT_d1v-hof7Kr59m6rcDAeLFyHtCzT7cvQ-j2Aep-2dr7ZPfSZ7tWv1y2Amj3sznTn-zsBkbRs-lLn7ZOAuqDOOJxQxPIespDAQoUtPS5uJwzSvNKgA6xgvrFocagphrsSxsLLTswo0bBWEFXwUjBUME0HsgAwRoFUyBpApQwgouAFBmCFeoqmIEU1oB1-xjWgJIbkA9McUDyyb42uJYXXRtB4q2TgOTLad14xJ_PakGYaIRq4tO-3Vh1Pp-7EC7-ZEcDkAYGKMjE2Svg7qjhgnoR7DVDoONB3oDoMUHykDnYQ2Au0G9AHogFVgb35PP2ZSBLIWTHbLgxyE6FOm8OyHk1QGd2gtS2LgeRc_agmgj05NNWkB6ooxeBHA0x8WkPyOkQ8mVDI8gzu8CewRUsME-C_AbxFcSfoGg0BvIg0QgiIV6EQQMUD76YuwXkhbnbQBYCw_Npfw8Ygy2e2QTGLxfPVnixf6LCc7Dlzyc1g2Wfr5qO3VSgJ5Fj7MmeiQovljVCYw5oageQv7pb4eW29WAVL2euAqnauwAs-2RvP4aptegp2gc5RZvAU7RhPDDGgbEIoeB8EDZC4ptA-fBEAubCdYGkkXSCtUHFDOCaEGLGUCVAGlmLNogB8QLYA7p2CjA_RPsYxiqg8I3AfGUuAA)]
 
 ## 分析
 
@@ -88,13 +88,13 @@ tmd_source:
 🗝  調性診斷：       G# 大調（純淨自然大調，未偵測到可信轉調）
    - 風格氣質:    純淨自然大調（陽光明朗、易唱易記，無明顯調外色彩）
    - 轉調歷程:    全曲維持單一推測調性（未偵測到可信轉調）
-   - 核心骨幹音:  G#, A#, C, G, D#
-   - 調性數值:    G# 大調 [相關度: 0.74, 穩定度: Moderate, 自然音純度: 100.0%]
-   - 候選調性 (K-S): G# 大調 (0.74), D# 大調 (0.70), C 小調 (0.54)
+   - 核心骨幹音:  G#, C, A#, D#, C#
+   - 調性數值:    G# 大調 [相關度: 0.85, 穩定度: High, 自然音純度: 100.0%]
+   - 候選調性 (K-S): G# 大調 (0.85), D# 大調 (0.59), C 小調 (0.57)
    - 五度圈歷程:   -4 -> -4
    - 各段落調性細節:
-     • [Chuntian[L1] #1]: G# 大調 (r: 0.74, 自然音純度: 100.0%)
-     • [Chuntian[L2] #1]: G# 大調 (r: 0.74, 自然音純度: 100.0%)
+     • [Chuntian[L1] #1]: G# 大調 (r: 0.85, 自然音純度: 100.0%)
+     • [Chuntian[L2] #1]: G# 大調 (r: 0.85, 自然音純度: 100.0%)
 
   [ 五度圈游移軌跡 ]
                C  
@@ -107,17 +107,17 @@ tmd_source:
      (* = active key center)
 
   [ 十二半音累積音高分佈 ]
-     C  : ████████████████          17.1%
-     C# : ████                       4.3%
+     C  : ███████████████████       22.9%
+     C# : ██████                     7.1%
      D  :                            0.0%
-     D# : ███████████               11.4%
+     D# : ███████████               12.9%
      E  :                            0.0%
      F  : ████                       4.3%
      F# :                            0.0%
-     G  : ████████████              12.9%
-     G# : ████████████████████████  25.7%
+     G  : ████                       4.3%
+     G# : ████████████████████████  28.6%
      A  :                            0.0%
-     A# : ███████████████████████   24.3%
+     A# : █████████████████         20.0%
      B  :                            0.0%
 --------------------------------------------------------------------------------
 Assignment 軌道音域：
