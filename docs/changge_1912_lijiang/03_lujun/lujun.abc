@@ -1,0 +1,16 @@
+X:1
+T:陸軍
+M:2/4
+L:1/16
+Q:1/4=112
+K:C
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! E3 E D3 C | G3 G G4 | c3 c A3 A | G6 z2 |
+w: 槍 在 肩 頭 | 子 在 囊 | 餱 糧 背 上 | 放
+E3 E D3 E | A3 A G4 | D3 E D3 C | C6 z2 |
+w: 砲 兵 掩 護 | 伏 兩 旁 | 探 騎 斥 候 | 忙
+!ff! c3 c c4 | d3 d d4 | e3 e d3 c | A6 z2 |
+w: 工 程 隊 | 輜 重 裝 | 守 護 挑 轉 | 壯
+c3 c d3 d | A3 A G3 G | E3 D G3 G | c6 z2 |]
+w: 還 有 馬 隊 | 包 抄 襲 擊 | 旗 鼓 又 相 | 當

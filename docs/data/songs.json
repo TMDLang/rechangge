@@ -1,5 +1,5 @@
 {
-  "total": 402,
+  "total": 417,
   "songs": [
     {
       "id": "jiaoyu_changgeji/01_laoya",
@@ -418,6 +418,171 @@
       "meter": "4/4",
       "tempo": "84",
       "url": "xinxuan_changge_300_1906/11_putao_meijiu/"
+    },
+    {
+      "id": "changge_1912_lijiang/01_shangxue",
+      "title": "上學",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "4/4",
+      "tempo": "108",
+      "url": "changge_1912_lijiang/01_shangxue/"
+    },
+    {
+      "id": "changge_1912_lijiang/02_xiangjiang_sanxian_quyuan",
+      "title": "湘江三賢（一）屈原",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "D",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "changge_1912_lijiang/02_xiangjiang_sanxian_quyuan/"
+    },
+    {
+      "id": "changge_1912_lijiang/03_lujun",
+      "title": "陸軍",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "C",
+      "meter": "2/4",
+      "tempo": "112",
+      "url": "changge_1912_lijiang/03_lujun/"
+    },
+    {
+      "id": "changge_1912_lijiang/04_guoge",
+      "title": "國歌",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "B,",
+      "meter": "2/4",
+      "tempo": "96",
+      "url": "changge_1912_lijiang/04_guoge/"
+    },
+    {
+      "id": "changge_1912_lijiang/05_yuanzu",
+      "title": "遠足",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "C",
+      "meter": "2/4",
+      "tempo": "108",
+      "url": "changge_1912_lijiang/05_yuanzu/"
+    },
+    {
+      "id": "changge_1912_lijiang/06_junge",
+      "title": "軍歌",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "E",
+      "meter": "2/4",
+      "tempo": "108",
+      "url": "changge_1912_lijiang/06_junge/"
+    },
+    {
+      "id": "changge_1912_lijiang/07_cailian",
+      "title": "採蓮",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "2/4",
+      "tempo": "96",
+      "url": "changge_1912_lijiang/07_cailian/"
+    },
+    {
+      "id": "changge_1912_lijiang/08_huansong_beifa",
+      "title": "歡送北伐",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "2/4",
+      "tempo": "108",
+      "url": "changge_1912_lijiang/08_huansong_beifa/"
+    },
+    {
+      "id": "changge_1912_lijiang/09_huangdi_ge",
+      "title": "黃帝歌",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "D",
+      "meter": "4/4",
+      "tempo": "100",
+      "url": "changge_1912_lijiang/09_huangdi_ge/"
+    },
+    {
+      "id": "changge_1912_lijiang/10_jinxi_ge",
+      "title": "進兮歌",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "116",
+      "url": "changge_1912_lijiang/10_jinxi_ge/"
+    },
+    {
+      "id": "changge_1912_lijiang/11_xingjun_ge",
+      "title": "行軍歌",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "2/4",
+      "tempo": "108",
+      "url": "changge_1912_lijiang/11_xingjun_ge/"
+    },
+    {
+      "id": "changge_1912_lijiang/12_dianwei",
+      "title": "滇危",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "4/4",
+      "tempo": "72",
+      "url": "changge_1912_lijiang/12_dianwei/"
+    },
+    {
+      "id": "changge_1912_lijiang/13_zizhi",
+      "title": "自治",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "D",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "changge_1912_lijiang/13_zizhi/"
+    },
+    {
+      "id": "changge_1912_lijiang/14_xixiang_nvshi_songxiongshi",
+      "title": "摘選日本西鄉女士送兄詩",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "C",
+      "meter": "4/4",
+      "tempo": "92",
+      "url": "changge_1912_lijiang/14_xixiang_nvshi_songxiongshi/"
+    },
+    {
+      "id": "changge_1912_lijiang/15_tideng_qingzhuhui",
+      "title": "提燈慶祝會",
+      "collection": "changge_1912_lijiang",
+      "collection_title": "《唱歌》",
+      "volume": "changge_1912_lijiang",
+      "key": "G",
+      "meter": "4/4",
+      "tempo": "96",
+      "url": "changge_1912_lijiang/15_tideng_qingzhuhui/"
     },
     {
       "id": "minguo_changgeji_1/01_shangxue",

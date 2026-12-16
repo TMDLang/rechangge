@@ -18,6 +18,7 @@ DUPLICATE_INDEX_MD = DOCS_ROOT / "duplicate_songs.md"
 COLLECTION_ORDER: list[tuple[str, str]] = [
     ("jiaoyu_changgeji", "教育唱歌集（1905）"),
     ("xinxuan_changge_300_1906", "新選學校唱歌三百首・調例附錄（1906）"),
+    ("changge_1912_lijiang", "唱歌・麗江萬松氏手抄本（1912）"),
     ("minguo_changgeji_1", "民國唱歌集 第一集（1913）"),
     ("minguo_changgeji_2", "民國唱歌集 第二集（1913）"),
     ("minguo_changgeji_3", "民國唱歌集 第三集（1913）"),
@@ -35,6 +36,7 @@ COLLECTION_ORDER: list[tuple[str, str]] = [
 COLLECTION_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "《教育唱歌集》",
     "xinxuan_changge_300_1906": "《新選學校唱歌三百首》",
+    "changge_1912_lijiang": "《唱歌》",
     "minguo_changgeji_1": "《民國唱歌集》",
     "minguo_changgeji_2": "《民國唱歌集》",
     "minguo_changgeji_3": "《民國唱歌集》",
@@ -52,6 +54,7 @@ COLLECTION_TITLES: dict[str, str] = {
 VOLUME_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "訂正四版（曾志忞編，光緒三十一年／1905）",
     "xinxuan_changge_300_1906": "調例附錄（陌南小學堂編輯部，光緒三十二年／1906）",
+    "changge_1912_lijiang": "手抄本全一冊（萬松氏置，中國紀元年季春月／1912，麗江古城區圖書館藏）",
     "minguo_changgeji_1": "第一集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_2": "第二集（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
     "minguo_changgeji_3": "第三集・女學校適用（沈慶鴻編纂、胡君復校訂，上海商務印書館，1913）",
@@ -71,6 +74,7 @@ COLLECTION_VOLUME_TITLES: dict[tuple[str, str], str] = {}
 VOLUME_NAV_TITLES: dict[str, str] = {
     "jiaoyu_changgeji": "全一冊",
     "xinxuan_changge_300_1906": "調例附錄",
+    "changge_1912_lijiang": "手抄本",
     "minguo_changgeji_1": "第一集",
     "minguo_changgeji_2": "第二集",
     "minguo_changgeji_3": "第三集",
@@ -89,6 +93,7 @@ VOLUME_NAV_TITLES: dict[str, str] = {
 SINGLE_LEVEL_COLLECTIONS: set[str] = {
     "jiaoyu_changgeji",
     "xinxuan_changge_300_1906",
+    "changge_1912_lijiang",
     "minguo_changgeji_1",
     "minguo_changgeji_2",
     "minguo_changgeji_3",
@@ -223,12 +228,22 @@ BOOK_INFO_IMAGE_DESCRIPTIONS: dict[str, dict[str, str]] = {
         "P041.jpg": "版權頁：編著人俞樹連、發行者七七社、總經售處上海聯益書局（西安中山大街三八三號），每冊實價壹角，中華民國二十六年十一月初版。",
         "P042.jpg": "封底（附早期讀者英文手寫練習與圖書館印記）。",
     },
+    "changge_1912_lijiang": {
+        "P001.jpg": "封面：《唱歌》，右題「中國紀元年季春月」，左署「萬松氏置」，附朱文藏印與麗江古城區圖書館「天雨流芳」數位典藏浮水印。",
+        "P004.jpg": "〈簡譜略說〉（一）：（1）音名及音階（天干丙丁戊己庚甲乙對應 1–7 與五個八度音階表）、（2）音符（普通音符與附點音符）。",
+        "P005.jpg": "〈簡譜略說〉（二）：普通音符五種（全音符至十六分音符）、附點音符三種與時值換算式、（3）休止符定義。",
+        "P006.jpg": "〈簡譜略說〉（三）：（甲）普通休止符五種（全休止符至十六分休止符之記號與拍數）。",
+        "P012.jpg": "〈樂典・第一章 譜表〉（一）：第一節「譜表成與位置」（五線譜線與間之構成與自下而上命名圖解）。",
+        "P013.jpg": "〈樂典・第一章 譜表〉（二）：第二節「譜表上下之位置」（上加間／下加間與上加線／下加線之圖解與呼法）。",
+        "P021.jpg": "封底（線裝宣紙原貌）。",
+    },
 }
 
 BOOK_INFO_EXTRA_SECTIONS: dict[tuple[str, str], str] = {}
 BOOK_INFO_SEO_TEMPLATES: dict[str, str] = {
     "jiaoyu_changgeji": "曾志忞編《教育唱歌集》（訂正四版，光緒三十一年／1905 年東京印刷、上海開明書店發行）原書封面、內封、目次、樂典摘要與版權頁掃描（共 {img_count} 頁）。",
     "xinxuan_changge_300_1906": "陌南小學堂編輯部編《新選學校唱歌三百首》（古今圖書局，光緒三十二年／1906 年出版）原書封面、內封、序言與版權頁掃描（共 {img_count} 頁）。",
+    "changge_1912_lijiang": "民國元年（1912）麗江萬松氏毛筆手抄本《唱歌》（麗江古城區圖書館藏）封面、〈簡譜略說〉、〈樂典・第一章 譜表〉與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_1": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第一集》（上海商務印書館，1913 年初版）原書彩色封面、目次、廣告與版權頁掃描（共 {img_count} 頁）。",
     "minguo_changgeji_2": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第二集》（上海商務印書館，民國二年一月初版、三年五月五版，國家圖書館藏本）原書彩色封面、藏書卡、目次、版權頁與封底掃描（共 {img_count} 頁）。",
     "minguo_changgeji_3": "沈慶鴻（沈心工）編纂、胡君復校訂《民國唱歌集 第三集（女學校適用）》（上海商務印書館，民國二年五月再版）原書封面、目次、版權頁與封底掃描（共 {img_count} 頁）。",
@@ -260,6 +275,12 @@ VOLUME_NOTES: dict[tuple[str, str], str] = {
         "《陌南學堂教科書 新選學校唱歌三百首》由陌南小學堂編輯部編纂、華商古今圖書局（日本東京神田區）於光緒三十二年（1906）十一月出版、秀光社印刷。"
         "全書前百頁為無譜純歌詞總集，書末《唱歌三百首調例附錄》（頁 95–104，PDF P105–P114）收錄 **11 首完整簡譜調例**（原書 90° 橫印，本站掃描圖已轉正以便閱讀），"
         "涵蓋清末黃龍旗國歌、黃帝軒轅頌、火燒圓明園國恥歌、自由鐘與唐詩〈涼州詞〉等珍貴早期學堂樂歌；本站僅收錄書末附有完整樂譜之 11 首曲目。"
+    ),
+    ("changge_1912_lijiang", "changge_1912_lijiang"): (
+        "《唱歌》為中華民國元年季春月（1912 年農曆三月）雲南麗江「萬松氏」以毛筆書於宣紙線裝冊頁之珍貴學堂樂歌手抄本（麗江古城區圖書館數位典藏，`NAXI-1491571038844438`），全冊共 21 頁。"
+        "內含 **15 首完整數字簡譜歌曲**（多採天干記調如丙調、丁調、庚調、變乙調，間亦兼用西洋字母調名）、1 首無譜歌詞〈顯親歌〉，以及〈簡譜略說〉、〈樂典・第一章 譜表〉兩篇樂理手抄筆記。"
+        "選曲橫跨清末民初學堂樂歌經典（〈上學〉、〈陸軍〉、〈遠足〉、〈採蓮〉、〈黃帝歌〉、〈進兮歌〉、〈行軍歌〉、〈自治〉、〈摘選日本西鄉女士送兄詩〉）、辛亥光復初期共和新歌（〈國歌〉、〈歡送北伐〉、〈提燈慶祝會〉），"
+        "並獨見極具雲南邊疆危機意識的在地名作〈滇危〉（詠滇越鐵路、礦山約與滇緬界），見證民國肇建之初西南邊陲學堂音樂教育的真實面貌。"
     ),
     ("minguo_changgeji_1", "minguo_changgeji_1"): (
         "《民國唱歌集 第一集》（Republican Song Book）由沈慶鴻（沈心工）編纂、胡君復校訂，上海商務印書館於民國初年（1913 年初版）發行，供小學校、中學校與師範學校適用。"
@@ -326,11 +347,17 @@ VOLUME_EXTRA_SECTIONS: dict[tuple[str, str], str] = {
         "- **與《教育唱歌集（1905）》之關係**：調例 1〈老鴉〉、調例 3〈實業〉、調例 4〈汝小生〉均源自曾志忞前一年刊行之《教育唱歌集》（1905），本冊依 1906 年附錄單段原貌忠實留存；其餘 8 首則收錄清末黃龍旗時期〈國旗赫赫〉、〈泱泱哉我中華〉、〈赫赫我祖〉、〈諸君聽我歌（自由鐘）〉、〈子孫當念祖宗功〉、〈建章三月圓明火（圓明園）〉與唐詩〈葡萄美酒夜光杯（涼州詞）〉等珍貴早期學堂樂歌簡譜。\n"
         "- **版面轉正與校勘原則**：原書《調例附錄》因簡譜橫寫而採順時針 90° 側印於直排版心內，本站已將 200 DPI 掃描圖檔逆時針轉正 90° 以便閱讀；針對 1906 年鉛字活版偶見之漏印小節線、減時底線與八度點，均已於各曲 `.tmd` 檔頭校勘記逐條註明。\n"
     ),
+    ("changge_1912_lijiang", "changge_1912_lijiang"): (
+        "\n## 手抄本結構與校勘說明\n\n"
+        "- **原冊編排**：全冊 21 頁為毛筆手抄於薄宣紙線裝本上，內含 15 首完整簡譜歌曲、2 篇樂理筆記（P004–P006〈簡譜略說〉、P012–P013〈樂典・第一章 譜表〉，皆收錄於[書訊與掃描頁](0_book_info/index.md)）及 1 首純歌詞無譜之〈顯親歌〉（見 P015 下–P016 上，「現在文武科舉都廢，想要出頭只有路兩條……忠孝兩全纔算一英雄」）。\n"
+        "- **記調與轉錄原則**：原抄本前期依〈簡譜略說〉採天干記調（丙=`C`、丁=`D`、戊=`E`、己=`F`、庚=`G`、甲=`A`、乙=`B`），後期兼用西洋字母調名（`C`、`D`、`G`）。歌詞重字號「々」均已展開為對應繁體實字以便讀譜與歌聲合成；因宣紙透墨、手抄偶見漏畫減時線或拍數出入，均已逐首核對並於各曲 `.tmd` 檔頭校勘記詳細說明。\n"
+    ),
 }
 
 FLAT_TABLE_FIRST_COL: dict[str, str] = {
     "jiaoyu_changgeji": "曲次",
     "xinxuan_changge_300_1906": "調例",
+    "changge_1912_lijiang": "曲次",
     "minguo_changgeji_1": "曲次",
     "minguo_changgeji_2": "曲次",
     "minguo_changgeji_3": "曲次",
@@ -351,6 +378,9 @@ FLAT_NUMBER_FORMATTERS: dict[str, Callable[[str, list[str]], str]] = {
     ),
     "xinxuan_changge_300_1906": lambda _, parts: (
         f"調例 {int(parts[0])}" if parts[0].isdigit() else parts[0]
+    ),
+    "changge_1912_lijiang": lambda _, parts: (
+        f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]
     ),
     "minguo_changgeji_1": lambda _, parts: (
         f"第 {int(parts[0])} 首" if parts[0].isdigit() else parts[0]

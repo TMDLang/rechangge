@@ -1,0 +1,16 @@
+X:1
+T:軍歌
+M:2/4
+L:1/16
+Q:1/4=108
+K:E
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!f! E4 B,4 | G3 F G3 A | B3 B c3 c | B4 z4 |
+w: 大 哉 | 惟 我 軍 人 | 世 界 第 一 | 尊
+!mf! G4 B3 B | F3 G F3 E | C3 C E3 C | B,4 E4 |
+w: 食 國 民 | 之 血 稅 兮 | 為 國 民 之 | 犧 牲
+!f! B,6 G2 | c2 c2 B4 | G3 G B3 G | F2 F2 F4 |
+w: 國 民 | 權 利 兮 | 賴 吾 武 裝 | 以 橫 行
+!ff! B,6 G2 | c2 c2 B4 | G3 G B3 G | F3 B E4 |]
+w: 同 胞 | 同 胞 兮 | 莫 不 敬 之 | 而 若 神

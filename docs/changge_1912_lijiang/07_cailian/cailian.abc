@@ -1,0 +1,16 @@
+X:1
+T:採蓮
+M:2/4
+L:1/16
+Q:1/4=96
+K:G
+V:V1 name="Piano" snm="Pia"
+[V:V1]
+!mp! G4 D4 | G2 A2 B4 | B2 B2 A2 G2 | A2 B2 A4 |
+w: 採 蓮 | 後 採 蓮 | 蓮 花 蓮 葉 | 何 蹁 遷
+!mf! G4 D4 | G2 A2 B4 | d2 d2 B2 G2 | B2 B2 A4 |
+w: 採 蓮 | 後 採 蓮 | 花 露 為 珠 | 月 為 水
+!f! d2 d2 B2 G2 | B2 B2 A4 | !mf! G4 D4 | G2 A2 B4 |
+w: 十 五 十 六 | 清 光 圓 | 採 蓮 | 後 採 蓮
+B2 B2 A2 G2 | !mp! A2 B2 G4 |]
+w: 蓮 花 蓮 葉 | 何 蹁 遷
